@@ -175,6 +175,7 @@ module.gui.questions = {
 	["reshuffle"] = "¿Quieres que las escaleras eviten las colisiones mientras se mueven? Si no, cualquier escalera en el camino será destruida.",
 	["tonormal"] = "%s no se puede usar en Torre Básica. ¿Quieres teletransportar a la Torre Normal?",
 	["raceconfirm"] = "¿Seguro que quiéres participar en la carrera? ¡Te teletransportarás al fondo de la torre!",
+	["reset"] = "¿Quieres eliminar tu mejor tiempo de %s en %s?",
 
 	--new
 	["gift"] = "¿Quieres regalar %s a otro jugador?",
@@ -365,8 +366,8 @@ module.spells.names = {
 	["glitch"] = "Glichear escaleras",
 
 	["hack"] = "supervelocidad.bat",
-	["hackerevent"] = "revoluciónindustrial.exe",
-	["hackeraltevent"] = "velocidadmáxima.exe",
+	["hackerevent"] = "revolución_industrial.exe",
+	["hackeraltevent"] = "velocidad_máxima.exe",
 
 	--THIEF
 	["steal"] = "Robar escaleras",
@@ -1016,7 +1017,6 @@ module.gui.gameover.results = {
 }
 
 module.gui.gameover.messages = {
-	["record"] = "¡NUEVA RÉCORD!"
 
 	["PATRON"] = {
 		"AYUDAR, PROTEGER Y CREAR",
@@ -2207,6 +2207,7 @@ module.gui.gameover.extras = {
 	["reflected"] = "¡¡Libérame!!",
 	--END NEW
 	["new"] = "Nuevo rango adquirido: %s",
+	["record"] = "¡NUEVO RÉCORD!",
 
 }
 
