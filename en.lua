@@ -13,6 +13,7 @@ module.gui.basic = {
 
 	["default"] = "DEFAULT",
 	["validate"] = "VALIDATE",
+	["leftgame"] = "[player left]",
 
 }
 
@@ -270,19 +271,6 @@ module.gui.menu = {
 
 }
 
---NEW
---end screen tutorial
-module.gui.tutorial = {
-
-	["complete"] = "CLIMB COMPLETED!",
-	["choose"] = "Please choose your first alignment! (jump on a morph pad)",
-	["collect"] = "COLLECT THE ORB TO CONTINUE",
-	["difficulty"] = "Difficulty:",
-
-}
-
---END NEW
-
 module.spells = {}
 
 --SPELL NAMES
@@ -446,7 +434,7 @@ module.spells.names = {
 	["smallmirror"] = "Small Mirror",
 	["outermirror"] = "Outer Mirror",
 	["merge"] = "Reaver Merge",
-	["oneway"] = "Glass Stairs",
+	["oneway"] = "Glass Stairs Above",
 
 	["reflection"] = "Reflection",
 	["reaverevent"] = "Cross Roads",
@@ -788,7 +776,7 @@ module.gui.ranks = {
 	--none
 
 	["none_1"] = "You have not chosen an alignment!",
-	["none_2"] = "To cast spells, you MUST pick a class!",
+	["none_2"] = "To cast spells, you MUST pick an alignment!",
 
 	--NEW
 	["possessed_1"] = "You have been Possessed!",
@@ -1008,29 +996,12 @@ module.gui.gameover = {}
 
 module.gui.gameover.results = {
 
-	["class"] = "YOUR ALIGNMENT",
-	["time"] = "YOUR CLIMB TIME",
-	["climbs"] = "CLIMBS AWARDED",
-	["tokens"] = "TOKENS AWARDED",
-	["rank"] = "YOUR CURRENT RANK",
-
-	--NEW
-	["role"] = "YOUR OVERALL RANK",
-	["classic"] = "NORMAL TOWER RECORD",	
-	["pro"] = "PRO TOWER RECORD",	
-	["infinite"] = "INFINITE TOWER RECORD",
-	["custom"] = "CUSTOM TOWER RECORD", --this will show in custom tower, but it will always be N/A, as custom tower does not keep records
-	["basic"] = "BASIC TOWER RECORD",
-
+	["time"] = "TIME",
 	["cTime"] = "%s RECORD", --%s will be replaced by the used class
-	["levels"] = "LEVELS REACHED",
 	["cClimbs"]	= "%s CLIMBS", --%s will be replaced by the used class
-	["tClimbs"] = "TOTAL CLIMBS",
-	["tTokens"] = "%s TOKENS",	--%s will be replaced by the used class	(or multi)
-	["spells"] = "SPELLS USED",	--amount
-	["rRank"] = "RACE PLACEMENT",--if any
-	--END NEW
-
+	["tokens"] = "TOKENS",
+	["rank"] = "CURRENT RANK",
+	["role"] = "OVERALL RANK",
 }
 
 module.gui.gameover.messages = {
@@ -1236,7 +1207,7 @@ module.gui.gameover.maxrank ={
 	["SAVIOUR"] = "Leave no Noob Behind",
 	["IT"] = "Pranking is Living",
 	["ANNIHILATOR"] = "Destroy Everything!",
-	["AETHER"] = "Enter the Nether Realm",
+	["AETHER"] = "Enter the Æther Realm",
 	["DABSFORLIF"] = "Spells are Overrated",
 	["USURPER"] = "I just like all the Spells",
 	["ADMIRAL"] = "Order Restored",
@@ -1268,8 +1239,8 @@ module.gui.gameover.credits = {
 	["music"] = "MUSIC:",
 
 
-	["climb"] = "Climb music",
-	["endgame"] = "Endgame music",
+	["climb"] = "climb music",
+	["endgame"] = "endgame music",
 	["ghost"] = "Ghost Union music",
 	["disco"] = "Disco Stairs music",
 	["elevator"] = "Elevator music", --drifter platforms
@@ -1304,6 +1275,7 @@ module.static = {
 	["cla_9"] = "Events and Rigs!",
 	["cla_10"] = "In the Normal Tower players are allowed to cast Ultimate Events and Rigs.",
 	["cla_11"] = "Unlike Basic Tower, all your Ultimate spells are unlocked. You may cast Events that affect the whole staicase, or Rigs that will enchant all stairs with your chosen alignment spell.",
+	["cla_12"] = "",
 	
 	["pro_1"] = "PRO TOWER",
 	["pro_2"] = "Even levels restrictions...",
@@ -1338,20 +1310,24 @@ module.static = {
 	["cus_5"] = "Tower Settings",
 	["cus_6"] = "By changing the tower settings you can have it your way. Choose levels, restrict even levels or even set the tower to the infinite mode.",
 	["cus_7"] = "Only server owner can adjust the settings.",
-	["cus_8"] = "Drone Settings",
-	["cus_9"] = "You can also change the small drone setting. Adjust the max count, the min count or even disable them altoghether.",
+	["cus_8"] = "",
+	["cus_9"] = "Drone Settings",
+	["cus_10"] = "You can also change the small drone setting. Adjust the max count, the min count or even disable them altoghether.",
+	["cus_11"] = "",
+	["cus_12"] = "",
 
-	["vr_1"] = "By launching Crazy Stairs in VR mode you automatically become an Architect.",
-	["vr_2"] = "Unlike regular players, Architects do not need to ascend the staircase. Your goal is to help or troll other players that are climbing the tower.",
-	["vr_3"] = "The choice is yours. Will you be a menace or a saviour? Or do you simply want to mess around? Have fun!",
-	["vr_4"] = "How do I navigate?",
-	["vr_5"] = "Use your left thumbstick to move forward or backward. Tilting the left thumbstick sideways will make you move left and right instead.",
-	["vr_6"] = "Use your right thumbstick to move up or down. Tilting the right thubmstick left or right will result in 'snap' turning of the camera.",
-	["vr_7"] = "Try to stay outside of the staircase for better view and ease of targeting.",
-	["vr_8"] = "How do I cast spells?",
-	["vr_9"] = "To cast a spell, squeeze magic orb with the grip button. Laser pointer will appear that will help you target stairs and platforms for spell execution.",
-	["vr_10"] = "Execute the spell with the trigger button, while still holding the grip button. Each alignment in VR has two spells. One platform and one stairs spell. Depending on the target, a proper spell will be chosen.",
-	["vr_11"] = "To change an alingment in the VR mode, press and hold the trigger button, without the grip button. You can then change alignment with the corresponding hand's thumbstick.",
+	["vr_1"] = "VIRTUAL REALITY",
+	["vr_2"] = "Architect in VR mode",
+	["vr_3"] = "Unlike regular players, Architects do not need to ascend the staircase. Your goal is to help or troll other players that are climbing the tower.",
+	["vr_4"] = "The choice is yours. Will you be a menace or a saviour? Or do you simply want to mess around? Have fun!",
+	["vr_5"] = "How do I navigate?",
+	["vr_6"] = "Use your left thumbstick to move forward or backward. Tilting the left thumbstick sideways will make you move left and right instead.",
+	["vr_7"] = "Use your right thumbstick to move up or down. Tilting the right thubmstick left or right will result in 'snap' turning of the camera.",
+	["vr_8"] = "Try to stay outside of the staircase for better view and ease of targeting.",
+	["vr_9"] = "How do I cast spells?",
+	["vr_10"] = "To cast a spell, squeeze magic orb with the grip button. Laser pointer will appear that will help you target stairs and platforms for spell execution.",
+	["vr_11"] = "Execute the spell with the trigger button, while still holding the grip button. Each alignment in VR has two spells. One platform and one stairs spell. Depending on the target, a proper spell will be chosen.",
+	["vr_12"] = "To change an alignment in the VR mode, press and hold the trigger button, without the grip button. You can then change alignment with the corresponding hand's thumbstick.",
 
 	["home_1"] = "MUGGLE'S HOME",
 	["home_2"] = "OUR MOTTO:\nWALK\nJUMP\nAND\nFALL",
@@ -1616,7 +1592,7 @@ module.guide = {
 		["onedirection"] = "Can be executed on normal or rigged stairs. Rank up to Controller to move any un-cursed stairs.",
 		["straight"] = "Can be executed on normal or rigged stairs. Rank up to Controller to move any un-cursed stairs.",
 		["rotate"] = "Can be executed on normal or rigged stairs. Rank up to Controller to move any un-cursed stairs.",
-		["rebuild"] = "Can be executed on normal or rigged stairs. Rank up to Protector to rebuild any un-cursed stairs."
+		["rebuild"] = "Can be executed on normal or rigged stairs. Rank up to Protector to rebuild any un-cursed stairs.",
 		["flip"]= "Can be executed on normal, flipped or rigged stairs.",
 		["gate"] = "Can be executed on normal or rigged stairs. Rank up to Prodigy to override gates.",
 		["gatestr"] = "Can be executed on normal or rigged stairs. Rank up to Prodigy to override gates",
@@ -1884,9 +1860,6 @@ module.serverfeedback = {
 	["chamhypnotised"] = "You can't use chameleon while hypnotised.",
 	["chamreflected"] = "You can't use chameleon while reflected.",
 	--["chamspell"] = "Please execute or cancel current spell first.", --removed
-	["morphpossessed"] = "You can't change alignment while possessed.",
-	["morphhypnotised"] = "You can't change alignment while hypnotised.",
-	["morphreflected"] = "You can't change alignment while reflected.",
 	["bannedclass"] = "%s cannot be used in the Basic Tower.",
 
 	["nocode"] = "Please enter the code first.",
@@ -2220,7 +2193,7 @@ module.gui.gameover.extras = {
 	["reflected"] = "Let me out!",
 	--END NEW
 	["new"] = "New rank acquired - %s",
-
+	["record"] = "NEW RECORD!",
 }
 
 module.gui.gameover.raceplacements = {
