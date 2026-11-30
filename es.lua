@@ -820,7 +820,7 @@ module.gui.ranks = {
 	["more"] = "Necesitas %d escaladas más como %s para obtener este rango.",
 	["done"] = "Ya tienes un rango más alto. Todos los efectos de rangos inferiores se añadirán a tu rango actual.",
 	["max"] = "Este es el rango máximo. Has hecho %d escaladas como %s.",
-	["next"] = "Haz click en la flecha a la derecha para ver los requisitos para el siguiente rango.",
+	["next"] = "Pulsa en la flecha a la derecha para ver los requisitos para el siguiente rango.",
 
 	["PATRON"] = {
 		[4] = "Puedes crear puentes en cualquier dirección.",
@@ -967,7 +967,7 @@ module.gui.multitokens = {
 module.gui.feedback = {
 
 	["title"] = "ENVIAR MENSAJE",
-	["prompt"] = "Haz click aquí para mandar un mensaje a los desarrolladores! (mínimo 20 caracteres)",
+	["prompt"] = "Pulsa aquí para mandar un mensaje a los desarrolladores! (mínimo 20 caracteres)",
 	["send"] = "ENVIAR",
 	["locked"] = "BLOQUEADO",
 
@@ -1008,22 +1008,8 @@ module.gui.gameover = {}
 
 module.gui.gameover.results = {
 
-	["class"] = "CLASE",
 	["time"] = "TIEMPO",
-	["climbs"] = "ESCALADAS OBTENIDAS",
-	["tokens"] = "MONEDAS OBTENIDAS",
-	["rank"] = "RANGO ACTUAL",
-
-	--NEW
-	["role"] = "RANGO UNIVERSAL",
-	["classic"] = "RÉCORD DE TORRE",	
-	["pro"] = "RÉCORD DE TORRE",	
-	["infinite"] = "RÉCORD DE TORRE",
-	["custom"] = "RÉCORD DE TORRE", --this will show in custom tower, but it will always be N/A, as custom tower does not keep records
-	["basic"] = "RÉCORD DE TORRE",
-
 	["cTime"] = "RÉCORD DE %s", --%s will be replaced by the used class
-	["levels"] = "NIVELES LLEGADOS",
 	["cClimbs"]	= "ESCALADAS DE %s", --%s will be replaced by the used class
 	["tClimbs"] = "ESCALADAS EN TOTAL",
 	["tTokens"] = "%s MONEDAS",	--%s will be replaced by the used class	(or multi)
@@ -1034,6 +1020,7 @@ module.gui.gameover.results = {
 }
 
 module.gui.gameover.messages = {
+	["record"] = "¡NUEVA RÉCORD!"
 
 	["PATRON"] = {
 		"AYUDAR, PROTEGER Y CREAR",
@@ -1085,32 +1072,32 @@ module.gui.gameover.messages = {
 		"Juro que esos drones estan arreglados para que pierda",
 		"Siempre hay un camino",
 		"El stairjumping es un talento",
-		"¿Mi secreto? Para y piensa",
+		"¿Mi secreto? Parar y pensar",
 		"No creo en la magia",
-		"A veces necesitas esperar para obtener un dron - Como en la vida real",
+		"A veces necesitas esperar para obtener un dron, como en la vida real",
 		"¿La gente usa hechizos? ¡Que noobs!",
 	},
 	["CHAMELEON"] = {
 		"COPIAR, IMITAR y SORPRENDER",
 		"Soy muy perezoso para tener mis propios hechizos",
-		"Mas variedad - Mas diversión.",
-		"Hacer equipos es lento - Transformarse es rápido",
+		"Más variedad, más diversión",
+		"Hacer equipos es lento, transformarse es rápido",
 		"La habilidad de ajustarse es la base de la supervivencia",
 		"YO SOY decisivo, es solo que me gusta cambiar de ideas",
-		"¿Haz dominado una clase? Yo he dominado todas",
+		"¿Has dominado una clase? Yo he dominado todas",
 		"¿Solo una clase? ¡Aburrido!",
 		"Me encanta el caos",
 	},
 	["KEEPER"] = {
 		"MOVER, ROTAR y CONTROLAR",
 		"¡Dejen de arruinar mi torre!",
-		"Otro gran suceso para los Keepers",
+		"Otro gran éxito para los Keepers",
 		"Misión cumplida!",
 		"Me gusta el orden",
 		"Caos controlado",
 		"Yo soy la única clase verdadera",
 		"Algún dia arreglaré esta torre",
-		"Escaleras arregladas, escaleras felices",
+		"Escaleras arregladas = escaleras felices",
 	},
 	["THIEF"] = {
 		"TOMAR, USAR y DEVOLVER",
@@ -1125,10 +1112,10 @@ module.gui.gameover.messages = {
 	},
 	["HACKER"] = {
 		"HACKEAR, GLICHEAR y ROMPER",
-		"¿Jugar limpio? No hay cosa como tal.",
+		"¿Jugar limpio? No hay cosa como tal",
 		"¡Espera! Esta torre no es real... ¿Vivimos en una juego de Roblox simulada?",
 		"01000011 01010010 01000001 01011010 01011001 00100000 01010011 01010100 01000001 01001001 01010010 01010011",
-		"¿Haz visto algún tipo de reglas puestas por aqui?",
+		"¿Has visto algún tipo de reglas puestas por aqui?",
 		"¿Hago trampa? Todo el mundo aqui lo hace",
 		"Algunos arreglos aqui y alla, apenas un exploit",
 		"Todo lo que importa es la velocidad",
@@ -1137,13 +1124,13 @@ module.gui.gameover.messages = {
 	["HERETIC"] = {
 		"¡NO VAS A PASAR!",
 		"Banear la magia es como banear la diversión",
-		"Posee a la gente. Manten a el Overmind satisfecho.",
+		"Posee a la gente. Manten al Overmind satisfecho.",
 		"Muerte y caida",
 		"Ritual oscuro completado",
 		"No deberíamos restringirnos",
-		"¡Poseíd@!",
+		"¡Poseídos TODOS!",
 		"Prefiero la falta de iluminación",
-		"¿Porque me debería importar si la gente se queda atorada?",
+		"¿Por qué me debería importar si la gente se queda atorada?",
 	},
 	["ARCHON"] = {
 		"ABRIR PORTAL, ???, APROVECHAR",
@@ -1155,22 +1142,22 @@ module.gui.gameover.messages = {
 		"El pastel es una mentira",
 		"Hay un portal para cada problema",
 		"Confundir a todos con mis portales: ¡Cumplido!",
-		"No puedo usando mi potar de Archon"
+		"¿Escaleras hasta al cielo? ¿Pero por qué simplemente no usamos un portal?"
 	},
 	["DRIFTER"] = {
 		"SURFEAR, MONTAR y PLANEAR",
 		"¿Quien necesita escaleras? ¡Estamos en el espacio!",
 		"¡Vuelen! ¡Sean libres!",
 		"Surfear hasta el fin",
-		"No existe el abajo en el espacio - Salta sin preocuparte",
+		"No existe el abajo en el espacio, ¡salta sin preocuparte!",
 		"Desplaza todo, salta a la victoria",
 		"No pares, sigue desplazando escaleras",
 		"Me encanta montar plataformas",
-		"Aqui no necesito agua para surfear",
+		"Aquí no necesito agua para surfear",
 	},
 	["SPLICER"] = {
 		"TORCER, EMPALMAR y CONECTAR",
-		"Nunca te desplaces en línea recta durante demasiado tiempo.",
+		"Nunca te desplaces en línea recta durante demasiado tiempo",
 		"Empalma tu vida",
 		"El desorden ajeno es el orden de Splicer",
 		"Si que puedo conectar esas escaleras",
@@ -1213,7 +1200,7 @@ module.gui.gameover.messages = {
 		"¿Te gusta mi obra maestra? ¿No? Qué lástima; apenas estoy empezando.",
 		"El doctor me dijo que me relajara, y así es como me relajo.",
 		"Joker, toma nota. ¡Es broma! ¡Por favor, vuelve a contratarme en el circo!",
-		"¿Dónde fueran las escaleras?",
+		"¿Dónde fueron las escaleras?",
 		"¡¡¡Wwwiiiiiiiiiiiiiiiiiiii!!!",
 	},
 	["NONE"] = {
@@ -1224,7 +1211,6 @@ module.gui.gameover.messages = {
 		"No hay nada arriba.",
 		"¿Te das cuenta de que «NONE» solo pretendía ser una corrección de bugs, verdad?",
 		"Cambia de clase. O no; solo soy un mensaje, no un policía.",
-		"...",
 		"Nacido de dios y del vacío",
 		"No siento mis pies.",
 		"¿La gente necesita velocidad y altura de saltos? ¡Que noobs!",
@@ -1238,7 +1224,7 @@ module.gui.gameover.maxrank ={
 	["SAVIOUR"] = "¡Nadie se queda atras!", -- Leave no noob behind
 	["IT"] = "Hacer bromas es vivir",
 	["ANNIHILATOR"] = "¡Destruyan todo!",
-	["AETHER"] = "Entra al Nether Realm", 
+	["AETHER"] = "Entra al Reino Del Éter", 
 	["DABSFORLIF"] = "Los hechizos estan sobrevalorados",
 	["USURPER"] = "Solo me gustan todos los hechizos",
 	["ADMIRAL"] = "Orden restaurado",
@@ -1533,14 +1519,14 @@ module.tutorial = {
 	["tut_big_1"] = "¡Bienvenid@ a Crazy Stairs!",
 	["tut_big_2"] = "Primero, aprende cómo transformarte. Salta aquí para ser Patron",
 	["tut_big_3"] = "Los Patrones pueden crear escaleras, pero necesitas Mana. Aquí hay mana:",
-	["tut_big_4"] = "Puedes crear escaleras con este hechizo. Seleccionalo.",
-	["tut_big_5"] = "Todos los hechizos tiene que ser ejecutado saltando",
+	["tut_big_4"] = "Puedes crear escaleras con este hechizo. Selecciónalo.",
+	["tut_big_5"] = "Tienes que saltar para ejecutar cualquier hechizo.",
 	["tut_big_6"] = "Cool ¿cierto? Ahora transfórmate en Joker. Jokers pueden voltear escaleras.",
-	["tut_big_7"] = "Coge Mana:",
+	["tut_big_7"] = "Recoge Mana:",
 	["tut_big_8"] = "Voltear escaleras con este hechizo.",
 	["tut_big_9"] = "Algunas hechizos se usan sobre escaleras.",
 	["tut_big_10"] = "Ahora transfórmate en Keeper. Keepers puede mover escaleras.",
-	["tut_big_11"] = "Coge Mana:",
+	["tut_big_11"] = "Recoge Mana:",
 	["tut_big_12"] = "Usa este hechizo.",
 	["tut_big_13"] = "Salta en la flecha.",
 	["tut_big_14"] = "Ahora transfórmate en Wicked. Wickeds destruyen escaleras.",
@@ -1548,16 +1534,16 @@ module.tutorial = {
 	["tut_big_16"] = "Usa este hechizo",
 	["tut_big_17"] = "Puedes destruir escaleras de arriba, saltando en las debajo.",
 	["tut_big_18"] = "Ahora usa Hacker. Los Hackers se teletransportan.",
-	["tut_big_19"] = "Coge Mana:",
+	["tut_big_19"] = "Recoge Mana:",
 	["tut_big_20"] = "Usa este hechizo.",
 	["tut_big_21"] = "Saltar en la flecha.",
 	["tut_big_22"] = "Tienes que llegar al orbe arriba de todo para ganar. ¡Bien suerte!",
 
-	["tut_select"] = "Selecciona este hechizo.",
+	["tut_select"] = "Selecciona este hechizo",
 
 	["tut_small_init"] = "Salta para iniciar tutorial",
 	["tut_small_morph"] = "Salta en el pad",
-	["tut_small_collect"] = "Coge Mana",
+	["tut_small_collect"] = "Recoge Mana",
 	["tut_small_arrow"] = "Salta en la flecha",
 	["tut_small_stairs"] = "Salta en la escalera",
 	["tut_small_pellet"] = "Tocar el Orbe",
@@ -1572,9 +1558,9 @@ module.where = {
 	["stairs"] = "Se ejecuta sobre escaleras",
 	["above"] = "Se ejecuta sobre escaleras y afectan las escaleras arriba",
 	["dynamic"] = "Puede afectar los escaleras debajo y arriba tambien",
-	["both"] = "Se ejecuta en una flecha de la plataforma O en escaleras también",
-	["both2"] = "Se ejecuta en una plataforma O en escaleras también",
-	["both3"] = "Se ejecuta en una flecha de la plataforma O en escaleras también en rangos más altos.",
+	["both"] = "Se ejecuta en una flecha de la plataforma O sobre escaleras también",
+	["both2"] = "Se ejecuta en una plataforma O sobre escaleras también",
+	["both3"] = "Se ejecuta en una flecha de la plataforma O sobre escaleras también en rangos más altos.",
 	["anywhere"] = "Se ejecuta en cualquier lugar.",
 	["nowhere"] = "No necesita una ejecución.",
 
@@ -1596,7 +1582,7 @@ module.guide = {
 		["forced"] = "Se ejecuta en un intersección libre, o a través de escaleras contrarias.",
 		["halfsoft"] = "Se ejecuta en intersección libre, o a través de escaleras contrarias en rangos más altas.",
 		["soft"] = "Se ejecuta solo en un intersección libre.",
-		["soft2"] = "Se ejecuta en un intersección libre o en escaleras normales/rigeadas en rangos más altas",
+		["soft2"] = "Se ejecuta en un intersección libre o sobre escaleras normales/rigeadas en rangos más altas",
 		["hack"] = "Se ejecuta en un intersección solo con escaleras en el otro lado.",
 		["sidepass"] = "Se ejecuta en cualquier intersección, sin que ya tiene una rama.",
 	},
@@ -1654,7 +1640,7 @@ module.guide = {
 		--hack, twister, bender and flipper
 		['flip'] = "Se ejecuta en o debajo de escaleras normales, rigeadas o volteadas. Se ejecución a las escaleras de arriba se falla por cualquier razon, afectará las escaleras debajo.",
 		['normalrig'] = "Se ejecuta en o debajo de escaleras normales o rigeadas.",
-		['slide'] = "Se ejecuta en escaleras normales o rigeadas. Si hay escaleras arriba, van a ser eliminados.",
+		['slide'] = "Se ejecuta sobre escaleras normales o rigeadas. Si hay escaleras arriba, van a ser eliminados.",
 	},
 
 	["both"] = {
@@ -1662,7 +1648,7 @@ module.guide = {
 		['deltwists'] = "Se ejecuta en cualquier escalera empalmada o en una plataforma con escaleras empalmadas adyacentes. Sube tu rango a Combiner para poder restaurar escaleras desconectadas de la plataforma.",
 		['ghosted'] = "Se ejecuta en cualquier escalera normal, rigeada o fantasmizada o en una plataforma con escaleras normales, rigeadas o fantasmizadas adyacentes",
 
-		["flatten"] = "Se ejecuta en un intersección con escaleras normales o rigeadas en la dirección contrario. Se ejecuta en escaleras también.",
+		["flatten"] = "Se ejecuta en un intersección con escaleras normales o rigeadas en la dirección contrario. Se ejecuta sobre escaleras también.",
 		
 		--Hiding these because it's very redundant info and it saves time. -Dummy
 		["archpatron"] = "",--"Patron's Create Stairs (when used on arrows) or Shrink Stairs (when used on stairs)",
@@ -1847,14 +1833,14 @@ module.serverfeedback = {
 	["mythiefrig"] = "Has robado 1 Mana de %s",
 	["notthiefrig"] = "%s ya no es un Thief, Mana no robado.",
 	["leftthiefrig"] = "El Thief ha salido del juego, Mana no robado.",
-	["hereticrig"] = "¡Haz sido poseíd@!",
+	["hereticrig"] = "¡Has sido poseíd@!",
 	["archonrig"] = "¡Teletransporte de fase!",
 	["drifterrig"] = "¡Las escaleras están girando!",
 	["splicerrig"] = "¡Las escaleras están conectando!",
 	["necrorig"] = "¡Las escaleras están desapareciendo!",
-	["reaverrig"] = "¡Haz sido reflejad@!",
-	["gremlinrig"] = "¡Haz sido hipnotizad@!",
-	["reveal"] = "¡Haz revelado escaleras invisibles!",
+	["reaverrig"] = "¡Has sido reflejad@!",
+	["gremlinrig"] = "¡Has sido hipnotizad@!",
+	["reveal"] = "¡Has revelado escaleras invisibles!",
 
 	--drifer lifts
 	["boosted"] = "¡Elevador impulsado!",
@@ -1862,7 +1848,7 @@ module.serverfeedback = {
 	["noupplatform"] = "No se puede impulsar, no hay más plataformas arriba",
 
 	--mana overload
-	["overstarted"] = "¡Haz activado Sobrecarga de Mana!",
+	["overstarted"] = "¡Has activado Sobrecarga de Mana!",
 	["overended"] = "Sobrecarga de Mana finalizada",
 
 	--mana share
@@ -2154,7 +2140,7 @@ module.eventspells = {
 
 module.spells.extras = {
 
-	["Prompt"] = "Cliquear un hechizo para aprender como usarlo",
+	["Prompt"] = "Pulsa un hechizo para aprender como usarlo",
 	["Title1"] = "Hechizos básicos",
 	["Title2"] = "Hechizos ultimatum únicos",
 	["Title3"] = "Hechizos ultimatum comunes",
@@ -2222,7 +2208,7 @@ module.gui.gameover.extras = {
 	["possessed"] = "¡Esos Heretics fastidiosos!",
 	["hypnotised"] = "¿Qué pasó? ¿Dónde estoy?",
 	--NEW
-	["reflected"] = "¡Libérame!",
+	["reflected"] = "¡¡Libérame!!",
 	--END NEW
 	["new"] = "Nuevo rango adquirido: %s",
 
