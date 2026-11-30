@@ -1217,7 +1217,7 @@ module.gui.gameover.messages = {
 
 module.gui.gameover.maxrank ={
 
-	["SAVIOUR"] = "¡Nadie se queda atás!", -- Leave no noob behind
+	["SAVIOUR"] = "¡Nadie se queda atrás!", -- Leave no noob behind
 	["IT"] = "Hacer bromas es vivir",
 	["ANNIHILATOR"] = "¡Destruyan todo!",
 	["AETHER"] = "Entra al Reino Del Éter", 
