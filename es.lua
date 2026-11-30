@@ -1,4 +1,4 @@
---VERSION 4.4--
+--VERSION 4.4.10--
 --SPANISH--
 
 local TowerData = require(game.ReplicatedFirst:WaitForChild('DataModules'):WaitForChild('TowerData'))
@@ -153,14 +153,14 @@ module.gui.stats = {
 	["128721686760593"] = "Soy la razón por la cual esto se llama Crazy Stairs",
 	["2124702952"] = "Tomaré el ascensor",
 	["3121101516427751"] = "El entrelazamiento",
-	["2124702942"] = "¡Nadie se queda atras!",
+	["2124702942"] = "¡Nadie se queda atrás!",
 	["2124702950"] = "Illuminati confirmado",
-	["2124702951"] = "Mio, mio, todo MIO!",
-	["1165646024608180"] = "Somos UNOS",
+	["2124702951"] = "Mío, mío, ¡todo MÍO!",
+	["1165646024608180"] = "Somos UNO",
 	["2303731210592278"] = "¡Alzaos, alzaos, ALZAOS!",
-	["2124702949"] = "Excomunicación",
+	["2124702949"] = "Excomunión",
 	["2124702943"] = "Hacer bromas es vivir",
-	["2124702948"] = "Los hechizos estan sobrevalorados",
+	["2124702948"] = "Los hechizos están sobrevalorados",
 	["2124826876"] = "Círculo Perfecto",
 	["2124645341"] = "Logro secreto",
 	["2126893403"] = "Logro muy secreto",
@@ -1217,21 +1217,21 @@ module.gui.gameover.messages = {
 
 module.gui.gameover.maxrank ={
 
-	["SAVIOUR"] = "¡Nadie se queda atras!", -- Leave no noob behind
+	["SAVIOUR"] = "¡Nadie se queda atás!", -- Leave no noob behind
 	["IT"] = "Hacer bromas es vivir",
 	["ANNIHILATOR"] = "¡Destruyan todo!",
 	["AETHER"] = "Entra al Reino Del Éter", 
-	["DABSFORLIF"] = "Los hechizos estan sobrevalorados",
+	["DABSFORLIF"] = "Los hechizos están sobrevalorados",
 	["USURPER"] = "Solo me gustan todos los hechizos",
 	["ADMIRAL"] = "Orden restaurado",
-	["OUTLAW"] = "Mio, mio, todo MIO!",
+	["OUTLAW"] = "Mío, mío, ¡todo MÍO!",
 	["ZERO"] = "Rootkit instalado",
-	["EXILED"] = "Excomunicación",
+	["EXILED"] = "Excomunión",
 	["ILLUMINATI"] = "Illuminati confirmado",
 	["STRIDER"] = "Tomaré el elevador",
 	["DEATHBRINGER"] = "¡Alzaos, alzaos, ALZAOS!",
-	["OPTIMUS"] = "El Entrelazamiento",
-	["ILLUSION"] = "Somos UNOS",
+	["OPTIMUS"] = "El entrelazamiento",
+	["ILLUSION"] = "Somos UNO",
 	["DAEMON"] = "Soy la razón por la cual esto se llama Crazy Stairs", -- You spin me round and round
 	["BLACK HOLE"] = "????¿¿¿¿??¿", -- The nothingness
 
