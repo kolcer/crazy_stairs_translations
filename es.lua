@@ -305,7 +305,7 @@ module.spells.names = {
 	["portal"] = "Crear portal",
 
 	["summoner"] = "Invocador",
-	["patronevent"] = "Sobrecarga de Escaleras",
+	["patronevent"] = "Sobrecarga",
 	["patronaltevent"] = "Encogimiento",
 
 	--JOKER 
@@ -317,8 +317,8 @@ module.spells.names = {
 	["trap"] = "Crear trampa",
 
 	["flipper"] = "Volteador",
-	["jokerevent"] = "Ocultación",
-	["jokeraltevent"] = "Voltéalas Todas",
+	["jokerevent"] = "Ceguera",
+	["jokeraltevent"] = "Todo Al Revés",
 
 	--WICKED
 	["destroy"] = "Destruir escaleras",
@@ -341,7 +341,7 @@ module.spells.names = {
 	["rig"] = "Movimiento aleatorio",
 
 	["ascension"] = "Ascendedor",
-	["keeperevent"] = "Baraja",
+	["keeperevent"] = "Barajeo",
 	["keeperaltevent"] = "Restauración",
 
 	--SPECTRE
@@ -353,7 +353,7 @@ module.spells.names = {
 	["vertical"] = "Teletransporte vertical",
 
 	["traveller"] = "Reluciente",
-	["spectreevent"] = "Baraja Fantasma",
+	["spectreevent"] = "Barajeo Fantasmal",
 	["spectrealtevent"] = "Reino Del Éter",
 
 	--HACKER
@@ -364,9 +364,9 @@ module.spells.names = {
 	["slideup"] = "Hackear escaleras opuestas", 
 	["glitch"] = "Glichear escaleras",
 
-	["hack"] = "Speedhack",
-	["hackerevent"] = "Mecanización",
-	["hackeraltevent"] = "Brecha",
+	["hack"] = "supervelocidad.bat",
+	["hackerevent"] = "revoluciónindustrial.exe",
+	["hackeraltevent"] = "velocidadmáxima.exe",
 
 	--THIEF
 	["steal"] = "Robar escaleras",
@@ -482,7 +482,7 @@ module.spells.names = {
 
 	--ARCHITECT
 	["archpatron"] = "Crear o Encoger",
-	["archarchon"] = "Portalizar escaleras o Plataforma",
+	["archarchon"] = "Portal en escaleras o Plataforma",
 	["archthief"] = "Robar o Colocar",
 	["archnecro"] = "Crear Dual o Quitar alma",
 	["archhacker"] = "Mecanizar o Hackear",
@@ -521,7 +521,7 @@ module.spells.descriptions = {
 	["summoner"] = timed .. "Te permite crear tantas escaleras como quieras por 1 minuto, tal y como lo harías con el hechizo Crear Escaleras." .. string.format(timedExtra,RankData.PATRON[7].name,"Patrons",RankData.PATRON[3].name),
 	["patronrigevent"] = rig .. "en escaleras con Patron Rig. Cuando estas sean activadas incrementarán el Mana de quien lo toque por 1. Si el jugador tiene la cantidad de Mana máxima, las escaleras no se activarán. Después de activarlas, las escaleras se volverán normales.",
 	["patronevent"] = fill,
-	["patronaltevent"] = event .. "Encoger escaleras.",
+	["patronaltevent"] = event .. "Encoger",
 	["patronmode"] = string.format(mode,"Patron","Patron Rig","Encoger"),
 	["patronrefill"] = overload,
 	["patronunion"] = union,
@@ -537,7 +537,7 @@ module.spells.descriptions = {
 	["flipper"] = timed .. "Te permite voltear cuantas escaleras quieras por 1 minuto. Si se encuentra alguna escalera arriba también será volteada, si no, la de abajo." .. string.format(timedExtra,RankData.JOKER[7].name,"Jokers",RankData.JOKER[3].name),
 	["jokerrigevent"] = rig .. "en escaleras con Joker Rig. Cuando estas sean activadas se voltearán automáticamente.",
 	["jokerevent"] = event .. "Hacer invisibles las escaleras. Los mensajes que usualmente se muestran cuando se encuentra alguna no se mostrarán para evitar spam.",
-	["jokeraltevent"] = event .. "Voltear escaleras.",
+	["jokeraltevent"] = event .. "Voltear.",
 	["jokermode"] = string.format(mode,"Joker","Joker Rig","Invisible y Volteador"),
 	["jokerrefill"] = overload,
 	["jokerunion"] = union,
@@ -546,13 +546,13 @@ module.spells.descriptions = {
 	["destroy"] = "Este hechizo destruye escaleras. A diferencia de otros hechizos, este funciona en cualquier tipo de escaleras. Sube de rango a Vile para usar este hechizo gratis. Sube de rango a Vicious para obtener 1 Mana cada vez que destruyes escaleras especiales. Sube de rango a Annihilator para destruir escaleras hechizadas.",
 	["destroyabove"] = "Este hechizo destruye las escaleras de arriba. A diferencia de otros hechizos, este funciona en cualquier tipo de escaleras. Sube de rango a Vicious para obtener 1 Mana cada vez que destruyes escaleras especiales. Sube de rango a Annihilator para destruir escaleras hechizadas.",
 	["bend"] = "Este hechizo dobla escaleras hacia arriba. Utilízalo para obtener acceso a plataformas superiores.",
-	["damage"] = "Este hechizo transforma las escaleras de arriba en un obby, removiendo la mayoría de los peldaños. Antes de probarlos, recuerda sobre el cooldown de salto. Sube de rango a Destroyer para caminar en obbies tal y como le harías en escaleras normales.",
+	["damage"] = "Este hechizo transforma las escaleras de arriba en un obby, removiendo la mayoría de los peldaños. Antes de intentar, recuerda sobre el cooldown de salto. Sube de rango a Destroyer para caminar en obbies tal y como le harías en escaleras normales.",
 	["flatten"] = "Este hechizo dobla escaleras hacia abajo. Utilízalo para obtener acceso a la plataforma opuesta.",
 	["wall"] = "Este hechizo crea uan pared de energía + un puente a la plataforma opuesta por 60 segundos. Solo Wickeds pueden ir en medio de la pared y del puente.",
 
 	["bender"] = timed .. "Te permite doblar escaleras hacia arriba tantas veces quieras por 1 minuto. Ambas las escaleras en las que estes y las de arriba serán dobladas a la vez si los requisitos son cumplidos." .. string.format(timedExtra,RankData.WICKED[7].name,"Wickeds",RankData.WICKED[3].name),
 	["wickedrigevent"] = rig .. "en escaleras con Wicked Rig. Cuando estas sean activadas, se destruirán automáticamente. Sube de rango a Devil para caminar en Wicked Rigs sin activarlas.",
-	["wickedevent"] = event .. "Destruir escaleras. La regeneración no será activada.",
+	["wickedevent"] = event .. "Destruir. La regeneración no será activada.",
 	["wickedaltevent"] = "Este es un hechizo de evento. Destruirá TODAS las escaleras en el juego. Sin excepciones. La regeneración será activada.",
 	["wickedmode"] = string.format(mode,"Wicked","Wicked Rig","Dobladores"),
 	["wickedrefill"] = overload,
@@ -570,7 +570,7 @@ module.spells.descriptions = {
 	["keeperrigevent"] = rig .. "en escaleras con Keeper Rig. Cuando estas sean activadas, se moverán o rotarán en una dirección aleatoria. Sube de rango a Operator para que los Keeper Rigs que actives nunca vayan hacia abajo. Sube de rango a Sentinel para caminar en Keeper Rigs sin activarlos.",
 	["keeperevent"] = "Este es un hechizo de evento. Antes de invocarlo deberás escoger el modo suave o forzado. En modo suave, este hechizo moverá o rotará todas las escaleras en una dirección aleatoria sin destruir nada en el proceso. En modo forzado, este hechizo moverá o rotará todas las escaleras en una dirección aleatoria destruyendo cualquier escalera en el camino.",
 	["keeperaltevent"] = "Este es un hechizo de evento. Restaurará todas las escaleras en el juego, incluyendo a las hechizadas. A diferencia de la Purga las intersecciones hechizadas no serán removidas.",
-	["keepermode"] = string.format(mode,"Keeper","Keeper Rig","Movimiento Forzado o Girar"),
+	["keepermode"] = string.format(mode,"Keeper","Keeper Rig","Movimiento Forzado o Rotar"),
 	["keeperrefill"] = overload,
 	["keeperunion"] = union,
 
@@ -585,7 +585,7 @@ module.spells.descriptions = {
 	["traveller"] = timed .. "Te permite usar tantas veces quieras el hechizo de teletransportación horizontal por 1 minuto." .. string.format(timedExtra,RankData.SPECTRE[7].name,"Spectres",RankData.SPECTRE[3].name),
 	["spectrerigevent"] = rig .. "en escaleras con Spectre Rig. Cuando estas sean activadas, tendrán un chance del 50% de volverse fantasma. Sube de rango a Vision para poder caminar en Spectre Rigs sin activarlas.",
 	["spectreevent"] = "Este es un hechizo de evento. Antes de invocarlo deberás escoger el modo suave o forzado. En modo suave, este hechizo moverá o rotará todas las escaleras normales en una dirección aleatoria sin destruir nada en el proceso. En modo forzado, este hechizo moverá o rotará todas las escaleras normales en una dirección aleatoria destruyendo cualquier escalera en el camino.",
-	["spectrealtevent"] = event .. "Convertir en escaleras fantasma. Sube de rango a Aether para caminar en escaleras fantasma.",
+	["spectrealtevent"] = event .. "Fantasmizar. Sube de rango a Aether para caminar en escaleras fantasma.",
 	["spectremode"] = string.format(mode,"Spectre","Spectre Rig","Movimiento Fantasma Suave o Girar"),
 	["spectrerefill"] = overload,
 	["spectreunion"] = union,
@@ -632,9 +632,9 @@ module.spells.descriptions = {
 
 	["splitter"] = timed .. "Te permite crear cuantas portales de plataformas quieras por 1 minuto." .. string.format(timedExtra,RankData.ARCHON[7].name,"Archons",RankData.ARCHON[3].name), 
 	["archonrigevent"] = rig .. "en escaleras con Archon Rig. Cuando estas sean activadas, teletransportarán al jugador en la dirección en la que esté caminando, cruzando en medio de las escaleras en el camino. Después de ser activadas, las escaleras se volverán normales.",
-	["archonevent"] = event .. "Portales aleatoria.",
+	["archonevent"] = event .. "Portal aleatoria.",
 	["archonaltevent"] = event .. "Portal vertical.",
-	["archonmode"] = string.format(mode,"Archon","Archon Rig","División Aleatoria"),
+	["archonmode"] = string.format(mode,"Archon","Archon Rig","Portal Aleatoria"),
 	["archonrefill"] = overload,
 	["archonunion"] =  union,
 
@@ -648,8 +648,8 @@ module.spells.descriptions = {
 
 	["riser"] = timed .. "Te permite crear cuantos elevadores verticales quieras por 1 minuto. También puedes impulsar elevadores con este hechizo si tienes el rango necesario." .. string.format(timedExtra,RankData.DRIFTER[7].name,"Drifters",RankData.DRIFTER[3].name), 
 	["drifterrigevent"] = rig .. "en escaleras con Drifter Rig. Cuando estas sean activadas, girarán. Sube de rango a Voyager para ganar inmunidad a este rig.",
-	["drifterevent"] = event .. "Desplazar aleatoriamente.",
-	["drifteraltevent"] = event .. "Levantar escaleras, permitiendote pasar debajo de ellas.",
+	["drifterevent"] = event .. "Desplazar.",
+	["drifteraltevent"] = event .. "Levantar, permitiendote pasar debajo de ellas.",
 	["driftermode"] = string.format(mode,"Drifter","Drifter Rig","Desplazar"),
 	["drifterrefill"] = overload,
 	["drifterunion"] = union,
@@ -664,8 +664,8 @@ module.spells.descriptions = {
 
 	["malediction"] = timed .. "Te permite crear cuantas escaleras hechizadas quieras por 1 minuto." .. string.format(timedExtra,RankData.HERETIC[7].name,"Heretics",RankData.HERETIC[3].name), 
 	["hereticrigevent"] = rig .. "en escaleras con Heretic Rig. Cuando estas sean activadas, poseerán al jugador que las activen. Deberán encontrar Mana para liberarse. Los jugadores poseídos no pueden usar hechizos. Sube de rango a Unbeliever para ganar inmunidad a este rig. Sube de rango a Exiled para obtener 1 Mana cada vez que un jugador sea poseido.",
-	["hereticevent"] = "Este es un hechizo de evento. Transformará todas las escaleras en cisma aleatoria.",
-	["hereticaltevent"] = event .. "Hechizar escaleras.",
+	["hereticevent"] = "Este es un hechizo de evento. Transformará todas las escaleras en una cisma aleatoria.",
+	["hereticaltevent"] = event .. "Hechizar.",
 	["hereticmode"] = string.format(mode,"Heretic","Heretic Rig","Cismas"),
 	["hereticrefill"] = overload,
 	["hereticunion"] =  union,
@@ -680,9 +680,9 @@ module.spells.descriptions = {
 
 	["twister"] = timed .. "Te permite dividir cualquier escalera durante un minuto. Variante del hechizo va a estar elegido automáticamente" .. string.format(timedExtra,RankData.SPLICER[7].name,"Splicers",RankData.SPLICER[3].name), 
 	["splicerrigevent"] = rig .. "en escaleras con Splicer Rig. Cuando estas sean activadas, empalmará en un dirección aleatoria. Sube tu rango a Assembler para poder tener immunidad a ese rig.",
-	["splicerevent"] = event .. "Empalmar aleatoriamente.",
+	["splicerevent"] = event .. "Empalme aleatorio.",
 	["spliceraltevent"] = event .. "Partir hacia adelante",
-	["splicermode"] = string.format(mode,"Splicer","Splicer Rig","Empalmar Aleatoriamente"),
+	["splicermode"] = string.format(mode,"Splicer","Splicer Rig","Empalme aleatorio"),
 	["splicerrefill"] = overload,
 	["splicerunion"] = union,
 
@@ -786,7 +786,7 @@ module.gui.ranks = {
 
 	--none
 
-	["none_1"] = "No has elegido una clase!",
+	["none_1"] = "¡No has elegido una clase!",
 	["none_2"] = "Para usar hechizos, ¡DEBERÍAS elegir una clase!",
 
 	--NEW
@@ -825,7 +825,7 @@ module.gui.ranks = {
 	["PATRON"] = {
 		[4] = "Puedes crear puentes en cualquier dirección.",
 		[5] = "Puedes reconstruir cualquier escalera especial.",
-		[6] = "El costo del hechizo Llamar al Orbe será reducido a 2 Mana.",
+		[6] = "El costo de llamar al Orbe será reducido a 2 Mana.",
 		[8] = "Si no tienes Mana, salta en una plataforma para ser bendecido con 1 Mana.",
 		[9] = "Al llamar al orbe, viajará el doble de rápido hacia ti.",
 	}, 
@@ -844,14 +844,14 @@ module.gui.ranks = {
 		[9] = "Ahora puedes destruir escaleras hechizadas.",
 	},
 	["SPECTRE"] = { 
-		[4] = "Recibiras 1 Mana extra cuando tu recolectes mana con tu fantasma.", 
-		[5] = "El hechizo Fantasmizar Escaleras ahora es gratis.",
+		[4] = "Recibiras 1 Mana extra cuando tu recoges Mana con tu fantasma.", 
+		[5] = "El hechizo Fantasmizar ahora es gratis.",
 		[6] = "Ahora puedes finalizar la escalada tocando el orbe con tu fantasma.",
 		[8] = "Ahora tienes la opción de evitar activar Spectre Rigs.", 
-		[9] = "Ahora puedes caminar en escaleras fantasma.",
+		[9] = "Ahora puedes caminar en escaleras fantasmizadas.",
 	},
 	["KEEPER"] = {
-		[4] = "El hechizo MOVER ALEATORIAMENTE y los Move Rigs que activen, nunca harán que las escaleras se muevan hacia abajo.",
+		[4] = "El hechizo Movimiento Aleatorio y los Keeper Rigs que activen, nunca harán que las escaleras se muevan hacia abajo.",
 		[5] = "Ahora puedes mover cualquier escalera especial.",
 		[6] = "El hechizo Restaurar ahora es gratis.", 
 		[8] = "Ahora tienes la opción de evitar activar Keeper Rigs.",
@@ -859,8 +859,8 @@ module.gui.ranks = {
 	},
 	["HACKER"] = { 
 		[4] = "Tienes el opción de tener immunidad a los escaleras mecánicas.",
-		[5] = "Tu hechizo de IMPULSO HORIZONTAL será 50% más rápido.",
-		[6] = "Tu hechizo de DESTELLO será 50% más rápido.", 
+		[5] = "Tu hechizo de Impulso Horizontal será 50% más rápido.",
+		[6] = "Tu hechizo de Destello será 50% más rápido.", 
 		[8] = "Ahora tienes la opción de evitar activar Hacker Rigs.",
 		[9] = "Si hay al menos 1 intersección libre, usar un glitch en el nivel superior rematerializará las escaleras a lado del orbe.", 
 	},
@@ -874,7 +874,7 @@ module.gui.ranks = {
 	["ARCHON"] = {
 		[4] = "Ahora puedes lanzar el hechizo Quitar Portal en plataformas.",
 		[5] = "El hechizo Quitar Portal ahora es gratis.",
-		[6] = "los portales nunca te teletransportarán hacia abajo.",
+		[6] = "Los portales que vayan hacia abajo no te teletransportan.",
 		[8] = "Ahora puedes lanzar hechizos en escaleras ya conectadas con portal.",
 		[9] = "Ahora tienes la opción de evitar teletransportes en todos los portales excepto las que van hacia arriba.",
 	},
@@ -888,8 +888,8 @@ module.gui.ranks = {
 	["HERETIC"] = {
 		[4] = "Cuando no tengas Mana, puedes tocar una escalera hechizada para deshechizarlas y recibir 1 Mana.",
 		[5] = "Ahora eres inmune a los Heretic Rigs.",
-		[6] = "Ahora puedes lanzar el hechizo PARPADEO para deshechizar una intersección.",
-		[8] = "Los hechizos CREAR ESCALERAS HECHIZADAS y MALEDICTOR ahora pueden demoler escaleras hechizadas que se crucen en su camino.",
+		[6] = "Ahora puedes lanzar el hechizo Parpadeo para deshechizar una intersección.",
+		[8] = "Los hechizos Crear Escaleras Hechizadas y Maledictor ahora pueden demoler escaleras hechizadas que se crucen en su camino.",
 		[9] = "Recibirás Mana cada vez que alguien sea poseído.",
 	},
 	["SPLICER"] = {
@@ -947,11 +947,11 @@ module.gui.ranks = {
 		[2] = "EXCEPCIÓN! SOLO obtendrás Mana bonus, cuando los drones esten el modo CHAMELEON.",
 		[3] = "Cambiar tu clase es mas rápido ahora.",
 		[4] = "Tus manos brillarán de color morado, ocultando tus motivos.",
-		[5] = "Los hechizos CREAR ESCALERAS FALSAS y CREAR ESCALERAS tendrán el mismo color.",
+		[5] = "Los hechizos Crear escaleras y Crear escaleras falsas tendrán el mismo color.",
 		[6] = "Ahora puedes lanzar algunos hechizos rechazados.",
 		[7] = "Ahora puedes lanzar más hechizos rechazados",
 		[8] = "Cambiar de clase es completamente irreconocible ahora.",
-		[9] = "Ahora puedes lanzar el hechizo CHAMELEON RIG. (multimonedas requeridas)",
+		[9] = "Ahora puedes lanzar el hechizo CHAMELEON RIG con multimonedas",
 	},
 
 
@@ -985,21 +985,21 @@ module.gui.settings = {
 	["Morph"] = "Mostrar Animación de transformación al usar Deceiver o Usurper",
 	["ManaLimit"] = "Reduce tu propia capacidad de Mana",
 
-	["KChoices"] = "Mostrar Ventana De Dirección De Selección Para Keeper",
-	["HChoices"] = "Mostrar Ventana De Dirección De Selección Para Hacker",
-	["AChoices"] = "Mostrar Ventana De Dirección De Selección Para Archon",
-	["SChoices"] = "Mostrar Ventana De Dirección De Selección Para Splicer",
-	["GChoices"] = "Mostrar Ventana De Dirección De Selección Para Gremlin",
+	["KChoices"] = "Mostrar interfaz de seleccionar dirección para Keeper",
+	["HChoices"] = "Mostrar interfaz de seleccionar dirección para Hacker",
+	["AChoices"] = "Mostrar interfaz de seleccionar dirección para Archon",
+	["SChoices"] = "Mostrar interfaz de seleccionar dirección para Splicer",
+	["GChoices"] = "Mostrar interfaz de seleccionar dirección para Gremlin",
 	--new
-	["CChoices"] = "Mostrar Ventana De Dirección De Selección Para Chameleon",
+	["CChoices"] = "Mostrar interfaz de seleccionar dirección para Chameleon",
 	--endnew
 
 
-	["List"] = "Mostrar Lista De Jugadores Animada en vez de la lista normal de Roblox",
-	["SwitchBack"] = "Cambiar automaticamente a Hechizos Básicos después de ejecutar en hechizo ultimatum",
+	["List"] = "Mostrar lista de jugadores animada en vez de la lista normal de Roblox",
+	["SwitchBack"] = "Cambiar automáticamente a Hechizos Básicos después de ejecutar en hechizo ultimatum",
 	["SafeCancel"] = "Mostrar confirmación al cancelar un hechizo ultimatum cronometrado",
 	["Multi"] = "Mostrar tus Multimonedas después de una escalada si te sobra Multimonedas",
-	["UISize"] = "Tamaño del interfaz"
+	["UISize"] = "Tamaño del interfaz (%)"
 	--END NEW
 
 }
@@ -1007,16 +1007,12 @@ module.gui.settings = {
 module.gui.gameover = {}
 
 module.gui.gameover.results = {
-
 	["time"] = "TIEMPO",
 	["cTime"] = "RÉCORD DE %s", --%s will be replaced by the used class
 	["cClimbs"]	= "ESCALADAS DE %s", --%s will be replaced by the used class
-	["tClimbs"] = "ESCALADAS EN TOTAL",
-	["tTokens"] = "%s MONEDAS",	--%s will be replaced by the used class	(or multi)
-	["spells"] = "HECHIZOS LANZADOS",	--amount
-	["rRank"] = "PUESTO EN LA CARRERA",--if any
-	--END NEW
-
+	["tokens"] = "MONEDAS",
+	["rank"] = "RANGO ACTUAL",
+	["role"] = "RANGO UNIVERSAL",
 }
 
 module.gui.gameover.messages = {
@@ -1972,7 +1968,7 @@ module.serverbroadcast = {
 	["found"] = "¡%s ha encontrado las escaleras invisibles de %s!",
 	["disco"] = "%s esta disfrutando la música disco de %s.",
 	["trap"] = "%s cayó en la trampa de %s.",
-	["obby"] = "%s esta probando el obby de %s.",
+	["obby"] = "%s esta intentando el obby de %s.",
 	["default"] = "Los drones estan de vuelta en el modo por defecto.",
 	["reg"] = "La torre se está regenerando",
 	["done"] = "Regeneración completada.",
@@ -1982,7 +1978,7 @@ module.serverbroadcast = {
 	--["falsestart"] = "False Start", --removed
 	--["countdown"] = "Race in %d seconds!", --removed
 	--["noplayers"] = "No racing players, infinite mode will not start!", --removed
-	["nojoin"] = "La carrera esta cerrada - no más jugadores nuevos se pueden unir.",
+	["nojoin"] = "La carrera esta cerrada, no más jugadores nuevos se pueden unir.",
 	--["allfalse"] = "All players have False Started!", --removed
 	["safety"] = "Los niveles de la torre han cambiado. La carrera no empezará.",
 	["leader"] = "¡%s ha tomado la delantera!",
@@ -2042,9 +2038,9 @@ module.switchon = {
 	["WICKED1"] = "Ya no activarás Wicked Rigs",
 	["KEEPER1"] = "Ya no activarás Keeper Rigs",
 	["SPECTRE1"] = "Ya no activarás Spectre Rigs",
-	["HACKER1"] = "Imunidad de escaleras mecánicas activadas",
-	["HACKER2"] = "Imunidad de escaleras mecánicas y rigs activadas",
-	["ARCHON1"] = "Solo los portales que van hacía arriba te teletransportarán",
+	["HACKER1"] = "Inmunidad de escaleras mecánicas activadas",
+	["HACKER2"] = "Inmunidad de escaleras mecánicas y rigs activadas",
+	["ARCHON1"] = "Portales que no vayan hacia arriba no te afectan",
 	["DRIFTER1"] = "Ya no activarás Drifter Rigs",
 	["SPLICER1"] = "Ya no activarás Splicer rigs",
 	--["REAVER1"] = "You will no longer trigger below Reaver Rigs.", --removed
@@ -2061,7 +2057,7 @@ module.switchoff = {
 	["SPECTRE1"] = "Ahora activarás Spectre Rigs",
 	["HACKER1"] = "Imunidad de escaleras mecánicas desactivadas",
 	["HACKER2"] = "Imunidad de escaleras mecánicas y rigs desactivadas",
-	["ARCHON1"] = "Ahora todas los portales excepto las que van abajo te teletransportarán",
+	["ARCHON1"] = "Todos los portales te afectan",
 	["DRIFTER1"] = "Ahora activarás Drifter Rigs",
 	["SPLICER1"] = "Ahora activarás Splicer Rigs",
 	--["REAVER1"] = "You will now trigger below Reaver Rigs.", --removed
@@ -2106,8 +2102,8 @@ module.eventspells = {
 	["thiefaltevent"] = "¡%s ha creado ramas alrededor del torre!",
 
 	["archonrigevent"] = "¡%s ha implementado a todas las escaleras normales UN PORTAL!",
-	["archonevent"] = "¡%s ha portalizado aleatoriamente todas las escaleras normales!",
-	["archonaltevent"] = "¡%s ha portalizado verticalmente todas las escaleras normales!",
+	["archonevent"] = "¡%s ha conectado aleatoriamente todas las escaleras normales con un portal!",
+	["archonaltevent"] = "¡%s ha conectado verticalmente todas las escaleras normales con un portal!",
 
 	["drifterrigevent"] = "¡%s ha implementado a todas las escaleras normales EL HECHIZO GIRAR!",
 	["drifterevent"] = "¡%s ha desplazado aleatoriamente todas las escaleras normales!",
