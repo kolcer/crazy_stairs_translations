@@ -131,13 +131,13 @@ module.gui.stats = {
 	["2124480172"] = "Truco de Joker",
 	["2124637294"] = "Viaje de Drifter",
 	["2124517579"] = "Robo de Thief",
-	["4464785885277417"] = "Torce de Splicer",
+	["4464785885277417"] = "Torsión de Splicer",
 	["2124480174"] = "Orden de Keeper",
 	["2124637293"] = "Conexión de Archon",
 	["2124517578"] = "Código de Hacker", -- Hacker's Exploit 
 	["707445818894757"] = "Espiral de Gremlin",
 	["2124480171"] = "Orgullo de Patron",
-	["1407551481032773"] = "Reflección de Reaver",
+	["1407551481032773"] = "Reflexión de Reaver",
 	["2124637295"] = "Hechizo de Heretic",
 	["1885715582646280"] = "Ritual de Necromancer",
 	["2124480175"] = "Lógica de Muggle",
@@ -152,7 +152,7 @@ module.gui.stats = {
 	["2124702946"] = "Orden restaurado",
 	["128721686760593"] = "Soy la razón por la cual esto se llama Crazy Stairs",
 	["2124702952"] = "Tomaré el ascensor",
-	["3121101516427751"] = "El Entrelazamiento",
+	["3121101516427751"] = "El entrelazamiento",
 	["2124702942"] = "¡Nadie se queda atras!",
 	["2124702950"] = "Illuminati confirmado",
 	["2124702951"] = "Mio, mio, todo MIO!",
@@ -171,7 +171,7 @@ module.gui.stats = {
 module.gui.questions = {
 	["cancel"] = "¿Quieres cancelar este hechizo cronometrado? Las monedas no serán reembolsadas.",
 	["tutorial"]= "¿Volver a hacer el tutorial?",
-	["skip"] = "¿Saltar el tutorial?",
+	["skip"] = "¿Omitir el tutorial?",
 	["reshuffle"] = "¿Quieres que las escaleras eviten las colisiones mientras se mueven? Si no, cualquier escalera en el camino será destruida.",
 	["tonormal"] = "%s no se puede usar en Torre Básica. ¿Quieres teletransportar a la Torre Normal?",
 	["raceconfirm"] = "¿Seguro que quiéres participar en la carrera? ¡Te teletransportarás al fondo de la torre!",
@@ -306,7 +306,7 @@ module.spells.names = {
 	["portal"] = "Crear portal",
 
 	["summoner"] = "Invocador",
-	["patronevent"] = "Sobrecarga",
+	["patronevent"] = "La Sobrecarga",
 	["patronaltevent"] = "Encogimiento",
 
 	--JOKER 
@@ -449,7 +449,7 @@ module.spells.names = {
 	["merge"] = "Unión Reaver",
 	["oneway"] = "Escaleras cristales de arriba",
 
-	["reflection"] = "Reflección",
+	["reflection"] = "Reflexión",
 	["reaverevent"] = "Encrucijada",
 	["reaveraltevent"] = "Vitrificación",
 
@@ -470,14 +470,14 @@ module.spells.names = {
 	--CHAMELEON
 	["cork"] = "Escaleras sacacorchos",
 	["warp"] = "Atraer escaleras",
-	["chamdown"] = "Mover escaleras abajo",
+	["chamdown"] = "Mover escaleras hacia abajo",
 	["chamdraw"] = "Puente levadizo",
 	["chamdrawabove"] = "Puente levadizo de arriba",
 	["oneways"] = "Escaleras unidireccionales",
 
 	--NEW
 
-	["mugglereg"] = "Regenerando Torre",
+	["mugglereg"] = "Regenerando la torre...",
 	["mugglecd"] = "Tiempo de espera de los eventos",
 	["share"] = "Compartir Mana (necesitas 2 Mana como mín.)",
 
