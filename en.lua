@@ -1239,8 +1239,8 @@ module.gui.gameover.credits = {
 	["music"] = "MUSIC:",
 
 
-	["climb"] = "Climb music",
-	["endgame"] = "Endgame music",
+	["climb"] = "climb music",
+	["endgame"] = "endgame music",
 	["ghost"] = "Ghost Union music",
 	["disco"] = "Disco Stairs music",
 	["elevator"] = "Elevator music", --drifter platforms
