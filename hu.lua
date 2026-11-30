@@ -983,7 +983,7 @@ module.gui.gameover.results = {
 	["levels"] = "ELÉRT SZINTEK",
 	["cClimbs"] = "MÁSZÁSAID %s-KÉNT", --%s will be replaced by the used class
 	--["tClimbs"] = "ENNYI MÁSZÁSOD VAN ÖSSZEVONVA",
- ["Tokens"] = "ZSETONJAID",
+ ["tokens"] = "ZSETONJAID",
 	--["spells"] = "ENNYI VARÁZSLATOT HASZNÁLTÁL", amount
 	--["rRank"] = "HELYEZÉSED VERSENYBEN",if any
 }
