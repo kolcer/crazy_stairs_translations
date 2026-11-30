@@ -996,25 +996,12 @@ module.gui.gameover = {}
 
 module.gui.gameover.results = {
 
-	["class"] = "ТВОЙ КЛАСС",
 	["time"] = "ВРЕМЯ ПОДЪЁМА",
-	["climbs"] = "ЗАСЧИТАНО ПОДЪЁМОВ",
-	["tokens"] = "ЗАСЧИТАНО ТОКЕНОВ",
-	["rank"] = "ТЕКУЩИЙ РАНГ",
-
-	--NEW
-	["role"] = "ТВОЙ ОБЩИЙ РАНГ",
-	["classic"] = "РЕКОРД В КЛАССИЧЕСКОЙ БАШНЕ",	
-	["pro"] = "РЕКОРД В ПРО БАШНЕ",	
-	["infinite"] = "РЕКОРД В БЕСКОНЕЧНОЙ БАШНЕ",
-	["custom"] = "РЕКОРД В СВОЕЙ БАШНЕ", --this will show in custom tower, but it will always be N/A, as custom tower does not keep records
-	["basic"] = "РЕКОРД В ПРОСТОЙ БАШНЕ", --this will show in noVR tower, as they share the same record
-
 	["cTime"] = "РЕКОРД ЗА %s'А", --%s will be replaced by the used class
-	["levels"] = "ПРОЙДЕНО УРОВНЕЙ",
 	["cClimbs"]	= "ПОДЪЁМОВ ЗА %s'А", --%s will be replaced by the used class
-	--END NEW
-
+	["tokens"] = "ТОКЕНОВ",
+	["rank"] = "ТЕКУЩИЙ РАНГ",
+	["role"] = "ОБЩИЙ РАНГ",
 }
 
 module.gui.gameover.messages = {
@@ -1220,7 +1207,7 @@ module.gui.gameover.maxrank ={
 	["SAVIOUR"] = "Не оставляй никого позади.",
 	["IT"] = "Пранки - это жизнь.",
 	["ANNIHILATOR"] = "Уничтожить всё!",
-	["AETHER"] = "Отправляйся в Преисподнюю.",
+	["AETHER"] = "Отправляйся в Измерение Æther'а.",
 	["DABSFORLIF"] = "Заклинания переоценены.",
 	["USURPER"] = "Я просто люблю все заклинания.",
 	["ADMIRAL"] = "Порядок восстановлен.",
@@ -2206,7 +2193,7 @@ module.gui.gameover.extras = {
 	["reflected"] = "Выпустите меня!",
 	--END NEW
 	["new"] = "Получен новый ранг - %s",
-
+	["record"] = "НОВЫЙ РЕКОРД!",
 }
 
 module.gui.gameover.raceplacements = {
