@@ -996,25 +996,12 @@ module.gui.gameover = {}
 
 module.gui.gameover.results = {
 
-	["class"] = "ALIGNMENT",
 	["time"] = "TIME",
-	["climbs"] = "CLIMBS AWARDED",
-	["tokens"] = "TOKENS AWARDED",
-	["rank"] = "CURRENT RANK",
-
-	--NEW
-	["role"] = "OVERALL RANK",
-	["classic"] = "NORMAL TOWER RECORD",	
-	["pro"] = "PRO TOWER RECORD",	
-	["infinite"] = "INFINITE TOWER RECORD",
-	["custom"] = "CUSTOM TOWER RECORD", --this will show in custom tower, but it will always be N/A, as custom tower does not keep records
-	["basic"] = "BASIC TOWER RECORD",
-
 	["cTime"] = "%s RECORD", --%s will be replaced by the used class
-	["levels"] = "LEVELS REACHED",
 	["cClimbs"]	= "%s CLIMBS", --%s will be replaced by the used class
-	--END NEW
-
+	["tokens"] = "TOKENS",
+	["rank"] = "CURRENT RANK",
+	["role"] = "OVERALL RANK",
 }
 
 module.gui.gameover.messages = {
@@ -2206,7 +2193,7 @@ module.gui.gameover.extras = {
 	["reflected"] = "Let me out!",
 	--END NEW
 	["new"] = "New rank acquired - %s",
-
+	["record"] = "NEW RECORD!",
 }
 
 module.gui.gameover.raceplacements = {
