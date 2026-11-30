@@ -12,6 +12,7 @@ module.gui = {}
 module.gui.basic = {
 	["default"] = "PREDEFINITO",
 	["validate"] = "CONFERMA",
+	["leftgame"] = "[utente è uscito dal gioco]",
 }
 
 module.gui.switcher = {
@@ -216,13 +217,6 @@ module.gui.menu = {
 	["Tutorial"] = "Inizia Tutorial",
 }
 
-module.gui.tutorial = {
-	["complete"] = "ASCESA COMPLETATA!",
-	["choose"] = "Seleziona la tua prima classe saltando sul trasformatore!",
-	["collect"] = "TOCCA LA SFERA PER CONTINUARE",
-	["difficulty"] = "Difficoltà:",
-}
-
 module.spells = {}
 
 --SPELL NAMES
@@ -385,7 +379,7 @@ module.spells.names = {
 	["smallmirror"] = "Genera Specchio",
 	["outermirror"] = "Specchio Perimetrale",
 	["merge"] = "Unione",
-	["oneway"] = "Scale Riflettenti",
+	["oneway"] = "Scale Riflettenti in Alto",
 
 	["reflection"] = "Specchio Riflesso",
 	["reaverevent"] = "Evento Monodirezionale",
@@ -920,26 +914,13 @@ module.gui.settings = {
 module.gui.gameover = {}
 
 module.gui.gameover.results = {
-	["class"] = "LA TUA CLASSE",
 	["time"] = "TEMPO CRONOMETRATO",
-	["climbs"] = "ASCESE GUADAGNATE",
-	["tokens"] = "GETTONI RICEVUTI",
-	["rank"] = "RANGO ATTUALE",
-
-	["role"] = "IL TUO RUOLO",
-	["classic"] = "RECORD TORRE CLASSICA",
-	["pro"] = "RECORD TORRE PROFESSIONALE",
-	["infinite"] = "RECORD TORRE SENZA FINE",
-	["custom"] = "RECORD TORRE PERSONALIZZABILE", --this will show in custom tower, but it will always be N/A, as custom tower does not keep records
-	["basic"] = "RECORD TORRE PER PRINCIPIANTI",
 
 	["cTime"] = "MIGLIOR TEMPO CRONOMETRATO CON %s", --%s will be replaced by the used class
-	["levels"] = "PIANI RAGGIUNTI",
 	["cClimbs"]	= "ASCESE CONSEGUITE CON %s", --%s will be replaced by the used class
-	["tClimbs"] = "ASCESE CONSEGUITE TOTALI",
-	["tTokens"] = "GETTONI PER %s",	--%s will be replaced by the used class	(or multi)
-	["spells"] = "INCANTESIMI LANCIATI", --amount
-	["rRank"] = "POSIZIONE IN GARA", --if any
+	["tokens"] = "GETTONI",
+	["rank"] = "RANGO ATTUALE",
+	["role"] = "RUOLO ATTUALE",
 }
 
 module.gui.gameover.messages = {
@@ -1182,8 +1163,8 @@ module.gui.gameover.credits = {
 	["testers"] = "COLLAUDATORI:",
 	["thanks"] = "RINGRAZIAMENTI SPECIALI:",
 	["music"] = "MUSICA:",
-
-	["climb"] = "Audio Scalata",
+	
+	["climb"] = "Audio Ascesa",
 	["endgame"] = "Audio Finale",
 	["ghost"] = "Audio Unione Spettrale",
 	["disco"] = "Audio piste da ballo di Joker",
@@ -1251,20 +1232,25 @@ module.static = {
 	["cus_5"] = "Impostazioni della torre",
 	["cus_6"] =  "Puoi modellare la torre come preferisci: genera nuovi piani, attiva vincoli oppure abilita la Torre Senza Fine.",
 	["cus_7"] = "Solo il proprietario del server può modificare le impostazioni.",
-	["cus_8"] = "Impostazioni dei droni",
-	["cus_9"] = "Sfoga la tua rabbia contro i Droni qui. Puoi metterli a dormire, oppure modificare il limite minimo e massimo di scale come più ti aggrada.",
+	["cus_8"] = "",
+	["cus_9"] = "Impostazioni dei droni",
+	["cus_10"] = "Qui puoi sfogare la tua rabbia verso i droni. Puoi metterli a dormire, oppure modificare il limite minimo e massimo di scale come più ti aggrada.",
+	["cus_11"] = "",
+	["cus_12"] = "",
 
-	["vr_1"] = "Quando accedi a ScaleMania in Realtà Virtuale, giocherai come Architect.",
-	["vr_2"] = "A differenza degli altri giocatori, il tuo obiettivo non è quello di scalare la torre. Puoi scegliere se aiutare gli altri giocatori o seminare caos e distruzione.",
-	["vr_3"] = "Sarai il prossimo eroe sulle copertine o il cattivo della storia? Forse vuoi solo passare il tempo? Procedi pure!",
-	["vr_4"] = "Come mi muovo?",
-	["vr_5"] = "Usa il controller sinistro per muoverti avanti e indietro. Inclinandolo di lato puoi muoverti a destra o a sinistra",
-	["vr_6"] = "Usa il joystick destro per muoverti in alto e basso. Inclinandolo di lato puoi muovere la visuale di circa 55°.",
-	["vr_7"] = "Evita di rimanere tra le scale per garantire una migliore esperienza di gioco.",
-	["vr_8"] = "Come lancio gli incantesimi?",
-	["vr_9"] = "Per selezionare un incantesimo, tieni premuto il pulsante laterale del controller. Apparirà un puntatore laser con cui puoi mirare scale e piattaforme.",
-	["vr_10"] = "Lancia un incantesimo premendo il pulsante centrale del controller, tenendo premuto anche quello laterale. Ogni classe dispone di due incantesimi: uno per le scale e uno per le piattaforme. L'effetto varia in base all'elemento colpito.",
-	["vr_11"] = "Per cambiare classe, tieni premuto solo il pulsante centrale del controller e seleziona l'opzione desiderata.",
+	["vr_1"] = "REALTA' VIRTUALE",
+	["vr_2"] = "Architect in modalità VR",
+	["vr_3"] = "Quando accedi a ScaleMania in Realtà Virtuale, giocherai come Architect.",
+	["vr_4"] = "A differenza degli altri giocatori, il tuo obiettivo non è quello di scalare la torre. Puoi scegliere se aiutare gli altri giocatori o seminare caos e distruzione.",
+	["vr_5"] = "Sarai il prossimo eroe sulle copertine o il cattivo della storia? Forse vuoi solo passare il tempo? Procedi pure!",
+	["vr_6"] = "Come mi muovo?",
+	["vr_7"] = "Usa il controller sinistro per muoverti avanti e indietro. Inclinandolo di lato puoi muoverti a destra o a sinistra",
+	["vr_8"] = "Usa il joystick destro per muoverti in alto e basso. Inclinandolo di lato puoi muovere la visuale di circa 55°.",
+	["vr_9"] = "Evita di rimanere tra le scale per garantire una migliore esperienza di gioco.",
+	["vr_10"] = "Come lancio gli incantesimi?",
+	["vr_11"] = "Per selezionare un incantesimo, tieni premuto il pulsante laterale del controller. Apparirà un puntatore laser con cui puoi mirare scale e piattaforme.",
+	["vr_12"] = "Lancia un incantesimo premendo il pulsante centrale del controller, tenendo premuto anche quello laterale. Ogni classe dispone di due incantesimi: uno per le scale e uno per le piattaforme. L'effetto varia in base all'elemento colpito.",
+	["vr_13"] = "Per cambiare classe, tieni premuto solo il pulsante centrale del controller e seleziona l'opzione desiderata.",
 
 	["home_1"] = "CASA DI MUGGLE",
 	["home_2"] = "LA NOSTRA MASSIMA:\nCAMMINA\nSALTA\nE\nCADI",
@@ -1761,12 +1747,9 @@ module.serverfeedback = {
 	["chamtutorial"] = "Chameleon è disabilitato nel tutorial!",
 	["champossessed"] = "Devi liberarti della Possessione prima.",
 	["chamhypnotised"] = "Devi liberarti dell'Ipnosi prima.",
+	["chamreflected"] = "Devi liberarti dell'Estraneamento prima.",
 	-- ["chamspell"] = "Lancia l'incantesimo selezionato o deselezionalo.", -- Rimosso
 	-- ["chamreflected"] = "You can't use chameleon while reflected.",
-	["chamreflected"] = "Devi liberarti dell'Estraneamento prima.",
-	["morphpossessed"] = "Devi liberarti della Possessione prima.",
-	["morphhypnotised"] = "Devi liberarti dell'Ipnosi prima.",
-	["morphreflected"] = "Devi liberarti dall'Estraniamento prima.",
 	["bannedclass"] = "%s non è disponibile nella Torre per Principianti.",
 
 	--code
@@ -2071,6 +2054,7 @@ module.gui.gameover.extras = {
 	["hypnotised"] = "Dove mi trovo??",
 	["reflected"] = "Sono stanco di questa prospettiva ingannevole",
 	["new"] = "Nuovo rango sbloccato - %s",
+	["record"] = "NUOVO RECORD!",
 }
 
 module.gui.gameover.raceplacements = {
