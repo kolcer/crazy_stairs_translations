@@ -983,7 +983,7 @@ module.gui.gameover.results = {
 	["levels"] = "ELÉRT SZINTEK",
 	["cClimbs"] = "MÁSZÁSAID %s-KÉNT", --%s will be replaced by the used class
 	--["tClimbs"] = "ENNYI MÁSZÁSOD VAN ÖSSZEVONVA",
-	--["tTokens"] = "ENNYI %s ZSETONOD VAN", %s will be replaced by the used class (or multi)
+ ["Tokens"] = "ZSETONJAID",
 	--["spells"] = "ENNYI VARÁZSLATOT HASZNÁLTÁL", amount
 	--["rRank"] = "HELYEZÉSED VERSENYBEN",if any
 }
@@ -2120,8 +2120,9 @@ module.gui.gameover.extras = {
 	["hypnotised"] = "Hol vagyok?",
 	["reflected"] = "Engedj ki!",
 	["new"] = "Új rang elérve - %s",
+ ["record"] = "ÚJ REKORD!"
 
-}
+ }
 
 module.gui.gameover.raceplacements = {
 	"MEGNYERTED A VERSENYT!",
