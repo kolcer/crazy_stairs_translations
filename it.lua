@@ -1234,7 +1234,7 @@ module.static = {
 	["cus_7"] = "Solo il proprietario del server può modificare le impostazioni.",
 	["cus_8"] = "",
 	["cus_9"] = "Impostazioni dei droni",
-	["cus_10"] = "Sfoga la tua rabbia contro i Droni qui. Puoi metterli a dormire, oppure modificare il limite minimo e massimo di scale come più ti aggrada.",
+	["cus_10"] = "Qui puoi sfogare la tua rabbia verso i droni. Puoi metterli a dormire, oppure modificare il limite minimo e massimo di scale come più ti aggrada.",
 	["cus_11"] = "",
 	["cus_12"] = "",
 
