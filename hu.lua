@@ -968,8 +968,8 @@ module.gui.gameover.results = {
 
 	["class"] = "OSZTÁLYOD",
 	["time"] = "IDŐD",
-	["climbs"] = "JUTALMAZOTT MÁSZÁSOK",
-	["tokens"] = "JUTALMAZOTT ZSETONOK",
+	["climbs"] = "MÁSZÁSAID",
+	["tokens"] = "ZSETONJAID",
 	["rank"] = "JELENLEGI RANGOD",
 
 	["role"] = "ÖSSZEFOGLALÓ RANGOD",
@@ -982,8 +982,7 @@ module.gui.gameover.results = {
 	["cTime"] = "REKORDOD %s-KÉNT", --%s will be replaced by the used class
 	["levels"] = "ELÉRT SZINTEK",
 	["cClimbs"] = "MÁSZÁSAID %s-KÉNT", --%s will be replaced by the used class
-	--["tClimbs"] = "ENNYI MÁSZÁSOD VAN ÖSSZEVONVA",
- ["tokens"] = "ZSETONJAID",
+	--["tClimbs"] = "ENNYI MÁSZÁSOD VAN ÖSSZEVONVA"
 	--["spells"] = "ENNYI VARÁZSLATOT HASZNÁLTÁL", amount
 	--["rRank"] = "HELYEZÉSED VERSENYBEN",if any
 }
