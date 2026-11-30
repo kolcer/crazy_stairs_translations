@@ -157,6 +157,7 @@ module.gui.questions = {
 	["tonormal"] = "Ezt az osztályt (%s) nem lehet a kezdő toronyban használni. Szeretnél elteleportálni a Normális toronyba?",
 	["raceconfirm"] = "Biztos, hogy be akarsz szállni a versenybe? A földszintre fogsz teleportálódni.",
 	["notenough"] = "Kell legalább %d mászás ahhoz, hogy elteleportálj a többi toronyba.",
+	["reset"] = "El akarod törölni ennek az osztálynak a rekordját (%s) a %s-ból?",
 	
 	["gift"] = "Szeretnéd ajándékozni a(z) %s nevű terméket egy másik játékosnak?",
 	["choose"] = "Válaszd meg, hogy ki kapja meg a(z) %s nevű terméket", 
@@ -471,7 +472,7 @@ local overload = "Ez a varázslat minden hatodik másodpercben ad egy Manát egy
 local timed = "Ezzel a varázslattal "  -- do not remove space
 local rig = "Ez a varázslat az összes normális lépcsőre egyesével rárak " -- do not remove space
 local event = "Ez a varázslat az összes normális " -- do not remove space
-local fill = "Ez a varázslat az összes üres, nem átkozott kereszteződésben létre fog hozni egy lépcsőt. " -- do not remove spaces
+local fill = "Ez a varázslat az összes üres, nem átkozott kereszteződésben létre fog hozni egy  " -- do not remove spaces
 local mode = "Ez a varázslat átváltja a drónokat %s módba. Ebben a módban a drónok véletlenszerű normális lépcsőkre ráraknak %s, vagy %s. A különleges lépcsőket pedig helyreállítja. Ha lépcsők száma határokon kívül van, akkor a drónok létrehoznak vagy elpusztítanak lépcsőket."
 local timedExtra = " Ha rendelkezel %s ranggal, akkor ez a varázslat 90 másodpercig fog tartani. Ez a varázslat visszatölti minden olyan %s a Manáját amelyek rendelkeznek %s ranggal." -- do not remove leading space
 
@@ -487,7 +488,7 @@ module.spells.descriptions = {
 
 	["summoner"] = timed ..  "bármennyiszer hozhatsz létre lépcsőket egy percig." .. string.format(timedExtra,RankData.PATRON[7].name,"Patronnak",RankData.PATRON[3].name),
 	["patronrigevent"] = rig .."Patron Riget. Ha aktiválják, akkor a rálépett játékos kap egy Manát. Ha a játékos tele van Manával, akkor a Rig nem aktiválódik. Aktiválás után a lépcső normális lesz.",
-	["patronevent"] = fill ..  "A létrehozott lépcsők normálisak lesznek.",
+	["patronevent"] = fill ..  "normális lépcsőt.",
 	["patronaltevent"] = event .. "lépcsőt összezsugorítja.",
 	["patronmode"] = string.format(mode,"Patron","Patron Riget","összezsugorítják"),
 	["patronrefill"] = overload,
@@ -663,7 +664,7 @@ module.spells.descriptions = {
 
 	["duality"] = timed .. "bármennyiszer hozhatsz létre Kettős Lépcsőket egy percig. Ha rendelkezel LICH ranggal, akkor elpusztíthatsz útban álló átkozott lépcsőket." .. string.format(timedExtra,RankData.NECROMANCER[7].name,"Necromancernek",RankData.NECROMANCER[3].name), 
 	["necromancerrigevent"] = rig .. "Necromancer Riget. Ha aktiválják, akkor a lépcső elveszíti a lelkét és egy idő után eltűnik.",
-	["necromancerevent"] = fill ..  "A létrehozott lépcsőknek nincs lelkük, és eltűnnek két perc után.",
+	["necromancerevent"] = fill ..  "lélektelen lépcsőt.",
 	["necromanceraltevent"] = event .. "lépcsőnek elveszi a lelkét. Az ilyen lépcsők eltűnnek két perc után.",
 	["necromancermode"] = string.format(mode,"Necromancer","Necromancer Riget","elveszik a lelkét"),
 	["necromancerrefill"] = overload,
@@ -696,7 +697,7 @@ module.spells.descriptions = {
 	["tramway"] = timed .. "bármennyiszer hozhatsz létre Villamos Lépcsőket egy percig." .. string.format(timedExtra,RankData.GREMLIN[7].name,"Gremlinnek",RankData.GREMLIN[3].name), 
 	["gremlinrigevent"] = rig .. "Gremlin Riget. Ha aktiválják, akkor az a játékos aki aktiválta hipnotizálva lesz. A játékosnak Manát kell találnia, hogy fel legyen szabadítva. Hipnotizált játékosok irányításai meg vannak fordítva. Ha rendelkezel HOGOBLIN ranggal, akkor immunis leszel erre a rigre.",
 	["gremlinevent"] = event .. " lépcsőt átváltoztatja véletlenszerű irányba pörgő lépcsővé.", 
-	["gremlinaltevent"] = fill .. "A létrehozott lépcsők Villamos lépcsők lesznek.",
+	["gremlinaltevent"] = fill .. "villamos lépcsőt.",
 	["gremlinmode"] = string.format(mode,"Gremlin","Gremlin Riget","átváltoztatják véletlenszerű irányba pörgő lépcsővé"),
 	["gremlinrefill"] = overload,
 	["gremlinunion"] = union,
@@ -966,25 +967,12 @@ module.gui.gameover = {}
 
 module.gui.gameover.results = {
 
-	["class"] = "OSZTÁLYOD",
 	["time"] = "IDŐD",
-	["climbs"] = "MÁSZÁSAID",
+	["cTime"] = "REKORDOD %s-KÉNT", --%s will be replaced by the used class
+	["cClimbs"] = "MÁSZÁSAID %s-KÉNT", --%s will be replaced by the used class
 	["tokens"] = "ZSETONJAID",
 	["rank"] = "JELENLEGI RANGOD",
-
 	["role"] = "ÖSSZEFOGLALÓ RANGOD",
-	["classic"] = "REKORDOD A NORMÁLIS TORONYBAN",
-	["pro"] = "REKORDOD A PROFI TORONYBAN",	
-	["infinite"] = "REKORDOD A VÉGTELEN TORONYBAN",
-	["custom"] = "REKORDOD AZ EGYEDI TORONYBAN", --this will show in custom tower, but it will always be N/A, as custom tower does not keep records
-	["basic"] = "REKORDOD A KEZDŐ TORONYBAN",
-
-	["cTime"] = "REKORDOD %s-KÉNT", --%s will be replaced by the used class
-	["levels"] = "ELÉRT SZINTEK",
-	["cClimbs"] = "MÁSZÁSAID %s-KÉNT", --%s will be replaced by the used class
-	--["tClimbs"] = "ENNYI MÁSZÁSOD VAN ÖSSZEVONVA"
-	--["spells"] = "ENNYI VARÁZSLATOT HASZNÁLTÁL", amount
-	--["rRank"] = "HELYEZÉSED VERSENYBEN",if any
 }
 
 module.gui.gameover.messages = {
@@ -2119,9 +2107,9 @@ module.gui.gameover.extras = {
 	["hypnotised"] = "Hol vagyok?",
 	["reflected"] = "Engedj ki!",
 	["new"] = "Új rang elérve - %s",
- ["record"] = "ÚJ REKORD!"
+ 	["record"] = "ÚJ REKORD!"
 
- }
+}
 
 module.gui.gameover.raceplacements = {
 	"MEGNYERTED A VERSENYT!",
