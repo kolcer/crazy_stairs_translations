@@ -1724,6 +1724,7 @@ module.serverfeedback = {
 	["failedgate"] = "Nem sikerült kapukat létrehozni.",
 	["notwist"] = "Ez a lépcső nem csavart.",
 	["wrongmove"] = "Nem lehet a lépcsőt a játék területen kívülre mozgatni.",
+	["wrongspiralmove"] = "Nem lehet a csigalépcsőt a toronyba mozgatni.",
 	["blockedmove"] = "Nem lehet a lépcsőt mozgatni, mert ez a kereszteződés átkozott.",
 	["lockedmove"] = "Még nem lehet a lépcsőt mozgatni, mert az útban álló lépcső le van zárva.",
 	["normal"] = "Ez a lépcső normális.",
