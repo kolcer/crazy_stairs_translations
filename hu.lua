@@ -970,7 +970,8 @@ module.gui.gameover.results = {
 	["time"] = "IDŐD",
 	["cTime"] = "REKORDOD %s-KÉNT", --%s will be replaced by the used class
 	["cClimbs"] = "MÁSZÁSAID %s-KÉNT", --%s will be replaced by the used class
-	["tokens"] = "ZSETONJAID",
+	["tokens"] = "ZSETONJAID %s-KÉNT",
+	["multitokens"] ="MULTI ZSETONJAID",
 	["rank"] = "JELENLEGI RANGOD",
 	["role"] = "ÖSSZEFOGLALÓ RANGOD",
 }
@@ -1324,7 +1325,7 @@ module.static = {
 	["nether_3"] = "ELŐNYÖK:\nGyors varázslatok\nTökéletes ha egyedül játszol\nHÁTRÁNYOK:\nFizetős\nCsapatokban nem ajánlott",
 	["nether_4"] = "„Mi baj lehet a teleportálással?”\nalapítónk idézete (MIA)", 
 
-	["study_1"] = "ARCHON TANULÓHELYE",
+	["study_1"] = "ARCHON KÖNYVTÁRA",
 	["study_2"] = "JELMONDATUNK:\nNYISS\nPORTÁLT\n???\nHASZON",
 	["study_3"] = "ELŐNYÖK:\nHasznos varázslatok\nMegzavarhat másokat\nHÁTRÁNYOK:\nNehéz megtanulni\nElőre kell tervezned",
 	["study_4"] = "„Régebben én uraltam ezt a lépcsőházat.”\nalapítónk idézete",
