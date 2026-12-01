@@ -1000,7 +1000,8 @@ module.gui.gameover.results = {
 	["time"] = "TIME",
 	["cTime"] = "%s RECORD", --%s will be replaced by the used class
 	["cClimbs"]	= "%s CLIMBS", --%s will be replaced by the used class
-	["tokens"] = "%s TOKENS", --%s will be replaced by the used class or "MULTI"
+	["tokens"] = "%s TOKENS", --%s will be replaced by the used class
+	["multitokens"] = "MULTI TOKENS",
 	["rank"] = "CURRENT RANK",
 	["role"] = "OVERALL RANK",
 }
