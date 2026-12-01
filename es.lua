@@ -131,7 +131,7 @@ module.gui.stats = {
 	["2124480172"] = "Truco de Joker",
 	["2124637294"] = "Viaje de Drifter",
 	["2124517579"] = "Robo de Thief",
-	["4464785885277417"] = "Torsión de Splicer",
+	["4464785885277417"] = "Empalme de Splicer",
 	["2124480174"] = "Orden de Keeper",
 	["2124637293"] = "Conexión de Archon",
 	["2124517578"] = "Código de Hacker", -- Hacker's Exploit 
@@ -306,7 +306,7 @@ module.spells.names = {
 	["portal"] = "Crear portal",
 
 	["summoner"] = "Invocador",
-	["patronevent"] = "La Sobrecarga",
+	["patronevent"] = "Sobrecarga",
 	["patronaltevent"] = "Encogimiento",
 
 	--JOKER 
@@ -317,7 +317,7 @@ module.spells.names = {
 	["disco"] = "Escaleras disco",
 	["trap"] = "Crear trampa",
 
-	["flipper"] = "Volteador",
+	["flipper"] = "Voltereta",
 	["jokerevent"] = "Ceguera",
 	["jokeraltevent"] = "Todo Al Revés",
 
@@ -329,9 +329,9 @@ module.spells.names = {
 	["flatten"] = "Doblar opuestas hacia abajo",
 	["wall"] = "Crear pared" ,
 
-	["bender"] = "Doblador",
+	["bender"] = "Torsión",
 	["wickedevent"] = "Destrucción",
-	["wickedaltevent"] = "La Purga",
+	["wickedaltevent"] = "Purga",
 
 	--KEEPER
 	["move"] = "Mover escaleras",
@@ -341,7 +341,7 @@ module.spells.names = {
 	["moverandom"] = "Movimiento aleatorio de arriba",
 	["rig"] = "Movimiento aleatorio",
 
-	["ascension"] = "Ascendedor",
+	["ascension"] = "Ascensión",
 	["keeperevent"] = "Barajeo",
 	["keeperaltevent"] = "Restauración",
 
@@ -389,7 +389,7 @@ module.spells.names = {
 	["cancelsplit"] = "Quitar portal",
 	["splitforward"] = "Portal en plataforma",
 
-	["splitter"] = "Portalmanía",
+	["splitter"] = "Portalocura",
 	["archonevent"] = "¿Dónde Estoy?",
 	["archonaltevent"] = "División",
 
@@ -539,7 +539,7 @@ module.spells.descriptions = {
 	["jokerrigevent"] = rig .. "en escaleras con Joker Rig. Cuando estas sean activadas se voltearán automáticamente.",
 	["jokerevent"] = event .. "Hacer invisibles las escaleras. Los mensajes que usualmente se muestran cuando se encuentra alguna no se mostrarán para evitar spam.",
 	["jokeraltevent"] = event .. "Voltear.",
-	["jokermode"] = string.format(mode,"Joker","Joker Rig","Invisible y Volteador"),
+	["jokermode"] = string.format(mode,"Joker","Joker Rig","Invisible y Voltear"),
 	["jokerrefill"] = overload,
 	["jokerunion"] = union,
 
@@ -1011,7 +1011,8 @@ module.gui.gameover.results = {
 	["time"] = "TIEMPO",
 	["cTime"] = "RÉCORD DE %s", --%s will be replaced by the used class
 	["cClimbs"]	= "ESCALADAS DE %s", --%s will be replaced by the used class
-	["tokens"] = "MONEDAS",
+	["tokens"] = "MONEDAS DE %s",
+	["multitokens"] = "MULTIMONEDAS"
 	["rank"] = "RANGO ACTUAL",
 	["role"] = "RANGO UNIVERSAL",
 }
@@ -1019,7 +1020,7 @@ module.gui.gameover.results = {
 module.gui.gameover.messages = {
 
 	["PATRON"] = {
-		"AYUDAR, PROTEGER Y CREAR",
+		"AYUDAR, PROTEGER y CREAR",
 		"Esos noobs necesitan nuestra ayuda",
 		"No habrá esperanza sin nosotros los Patrons",
 		"11/10 en la escalada de amabilidad",
@@ -1109,7 +1110,7 @@ module.gui.gameover.messages = {
 	["HACKER"] = {
 		"HACKEAR, GLICHEAR y ROMPER",
 		"¿Jugar limpio? No hay cosa como tal",
-		"¡Espera! Esta torre no es real... ¿Vivimos en una juego de Roblox simulada?",
+		"¡Espera! Esta torre no es real... ¿Vivimos en un juego de Roblox simulada?",
 		"01000011 01010010 01000001 01011010 01011001 00100000 01010011 01010100 01000001 01001001 01010010 01010011",
 		"¿Has visto algún tipo de reglas puestas por aqui?",
 		"¿Hago trampa? Todo el mundo aqui lo hace",
@@ -1180,12 +1181,12 @@ module.gui.gameover.messages = {
 		"En realidad no te estamos persiguiendo, solo queremos ser amigos",
 		"¡Tu alma es MÍO!",
 		"Sigue mi fantasma. ¡Confíame!",
-		"Mi fantasma es seguro. ¿Por qué mentirá?",
+		"Mi fantasma es seguro. ¿Por qué mentirará?",
 		"Es hora de cosechar algunas almas.",
 		"Simplemente tenemos mala imagen pública. Culpo a Hollywood.",
-		"Si la muerte es mala, entonces la nigromancia debe ser buena.",
+		"Si la muerte es mala, entonces la nigromancia debe ser buena",
 		"Necesito algunas alm- Digo, Mana. Necesito Mana.",
-		"¡No me asusta caer; este es un hechizo estratégico!",
+		"No me asusta caer; ¡este es un hechizo estratégico!",
 	},
 	["GREMLIN"] = {
 		"GIRAR, ROTAR y HIPNOTIZAR",
@@ -1405,7 +1406,7 @@ module.static = {
 
 	["hub_1"] = "CENTRO DE SPLICER",
 	["hub_2"] = "NUESTRO LEMA:\nTORCER\nEMPALMAR\nY\nCONECTAR",
-	["hub_3"] = "PROS:\nVersátil\nBien en equipos\nCONTRAS:\nUn poco difícil.\nNecesitas tiempo para aprenderlo",
+	["hub_3"] = "PROS:\nVersátil\nBien en equipos\nCONTRAS:\nUn poco difícil\nNecesitas tiempo para aprenderlo",
 	["hub_4"] = "'Nunca te desplaces en línea recta durante demasiado tiempo.'\nnuestro fundador",
 
 	["shack_1"] = "CHOZA DE GREMLIN",
@@ -1771,6 +1772,7 @@ module.serverfeedback = {
 	--NEW
 	["noghost"] = "Solo las escaleras fantasmizado, normal o rigeado puede estar fantasmizado",
 	["wrongplace"] = "Debería estar en la torre",
+	["wrongspiralmove"] = "No se puede mover esas escaleras dentro de la torre"
 	["archrace"] = "Architects no pueden hacer carrera",
 	["toolate"] = "Ya hay una carrera. Inténtalo después",
 	["blockedplit"] = "No se puede crear portal, la intersección objetivo esta hechizada",
@@ -1781,10 +1783,10 @@ module.serverfeedback = {
 	["notwist"] = "Esas escaleras no están empalmadas",
 	["wrongmove"] = "Debería estar en la torre",
 	["blockedmove"] = "Intersección hechizada",
-	["lockedmove"] = "No se puede mover las escaleras, las escaleras que bloquean el camino estan bloqueadas",
+	["lockedmove"] = "Las escaleras que bloquean el camino están bloqueadas",
 	["normal"] = "Estas escaleras son normales",
 	["lockedinter"] = "Esta intersección está bloqueada",
-	["toponly"] = "'Llamar al orbe' solo puede ser usado en el nivel superior",
+	["toponly"] = "Este hechizo solo se usa en el nivel superior",
 	["duplicatemirror"] = "Ya hay un espejo",
 	["norestore"] = "No se puede restaurar eso",
 
@@ -1840,29 +1842,29 @@ module.serverfeedback = {
 
 	--drifer lifts
 	["boosted"] = "¡Elevador impulsado!",
-	["noboost"] = "No se puede impulsar, no hay más plataformas arriba",
-	["noupplatform"] = "No se puede impulsar, no hay más plataformas arriba",
+	["noboost"] = "No hay más plataformas arriba",
+	["noupplatform"] = "No hay más plataformas arriba",
 
 	--mana overload
 	["overstarted"] = "¡Has activado Sobrecarga de Mana!",
 	["overended"] = "Sobrecarga de Mana finalizada",
 
 	--mana share
-	["2minshare"] = "Al menos 2 mana requerido",
+	["2minshare"] = "Necesitas al menos 2 Mana",
 	["noshare"] = "No hay jugadores cerca para recibir Mana",
-	["noinf"] = "No puedes compartir mana infinito",
+	["noinf"] = "No puedes compartir Mana infinita",
 	["toomuch"] = "%s tiene la cantidad máxima de Mana",
 	["shared"] = "¡Mana compartido con %s!",
 	["received"] = "¡%s ha compartido Mana contigo!",
 
 	--prompts
 	--["scancel"] = "Cancel your spell to change alignments.", --removed
-	["morph"] = "Salta aquí para convertirte en %s",
+	["morph"] = "¡Salta aquí para convertirte en %s!",
 	["race"] = "Salta aquí para comenzar una carrera",
 	["norace"] = "Carrera es automático en modo infinito",
 
 	--misc
-	["secret"] = "¡Secreto encontrado!!",
+	["secret"] = "¡¡Secreto encontrado!!",
 	["unlocked"] = "¡Hechizo desbloqueado!",
 
 	--chameleon exceptions	
@@ -1871,9 +1873,9 @@ module.serverfeedback = {
 	["chamhypnotised"] = "No puedes usar CHAMELEON ahora",
 	["chamreflected"] = "No puedes usar CHAMELEON ahora",
 	--["chamspell"] = "Please execute or cancel current spell first.", --removed
-	["morphpossessed"] = "No puedes cambiar tu clase mientras estes poseíd.",
-	["morphhypnotised"] = "You can't change alignment while hypnotised.",
-	["morphreflected"] = "You can't change alignment while reflected.",
+	--["morphpossessed"] = "No puedes cambiar tu clase mientras estes poseíd.",
+	--["morphhypnotised"] = "You can't change alignment while hypnotised.",
+	--["morphreflected"] = "You can't change alignment while reflected.",
 	["bannedclass"] = "%s no se puede usar en Torre Básica.",
 
 	["nocode"] = "Por favor ingresa un código primero",
@@ -1915,38 +1917,38 @@ module.serverfeedback = {
 	--END NEW
 
 	--custom tower feedbacks
-	["notinrace"] = "¡No puedes cambiar a modo infinito durante una carrera!",
-	["notinreg"] = "¡No puedes cambiar a modo infinito durante una regeneración!",
-	["infinite"] = "¡El servidor ahora esta en el modo infinito!",
-	["classic"] = "¡El servidor ahora esta en el modo clásico!",
-	["casual"] = "¡Los jugadores casuales ahora pueden usar hechizos!",
-	["nocasual"] = "Los jugadores casuales ahora ya no pueden usar hechizos.",
-	["purge"] = "¡La purga ahora causará una regeneración en el modo clásico!",
-	["nopurge"] = "¡La purga ahora NO causará una regeneración en el modo clásico!",
+	["notinrace"] = "No puedes cambiar a modo infinito durante una carrera",
+	["notinreg"] = "No puedes cambiar a modo infinito durante una regeneración",
+	["infinite"] = "El servidor ahora esta en el modo infinito",
+	["classic"] = "El servidor ahora esta en el modo clásico",
+	["casual"] = "Los jugadores casuales ahora pueden usar hechizos",
+	["nocasual"] = "Los jugadores casuales ahora ya no pueden usar hechizos",
+	["purge"] = "La purga ahora causará una regeneración en el modo clásico",
+	["nopurge"] = "La purga ahora NO causará una regeneración en el modo clásico",
 	["noevens"] = "Los niveles pares ahora están restringidos",
 	["evens"] = "Los niveles pares ahora están activados",
-	["orbmoves"] = "¡El orbe ahora se moverá solo por su cuenta!",
-	["orbstopped"] = "¡El orbe ahora NO se moverá solo por su cuenta!",
-	["infreg"] = "¡La torre se regenerará después de una ronda infinita!",
-	["noinfreg"] = "¡La torre NO se regenerará después de una ronda infinita!",
-	["drones"] = "¡Drones pequeños activados!",
-	["nodrones"] = "¡Drones pequeños desactivados!",
-	["dronefix"] = "¡Los drones ahora restaurarán escaleras!",
-	["nodronefix"] = "¡Los drones ahora no restaurarán escaleras!",
-	["droneunlock"] = "¡Los drones removerán intersecciones hechizadas!",
-	["nodroneunlock"] = "¡Los drones NO removerán intersecciones hechizadas!",
-	["droneuncurse"] = "!Los drones restaurarán escaleras hechizadas!",
-	["nodroneuncurse"] = "!Los drones NO restaurarán escaleras hechizadas!",
-	["dronemove"] = "¡Los drones moverán escaleras en el modo por defecto!",
-	["nodronemove"] = "¡Los drones NO moverán escaleras en el modo por defecto!",
-	["dronespin"] = "¡Los drones rotarán escaleras en el modo por defecto!",
-	["nodronespin"] = "¡Los drones NO rotarán escaleras en el modo por defecto!",
-	["noinput"] = "¡Por favor ingresa un valor!",
-	["nonumber"] = "¡Por favor ingresa un número!",
-	["notrace"] = "¡No puedes cambiar los niveles de la torre durante la carrera!",
-	["notultimate"] = "¡No puedes cambiar los niveles de la torre durante un hechizo ultimatum!",
-	["notregen"] = "¡No puedes cambiar los niveles de la torre durante una regeneración!",
-	["wait"] = "Los niveles de la torre están siendo cambiados, por favor espera...",
+	["orbmoves"] = "El orbe ahora se moverá solo por su cuenta",
+	["orbstopped"] = "El orbe ahora NO se moverá solo por su cuenta",
+	["infreg"] = "La torre se regenerará después de una ronda infinita",
+	["noinfreg"] = "La torre NO se regenerará después de una ronda infinita",
+	["drones"] = "Drones pequeños activados",
+	["nodrones"] = "Drones pequeños desactivados",
+	["dronefix"] = "Los drones ahora restaurarán escaleras",
+	["nodronefix"] = "Los drones ahora no restaurarán escaleras",
+	["droneunlock"] = "Los drones removerán intersecciones hechizadas",
+	["nodroneunlock"] = "Los drones NO removerán intersecciones hechizadas",
+	["droneuncurse"] = "Los drones restaurarán escaleras hechizadas",
+	["nodroneuncurse"] = "Los drones NO restaurarán escaleras hechizadas",
+	["dronemove"] = "Los drones moverán escaleras en el modo por defecto",
+	["nodronemove"] = "Los drones NO moverán escaleras en el modo por defecto",
+	["dronespin"] = "Los drones girarán escaleras en el modo por defecto",
+	["nodronespin"] = "Los drones NO girarán escaleras en el modo por defecto",
+	["noinput"] = "Por favor ingresa un valor",
+	["nonumber"] = "Por favor ingresa un número",
+	["notrace"] = "No puedes cambiar los niveles de la torre durante la carrera",
+	["notultimate"] = "No puedes cambiar los niveles de la torre durante un hechizo ultimatum",
+	["notregen"] = "No puedes cambiar los niveles de la torre durante una regeneración",
+	["wait"] = "Cambiando el tamaño, por favor espera...",
 	["duration"] = "Duración de la carrera cambiada (no afectará la carrera actual)",
 	["init"] = "Intervalo inicial de la carrera infinita cambiado",
 	["reduction"] = "Tiempo de reducción infinito cambiado",
@@ -1975,15 +1977,10 @@ module.serverbroadcast = {
 	["union"] = "¡%s se ha fusionado con su fantasma!",
 	["eliminated"] = "%s ha sido eliminado.",
 	["won"] = "¡%s ha ganado la carrera!",
-	--["falsestart"] = "False Start", --removed
-	--["countdown"] = "Race in %d seconds!", --removed
-	--["noplayers"] = "No racing players, infinite mode will not start!", --removed
-	["nojoin"] = "La carrera esta cerrada, no más jugadores nuevos se pueden unir.",
-	--["allfalse"] = "All players have False Started!", --removed
+	["nojoin"] = "La carrera esta cerrada, nadie más puede entrar.",
 	["safety"] = "Los niveles de la torre han cambiado. La carrera no empezará.",
 	["leader"] = "¡%s ha tomado la delantera!",
 	["toolate"] = "¡Nadie ha alcanzado la meta a tiempo!",
-	--["go"] = "GO!", --removed
 	["over"] = "¡Carrera finalizada!",
 
 	--NEW
@@ -1999,7 +1996,7 @@ module.serverbroadcast = {
 module.localfeedback = {
 
 	--["cancel"] = "Cancel other spell first!", --removed
-	["nomana"] = "No tienes mana suficiente",
+	["nomana"] = "No tienes Mana suficiente",
 	["notokens"] = "No tienes monedas suficiente",
 	["unlocked"] = "¡Hechizo desbloqueado!",
 	["maxmana"] = "Tu Mana ya está al máximo",
@@ -2057,7 +2054,7 @@ module.switchoff = {
 	["SPECTRE1"] = "Ahora activarás Spectre Rigs",
 	["HACKER1"] = "Imunidad de escaleras mecánicas desactivadas",
 	["HACKER2"] = "Imunidad de escaleras mecánicas y rigs desactivadas",
-	["ARCHON1"] = "Todos los portales te afectan",
+	["ARCHON1"] = "Todos los portales te afectarán",
 	["DRIFTER1"] = "Ahora activarás Drifter Rigs",
 	["SPLICER1"] = "Ahora activarás Splicer Rigs",
 	--["REAVER1"] = "You will now trigger below Reaver Rigs.", --removed
