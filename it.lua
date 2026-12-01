@@ -918,7 +918,7 @@ module.gui.gameover.results = {
 
 	["cTime"] = "MIGLIOR TEMPO CRONOMETRATO CON %s", --%s will be replaced by the used class
 	["cClimbs"]	= "ASCESE CONSEGUITE CON %s", --%s will be replaced by the used class
-	["tokens"] = "GETTONI",
+	["tokens"] = "GETTONI PER %s", --%s will be replaced by the used class or "MULTI"
 	["rank"] = "RANGO ATTUALE",
 	["role"] = "RUOLO ATTUALE",
 }
