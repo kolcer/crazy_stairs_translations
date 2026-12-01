@@ -1,4 +1,4 @@
---VERSION 4.4--
+--VERSION 4.4.10--
 --SPANISH--
 
 local TowerData = require(game.ReplicatedFirst:WaitForChild('DataModules'):WaitForChild('TowerData'))
@@ -131,13 +131,13 @@ module.gui.stats = {
 	["2124480172"] = "Truco de Joker",
 	["2124637294"] = "Viaje de Drifter",
 	["2124517579"] = "Robo de Thief",
-	["4464785885277417"] = "Torce de Splicer",
+	["4464785885277417"] = "Torsión de Splicer",
 	["2124480174"] = "Orden de Keeper",
 	["2124637293"] = "Conexión de Archon",
 	["2124517578"] = "Código de Hacker", -- Hacker's Exploit 
 	["707445818894757"] = "Espiral de Gremlin",
 	["2124480171"] = "Orgullo de Patron",
-	["1407551481032773"] = "Reflección de Reaver",
+	["1407551481032773"] = "Reflexión de Reaver",
 	["2124637295"] = "Hechizo de Heretic",
 	["1885715582646280"] = "Ritual de Necromancer",
 	["2124480175"] = "Lógica de Muggle",
@@ -152,15 +152,15 @@ module.gui.stats = {
 	["2124702946"] = "Orden restaurado",
 	["128721686760593"] = "Soy la razón por la cual esto se llama Crazy Stairs",
 	["2124702952"] = "Tomaré el ascensor",
-	["3121101516427751"] = "El Entrelazamiento",
-	["2124702942"] = "¡Nadie se queda atras!",
+	["3121101516427751"] = "El entrelazamiento",
+	["2124702942"] = "¡Nadie se queda atrás!",
 	["2124702950"] = "Illuminati confirmado",
-	["2124702951"] = "Mio, mio, todo MIO!",
-	["1165646024608180"] = "Somos UNOS",
+	["2124702951"] = "Mío, mío, ¡todo MÍO!",
+	["1165646024608180"] = "Somos UNO",
 	["2303731210592278"] = "¡Alzaos, alzaos, ALZAOS!",
-	["2124702949"] = "Excomunicación",
+	["2124702949"] = "Excomunión",
 	["2124702943"] = "Hacer bromas es vivir",
-	["2124702948"] = "Los hechizos estan sobrevalorados",
+	["2124702948"] = "Los hechizos están sobrevalorados",
 	["2124826876"] = "Círculo Perfecto",
 	["2124645341"] = "Logro secreto",
 	["2126893403"] = "Logro muy secreto",
@@ -171,7 +171,7 @@ module.gui.stats = {
 module.gui.questions = {
 	["cancel"] = "¿Quieres cancelar este hechizo cronometrado? Las monedas no serán reembolsadas.",
 	["tutorial"]= "¿Volver a hacer el tutorial?",
-	["skip"] = "¿Saltar el tutorial?",
+	["skip"] = "¿Omitir el tutorial?",
 	["reshuffle"] = "¿Quieres que las escaleras eviten las colisiones mientras se mueven? Si no, cualquier escalera en el camino será destruida.",
 	["tonormal"] = "%s no se puede usar en Torre Básica. ¿Quieres teletransportar a la Torre Normal?",
 	["raceconfirm"] = "¿Seguro que quiéres participar en la carrera? ¡Te teletransportarás al fondo de la torre!",
@@ -306,7 +306,7 @@ module.spells.names = {
 	["portal"] = "Crear portal",
 
 	["summoner"] = "Invocador",
-	["patronevent"] = "Sobrecarga",
+	["patronevent"] = "La Sobrecarga",
 	["patronaltevent"] = "Encogimiento",
 
 	--JOKER 
@@ -449,7 +449,7 @@ module.spells.names = {
 	["merge"] = "Unión Reaver",
 	["oneway"] = "Escaleras cristales de arriba",
 
-	["reflection"] = "Reflección",
+	["reflection"] = "Reflexión",
 	["reaverevent"] = "Encrucijada",
 	["reaveraltevent"] = "Vitrificación",
 
@@ -470,14 +470,14 @@ module.spells.names = {
 	--CHAMELEON
 	["cork"] = "Escaleras sacacorchos",
 	["warp"] = "Atraer escaleras",
-	["chamdown"] = "Mover escaleras abajo",
+	["chamdown"] = "Mover escaleras hacia abajo",
 	["chamdraw"] = "Puente levadizo",
 	["chamdrawabove"] = "Puente levadizo de arriba",
 	["oneways"] = "Escaleras unidireccionales",
 
 	--NEW
 
-	["mugglereg"] = "Regenerando Torre",
+	["mugglereg"] = "Regenerando la torre...",
 	["mugglecd"] = "Tiempo de espera de los eventos",
 	["share"] = "Compartir Mana (necesitas 2 Mana como mín.)",
 
@@ -1217,21 +1217,21 @@ module.gui.gameover.messages = {
 
 module.gui.gameover.maxrank ={
 
-	["SAVIOUR"] = "¡Nadie se queda atras!", -- Leave no noob behind
+	["SAVIOUR"] = "¡Nadie se queda atrás!", -- Leave no noob behind
 	["IT"] = "Hacer bromas es vivir",
 	["ANNIHILATOR"] = "¡Destruyan todo!",
 	["AETHER"] = "Entra al Reino Del Éter", 
-	["DABSFORLIF"] = "Los hechizos estan sobrevalorados",
+	["DABSFORLIF"] = "Los hechizos están sobrevalorados",
 	["USURPER"] = "Solo me gustan todos los hechizos",
 	["ADMIRAL"] = "Orden restaurado",
-	["OUTLAW"] = "Mio, mio, todo MIO!",
+	["OUTLAW"] = "Mío, mío, ¡todo MÍO!",
 	["ZERO"] = "Rootkit instalado",
-	["EXILED"] = "Excomunicación",
+	["EXILED"] = "Excomunión",
 	["ILLUMINATI"] = "Illuminati confirmado",
 	["STRIDER"] = "Tomaré el elevador",
 	["DEATHBRINGER"] = "¡Alzaos, alzaos, ALZAOS!",
-	["OPTIMUS"] = "El Entrelazamiento",
-	["ILLUSION"] = "Somos UNOS",
+	["OPTIMUS"] = "El entrelazamiento",
+	["ILLUSION"] = "Somos UNO",
 	["DAEMON"] = "Soy la razón por la cual esto se llama Crazy Stairs", -- You spin me round and round
 	["BLACK HOLE"] = "????¿¿¿¿??¿", -- The nothingness
 
