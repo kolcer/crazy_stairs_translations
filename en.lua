@@ -176,6 +176,7 @@ module.gui.questions = {
 	["reshuffle"] = "Do you want the stairs to avoid collisions while moving? If not, any stairs in the way will be destroyed.",
 	["tonormal"] = "%s alignment is not available in the Basic Tower. Would you like to teleport to the Normal Tower?",
 	["raceconfirm"] = "Are you sure you want to join the race? You will be teleported to the bottom of the tower.",
+	["reset"] = "Do you want to reset your record %s time in the %s?", --1st %s is alignment, 2nd is tower
 
 	--new
 	["gift"] = "Do you want to gift %s Game Pass to another player?",
@@ -999,7 +1000,7 @@ module.gui.gameover.results = {
 	["time"] = "TIME",
 	["cTime"] = "%s RECORD", --%s will be replaced by the used class
 	["cClimbs"]	= "%s CLIMBS", --%s will be replaced by the used class
-	["tokens"] = "TOKENS",
+	["tokens"] = "%s TOKENS", --%s will be replaced by the used class or "MULTI"
 	["rank"] = "CURRENT RANK",
 	["role"] = "OVERALL RANK",
 }

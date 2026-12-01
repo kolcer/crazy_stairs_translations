@@ -145,6 +145,7 @@ module.gui.questions = {
 	["reshuffle"] = "Vuoi evitare collisioni tra le scale in movimento? Premi NO per effettuare un mescolamento forzato.",
 	["tonormal"] = "La classe %s non è disponibile nella Torre per Principianti. Vuoi visitare la Torre Classica?"
 	["raceconfirm"] = "Il punto di partenza della gara si trova in fondo alla torre. Perderai il progresso della scalata in corso. Vuoi continuare?",
+	["reset"] = "Sei sicuro di voler azzerare il tuo record di %s per la %s?", --1st %s is alignment, 2nd is tower
 	["gift"] = "Vuoi regalare il Pass %s a qualcuno?",
 	["choose"] = "Seleziona il giocatore che riceverà il Pass %s", 
 	["confirm"] = "Confermi di voler donare il Pass %s al giocatore %s?", --second %s is the chosen player
