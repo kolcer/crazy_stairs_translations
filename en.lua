@@ -1770,6 +1770,7 @@ module.serverfeedback = {
 	["failedgate"] = "Split creation has failed.",
 	["notwist"] = "Those stairs are not twisted.",
 	["wrongmove"] = "Stairs cannot be moved out of game area.",
+	["wrongspiralmove"] = "Spiral stairs cannot be moved into the game area.",
 	["blockedmove"] = "Can't move stairs, target intersection is cursed.",
 	["lockedmove"] = "Cannot move stairs yet, blocking stairs are locked.",
 	["normal"] = "These stairs are normal.",
