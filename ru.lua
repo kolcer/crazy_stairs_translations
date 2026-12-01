@@ -1000,7 +1000,8 @@ module.gui.gameover.results = {
 	["time"] = "ВРЕМЯ ПОДЪЁМА",
 	["cTime"] = "РЕКОРД ЗА %s'А", --%s will be replaced by the used class
 	["cClimbs"]	= "ПОДЪЁМОВ ЗА %s'А", --%s will be replaced by the used class
-	["tokens"] = "ТОКЕНОВ",
+	["tokens"] = "ТОКЕНОВ %s'А", --%s will be replaced by the used class
+	["multitokens"] = "МУЛЬТИ ТОКЕНОВ",
 	["rank"] = "ТЕКУЩИЙ РАНГ",
 	["role"] = "ОБЩИЙ РАНГ",
 }
