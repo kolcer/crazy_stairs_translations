@@ -1772,7 +1772,7 @@ module.serverfeedback = {
 	--NEW
 	["noghost"] = "Solo las escaleras fantasmizado, normal o rigeado puede estar fantasmizado",
 	["wrongplace"] = "Debería estar en la torre",
-	["wrongspiralmove"] = "No se puede mover esas escaleras dentro de la torre"
+	["wrongspiralmove"] = "No se puede mover esas escaleras dentro de la torre",
 	["archrace"] = "Architects no pueden hacer carrera",
 	["toolate"] = "Ya hay una carrera. Inténtalo después",
 	["blockedplit"] = "No se puede crear portal, la intersección objetivo esta hechizada",
