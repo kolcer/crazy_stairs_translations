@@ -1996,7 +1996,7 @@ module.serverbroadcast = {
 module.localfeedback = {
 
 	--["cancel"] = "Cancel other spell first!", --removed
-	["nomana"] = "No tienes mana suficiente",
+	["nomana"] = "No tienes Mana suficiente",
 	["notokens"] = "No tienes monedas suficiente",
 	["unlocked"] = "¡Hechizo desbloqueado!",
 	["maxmana"] = "Tu Mana ya está al máximo",
