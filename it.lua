@@ -1605,8 +1605,9 @@ module.serverfeedback = {
 	["nomirror"] = "Devi unirti alla tua controfigura per poter camminare sugli specchi.",
 	["noreflected"] = "Incantesimo non disponibile mentre sei Estraniato.",
 	["noflyarch"] = "Liberati dallo stato anomalo per poter usufruire del Pass Architect.",
-	["noblackhole"] = "Liberati dallo stato anomalo per poter usufruire dei pregi del rango Buco Nero.",
-	["regenused"] = "Hai già usato l'incantesimo Rigenera Mana durante questa scalata.",
+	["noblackhole"] = "Raccogli del Mana per poter usufruire dei pregi del rango Buco Nero.",
+	["noblackholeperm"] = "Buco Nero non può essere utilizzato in modalità permanente.",
+	["regenused"] = "Hai già usato l'incantesimo Rigenera Mana durante l'ascesa attuale.",
 
 	--failed spell (server)
 	["unknown"] = "Errore sconosciuto.", --this should not show for normal players, only exploiters
