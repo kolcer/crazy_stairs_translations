@@ -79,7 +79,7 @@ module.gui.serversettings = {
 module.gui.shop = {
 
 	--NEW
-	["architect"] = "Este gamepass te deja usar el Architect sin un visor VR",
+	["architect"] = "Este gamepass te deja usar el Architect sin un visor RV",
 	--END NEW
 
 	["chameleon"] = "Los Chameleons pueden cambiar su clase durante la escalada.",
@@ -142,7 +142,7 @@ module.gui.stats = {
 	["1885715582646280"] = "Ritual de Necromancer",
 	["2124480175"] = "Lógica de Muggle",
 	["2124826874"] = "Círculo Completo",
-	["2124529966"] = "Nada de None",
+	["2124529966"] = "Nada",
 	["2124826880"] = "Destino poseído",
 	["3731010929572663"] = "Sueño hipnotizado",
 	["840574993122888"] = "Perspectiva reflejada",
@@ -150,7 +150,7 @@ module.gui.stats = {
 	["2124702954"] = "Rootkit instalado",
 	["2124702945"] = "¡Destruyan todo!",
 	["2124702946"] = "Orden restaurado",
-	["128721686760593"] = "Soy la razón por la cual esto se llama Crazy Stairs",
+	["128721686760593"] = "Céntrate solo en la espiral...",--"Soy la razón por la cual esto se llama Crazy Stairs",
 	["2124702952"] = "Tomaré el ascensor",
 	["3121101516427751"] = "El entrelazamiento",
 	["2124702942"] = "¡Nadie se queda atrás!",
@@ -1048,14 +1048,14 @@ module.gui.gameover.messages = {
 		"Mira el mundo caer",
 		"Esta torre se ve mejor sin escaleras",
 		"Destruiré tu mente, alma y cuerpo (y escaleras)",
-		"No me sigues",
-		"Todo muere eventualmente",
+		"Todas las rutas están destruidas pero siguen rechazando este destino",
+		"Nada dura para siempre",
 		"Vacia tu mente, pero primero vacia la torre",
 	},
 	["SPECTRE"] = {
 		"DESAPARECER, OCULTARSE y TELETRANSPORTARSE",
 		"Claro que teletransportarse es seguro",
-		"No me puedes atrapar",
+		"¿Archon necesita usar portales para teletransportarse? ¡Que noob!",
 		"La belleza de las escaleras fantasma es inigualable",
 		"¿Gente cayendo? ¿Porque debería importarme?",
 		"Puedes resolver todos tus problemas con la teletransportación",
@@ -1065,14 +1065,15 @@ module.gui.gameover.messages = {
 	},
 	["MUGGLE"] = {
 		"CAMINAR, SALTAR y CAER",
-		"Nosotros no teniamos esos hechizos fantasiosos cuando el juego estaba en alpha",
-		"Juro que esos drones estan arreglados para que pierda",
+		"Nosotros no teniamos esos hechizos locos cuando el juego estaba en alpha",
+		"JURO que esos drones estan arreglados para que pierda",
 		"Siempre hay un camino",
 		"El stairjumping es un talento",
 		"¿Mi secreto? Parar y pensar",
 		"No creo en la magia",
 		"A veces necesitas esperar para obtener un dron, como en la vida real",
 		"¿La gente usa hechizos? ¡Que noobs!",
+		"Simulador de «Persigue el Orbe»",
 	},
 	["CHAMELEON"] = {
 		"COPIAR, IMITAR y SORPRENDER",
@@ -1084,6 +1085,7 @@ module.gui.gameover.messages = {
 		"¿Has dominado una clase? Yo he dominado todas",
 		"¿Solo una clase? ¡Aburrido!",
 		"Me encanta el caos",
+		"Creé escaleras reales. ¿O tal vez no? Compruebalas."
 	},
 	["KEEPER"] = {
 		"MOVER, ROTAR y CONTROLAR",
@@ -1109,25 +1111,27 @@ module.gui.gameover.messages = {
 	},
 	["HACKER"] = {
 		"HACKEAR, GLICHEAR y ROMPER",
-		"¿Jugar limpio? No hay cosa como tal",
+		"¿Jugar limpio? ¿Qué es eso?",
+		'module.gui.gameover.messages["HACKER"][math.random(1, #module.gui.gameover.messages["HACKER"])]',
 		"¡Espera! Esta torre no es real... ¿Vivimos en un juego de Roblox simulada?",
 		"01000011 01010010 01000001 01011010 01011001 00100000 01010011 01010100 01000001 01001001 01010010 01010011",
 		"¿Has visto algún tipo de reglas puestas por aqui?",
-		"¿Hago trampa? Todo el mundo aqui lo hace",
+		"¿Hago trampa? Todo el mundo lo hace",
 		"Algunos arreglos aqui y alla, apenas un exploit",
 		"Todo lo que importa es la velocidad",
-		"Escaleras mecanicas de por vida",
+		"Escaleras mecánicas de por vida",
 	},
 	["HERETIC"] = {
 		"¡NO VAS A PASAR!",
 		"Banear la magia es como banear la diversión",
 		"Posee a la gente. Manten al Overmind satisfecho.",
-		"Muerte y caida",
-		"Ritual oscuro completado",
+		"Penitencia, piedad, desunión y la venganza",
+		"Ritual oscuro completado con éxito",
 		"No deberíamos restringirnos",
 		"¡Poseídos TODOS!",
 		"Prefiero la falta de iluminación",
 		"¿Por qué me debería importar si la gente se queda atorada?",
+		"Elige el lado oscuro, es más fácil"
 	},
 	["ARCHON"] = {
 		"ABRIR PORTAL, ???, APROVECHAR",
@@ -1136,7 +1140,7 @@ module.gui.gameover.messages = {
 		"Estudia duro y triunfarás",
 		"La habilidad de conectar escaleras es un arte",
 		"Conecta tus metas y organizate",
-		"El pastel es una mentira",
+		"La tarta es una mentira",
 		"Hay un portal para cada problema",
 		"Confundir a todos con mis portales: ¡Cumplido!",
 		"¿Escaleras hasta al cielo? ¿Pero por qué simplemente no usamos un portal?"
@@ -1182,7 +1186,7 @@ module.gui.gameover.messages = {
 		"¡Tu alma es MÍO!",
 		"Sigue mi fantasma. ¡Confíame!",
 		"Mi fantasma es seguro. ¿Por qué mentirará?",
-		"Es hora de cosechar algunas almas.",
+		"Es hora de cosechar algunas almas",
 		"Simplemente tenemos mala imagen pública. Culpo a Hollywood.",
 		"Si la muerte es mala, entonces la nigromancia debe ser buena",
 		"Necesito algunas alm- Digo, Mana. Necesito Mana.",
@@ -1197,6 +1201,7 @@ module.gui.gameover.messages = {
 		"¿Te gusta mi obra maestra? ¿No? Qué lástima; apenas estoy empezando.",
 		"El doctor me dijo que me relajara, y así es como me relajo.",
 		"Joker, toma nota. ¡Es broma! ¡Por favor, vuelve a contratarme en el circo!",
+		"Soy la razón por la cual esto se llama Escaleras Locas"
 		"¿Dónde fueron las escaleras?",
 		"¡¡¡Wwwiiiiiiiiiiiiiiiiiiii!!!",
 	},
@@ -1205,12 +1210,13 @@ module.gui.gameover.messages = {
 		"Muggle es un traidor. 'Nada' significa NADA.",
 		"[Insertar Texto Aquí]",
 		"No puedes fallar si no hagas nada.",
-		"No hay nada arriba.",
-		"¿Te das cuenta de que «NONE» solo pretendía ser una corrección de bugs, verdad?",
-		"Cambia de clase. O no; solo soy un mensaje, no un policía.",
+		"Abraza el vacío",
+		--"No hay nada arriba",
+		"¿Te das cuenta de que None solo pretendía ser una corrección de bugs, verdad?",
+		"Elige un clase en el medio de la torre. O no; solo soy un mensaje, no un policía.",
 		"Nacido de dios y del vacío",
-		"No siento mis pies.",
-		"¿La gente necesita velocidad y altura de saltos? ¡Que noobs!",
+		"No siento mis pies",
+		"¿El otro necesita velocidad y altura de saltos? ¡Que noob!",
 		"Técnicamente, soy la primera clase creada en el juego.",
 	},
 
@@ -1233,15 +1239,15 @@ module.gui.gameover.maxrank ={
 	["DEATHBRINGER"] = "¡Alzaos, alzaos, ALZAOS!",
 	["OPTIMUS"] = "El entrelazamiento",
 	["ILLUSION"] = "Somos UNO",
-	["DAEMON"] = "Soy la razón por la cual esto se llama Crazy Stairs", -- You spin me round and round
-	["BLACK HOLE"] = "????¿¿¿¿??¿", -- The nothingness
+	["DAEMON"] = "Céntrate solo en la espiral...", -- You spin me round and round
+	["BLACK HOLE"] = "Prepárate para tu decepción total. No vas a conseguir NADA.", -- Do not make this the badge name!
 
 }
 
 module.gui.gameover.credits = {
 
-	["crazy"] = "CRAZY",
-	["stairs"] = "STAIRS",
+	["crazy"] = "ESCALERAS",
+	["stairs"] = "LOCAS",
 	["game"] = "Un juego por:",
 	["models"] = "Modelos por:",
 	["icons"] = "Iconos de hechizos por:",
@@ -1332,7 +1338,7 @@ module.static = {
 	["cus_12"] = "",
 
 	["vr_1"] = "REALIDAD\nVIRTUAL",
-	["vr_2"] = "Al jugar Crazy Stairs en VR, automáticamente te convertirás en un Architect.",
+	["vr_2"] = "Al jugar Escaleras Locas en RV, automáticamente te convertirás en un Architect.",
 	["vr_3"] = "A diferencia de los jugadores normales, Architect no quieres ascender la torre. Tu meta es ayudar o prevenir que otros jugadores alcancen el orbe.",
 	["vr_4"] = "Al opción es tuya. ¿Serán una amenaza o un héroe? ¿O simplemente quieres jugar con la torre? La opción es tuya.",
 	["vr_5"] = "¿Cómo navegar?",
@@ -1341,8 +1347,8 @@ module.static = {
 	["vr_8"] = "Intena mantenerte afuera de la torre para mejor vista y mayor facilidad al apuntar.",
 	["vr_9"] = "¿Cómo usar los hechizos?",
 	["vr_10"] = "Para empezar un hechizo, apreta el orbe de energia con el boton Grip. Un puntero laser aparecerá, el cual te ayudará a apuntar a las escaleras y plataformas.",
-	["vr_11"] = "Ejecuta el hechizo con el botton Trigger mientras sostienes el botón Grip. Cada clase en VR tiene 2 hechizos. Uno para plataformas y otro para escaleras. Dependiendo en el objetivo, el hechizo adecuado será elegido.",
-	["vr_12"] = "Para cambiar una clase en VR, presiona y manter el botton Trigger, sin el botón Grip. Después escoge el alignment con palanca de la mano correspondiente.",
+	["vr_11"] = "Ejecuta el hechizo con el botton Trigger mientras sostienes el botón Grip. Cada clase en RV tiene 2 hechizos. Uno para plataformas y otro para escaleras. Dependiendo en el objetivo, el hechizo adecuado será elegido.",
+	["vr_12"] = "Para cambiar una clase en RV, presiona y manter el botton Trigger, sin el botón Grip. Después escoge el alignment con palanca de la mano correspondiente.",
 
 	["home_1"] = "CASA DE MUGGLE",
 	["home_2"] = "NUESTRO LEMA:\nCAMINAR\nSALTAR\nY\nCAER",
@@ -1513,7 +1519,7 @@ module.static = {
 
 --TUTORIAL (new)
 module.tutorial = {
-	["tut_big_1"] = "¡Bienvenid@ a Crazy Stairs!",
+	["tut_big_1"] = "¡Bienvenid@s a Escaleras Locas!",
 	["tut_big_2"] = "Primero, aprende cómo transformarte. Salta aquí para ser Patron",
 	["tut_big_3"] = "Los Patrones pueden crear escaleras, pero necesitas Mana. Aquí hay mana:",
 	["tut_big_4"] = "Puedes crear escaleras con este hechizo. Selecciónalo.",
@@ -1713,14 +1719,15 @@ module.spells.tokencosts = {
 module.serverfeedback = {
 
 	--failed spell (local)
-	["nomana"] = "No tienes suficiente Mana!",
-	["notokens"] = "No tienes suficientes monedas!",
+	["nomana"] = "No tienes suficiente Mana",
+	["notokens"] = "No tienes suficientes monedas",
 	["coolwait"] = "No puedes invocar eventos o rigs ahora, por favor espera",
 	["nomirror"] = "Tienes que estar unid@s con tu fantasma para caminar en espejos",
 	--new
 	["noreflected"] = "No puedes usar este hechizo ahora",
 	["noflyarch"] = "No puedes volar ahora",
 	["noblackhole"] = "No puedes ser el agujero negro ahora",
+	["noblackholeperm"] = "No puedes ser el agujero negro ahora",
 	--end new
 	["regenused"] = "Ya usaste regeneración una vez este escalada",
 
