@@ -1711,6 +1711,7 @@ module.serverfeedback = {
 	["noreflected"] = "This spell cannot be used when you are Reflected.",
 	["noflyarch"] = "You cannot fly as Architect when Possessed, Hypnotized or Reflected.",
 	["noblackhole"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
+	["noblackholeperm"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
 	--end new
 	["regenused"] = "Regen already used during this climb.",
 
