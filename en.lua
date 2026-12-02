@@ -1000,7 +1000,8 @@ module.gui.gameover.results = {
 	["time"] = "TIME",
 	["cTime"] = "%s RECORD", --%s will be replaced by the used class
 	["cClimbs"]	= "%s CLIMBS", --%s will be replaced by the used class
-	["tokens"] = "%s TOKENS", --%s will be replaced by the used class or "MULTI"
+	["tokens"] = "%s TOKENS", --%s will be replaced by the used class
+	["multitokens"] = "MULTI TOKENS",
 	["rank"] = "CURRENT RANK",
 	["role"] = "OVERALL RANK",
 }
@@ -1770,6 +1771,7 @@ module.serverfeedback = {
 	["failedgate"] = "Split creation has failed.",
 	["notwist"] = "Those stairs are not twisted.",
 	["wrongmove"] = "Stairs cannot be moved out of game area.",
+	["wrongspiralmove"] = "Spiral stairs cannot be moved into the game area.",
 	["blockedmove"] = "Can't move stairs, target intersection is cursed.",
 	["lockedmove"] = "Cannot move stairs yet, blocking stairs are locked.",
 	["normal"] = "These stairs are normal.",

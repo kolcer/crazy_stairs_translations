@@ -920,6 +920,7 @@ module.gui.gameover.results = {
 	["cTime"] = "MIGLIOR TEMPO CRONOMETRATO CON %s", --%s will be replaced by the used class
 	["cClimbs"]	= "ASCESE CONSEGUITE CON %s", --%s will be replaced by the used class
 	["tokens"] = "GETTONI PER %s", --%s will be replaced by the used class or "MULTI"
+	["multitokens"] = "GETTONI MULTI-USO",
 	["rank"] = "RANGO ATTUALE",
 	["role"] = "RUOLO ATTUALE",
 }
@@ -1662,6 +1663,7 @@ module.serverfeedback = {
 	["failedgate"] = "Incantesimo non riuscito.",
 	["notwist"] = "Queste scale non sono combinate.",
 	["wrongmove"] = "La scala deve rimanere nell'area di gioco.",
+	["wrongspiralmove"] = "Le scale a spirale non possono essere spostate nell'area di gioco.",
 	["blockedmove"] = "L'intersecazione è maledetta.",
 	["lockedmove"] = "Le scale sono bloccate.",
 	["normal"] = "Queste scale sono normali.",
