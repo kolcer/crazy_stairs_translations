@@ -1719,8 +1719,8 @@ module.spells.tokencosts = {
 module.serverfeedback = {
 
 	--failed spell (local)
-	["nomana"] = "No tienes suficiente Mana!",
-	["notokens"] = "No tienes suficientes monedas!",
+	["nomana"] = "No tienes suficiente Mana",
+	["notokens"] = "No tienes suficientes monedas",
 	["coolwait"] = "No puedes invocar eventos o rigs ahora, por favor espera",
 	["nomirror"] = "Tienes que estar unid@s con tu fantasma para caminar en espejos",
 	--new
