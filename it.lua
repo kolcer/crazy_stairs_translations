@@ -1604,8 +1604,8 @@ module.serverfeedback = {
 	["coolwait"] = "I sortilegi Eventi e Rig non sono disponibili, attendi.",
 	["nomirror"] = "Devi unirti alla tua controfigura per poter camminare sugli specchi.",
 	["noreflected"] = "Incantesimo non disponibile mentre sei Estraniato.",
-	["noflyarch"] = "Raccogli Mana per poter usufruire del Pass Architect.",
-	["noblackhole"] = "Raccogli Mana per poter usufruire dei pregi del rango Buco Nero.",
+	["noflyarch"] = "Liberati dallo stato anomalo per poter usufruire del Pass Architect.",
+	["noblackhole"] = "Liberati dallo stato anomalo per poter usufruire dei pregi del rango Buco Nero.",
 	["regenused"] = "Hai già usato l'incantesimo Rigenera Mana durante questa scalata.",
 
 	--failed spell (server)
