@@ -182,7 +182,7 @@ module.gui.questions = {
 	["choose"] = "Elige un destinatario para %s", 
 	["confirm"] = "¿Quieres regalar %s a %s?", --second %s is the chosen player
 	["received"] = "Ahora tienes el gamepass %s, ¡%s te lo regaló!",
-	
+
 	["notenough"] = "Tienes que completar %d escaladas en total para teletransportarte a otras torres.",
 
 	["architect"] = "Architect",
@@ -518,7 +518,7 @@ module.spells.descriptions = {
 	["shrinkabove"] = "Este hechizo encoge las escaleras de arriba, dejandote pasar a lado de ellas.",
 	["link"] = "Este hechizo crea puente entre plataformas por 60 segundos. Los puentes no son tangibles por debajo. Sube de rango a Creator para poder crear puentes en cualquier dirección.",
 	["portal"] = "Este hechizo creará un portal que teletransportará a todos los jugadores que entren en el una plataforma arriba. El portal dura 60 segundos.",
-	
+
 	["summoner"] = timed .. "Te permite crear tantas escaleras como quieras por 1 minuto, tal y como lo harías con el hechizo Crear Escaleras." .. string.format(timedExtra,RankData.PATRON[7].name,"Patrons",RankData.PATRON[3].name),
 	["patronrigevent"] = rig .. "en escaleras con Patron Rig. Cuando estas sean activadas incrementarán el Mana de quien lo toque por 1. Si el jugador tiene la cantidad de Mana máxima, las escaleras no se activarán. Después de activarlas, las escaleras se volverán normales.",
 	["patronevent"] = fill,
@@ -1012,7 +1012,7 @@ module.gui.gameover.results = {
 	["cTime"] = "RÉCORD DE %s", --%s will be replaced by the used class
 	["cClimbs"]	= "ESCALADAS DE %s", --%s will be replaced by the used class
 	["tokens"] = "MONEDAS DE %s",
-	["multitokens"] = "MULTIMONEDAS"
+	["multitokens"] = "MULTIMONEDAS",
 	["rank"] = "RANGO ACTUAL",
 	["role"] = "RANGO UNIVERSAL",
 }
@@ -1201,7 +1201,7 @@ module.gui.gameover.messages = {
 		"¿Te gusta mi obra maestra? ¿No? Qué lástima; apenas estoy empezando.",
 		"El doctor me dijo que me relajara, y así es como me relajo.",
 		"Joker, toma nota. ¡Es broma! ¡Por favor, vuelve a contratarme en el circo!",
-		"Soy la razón por la cual esto se llama Escaleras Locas"
+		"Soy la razón por la cual esto se llama Escaleras Locas",
 		"¿Dónde fueron las escaleras?",
 		"¡¡¡Wwwiiiiiiiiiiiiiiiiiiii!!!",
 	},
@@ -1297,7 +1297,7 @@ module.static = {
 	["cla_10"] = "En Torre Normal, jugadores pueden ejecutar eventos y Rigs.",
 	["cla_11"] = "Todos tus hechizos ultimatum son desbloqueados. Puedes lanzar eventos que afectan la torre entera, o Rigs que encantarán todas las escaleras con el hechizo de clase que hayas elegido.",
 	["cla_12"] = "",
-	
+
 	["pro_1"] = "TORRE\nPRO",
 	["pro_2"] = "Niveles pares...",
 	["pro_3"] = "En Torre Pro, algunos hechizos de plataforma no se pueden usar en niveles pares sino solo en impares. En esas plataformas, no puedes crear portales, espejos, elevadores, etc.",
@@ -1435,7 +1435,7 @@ module.static = {
 	["studio_2"] = "NUESTRO LEMA:\nDISEÑAR\nIMPLEMENTAR\nY\nPROBAR",
 	["studio_3"] = "PROS:\nPuede volar\nNo necesita Mana\nCONTRAS:\nCuesta Robux\nNo se puede conseguir escaladas",
 	["studio_4"] = "'¡Ahora domino esta escalera!'\nnuestro fundador",
-	
+
 	["not_available"] = "NO SE PUEDE USAR EN TORRE BÁSICA",
 	--END NEW
 
@@ -1652,7 +1652,7 @@ module.guide = {
 		['ghosted'] = "Se ejecuta en cualquier escalera normal, rigeada o fantasmizada o en una plataforma con escaleras normales, rigeadas o fantasmizadas adyacentes",
 
 		["flatten"] = "Se ejecuta en un intersección con escaleras normales o rigeadas en la dirección contrario. Se ejecuta sobre escaleras también.",
-		
+
 		--Hiding these because it's very redundant info and it saves time. -Dummy
 		["archpatron"] = "",--"Patron's Create Stairs (when used on arrows) or Shrink Stairs (when used on stairs)",
 		["archarchon"] = "",--"Archon's Platform Gate (when used on arrows) or Gate Stairs (when used on stairs)",
@@ -1804,7 +1804,7 @@ module.serverfeedback = {
 	["banished"] = "Sube de rango a Banished, para demoler escaleras hechizadas en el camino",
 	["annihilator"] = "Sube de rango a Annihilator para destruir escaleras hechizadas",
 	["disciple"] = "Sube de rango a Disciple para quitar portales en plataformas",
-	
+
 	--NEW
 	["nomad1"] = "Sube tu rango a Nomad para girar cualquier escalera especial",
 	["nomad2"] = "Sube tu rango a Nomad para desplazar escaleras ya desplazadas",
