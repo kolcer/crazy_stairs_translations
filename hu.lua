@@ -1670,6 +1670,7 @@ module.serverfeedback = {
 	["nomirror"] = "Előbb válj egybe a szellemeddel!",
 	["noreflected"] = "Ezt a varázsigét nem lehet használni tükröződöttként.",
 	["noflyarch"] = "Nem repülhetsz megszállottként, hipnotizáltként, vagy tükröződöttként.",
+	["noflyarchperm"] = "Nem repülhetsz megszállottként, hipnotizáltként, vagy tükröződöttként.",
 	["noblackhole"] = "Nem használhatod a fekete lyukat megszállottként, hipnotizáltként, vagy tükröződöttként.",
 	["noblackholeperm"] = "Nem használhatod a fekete lyukat megszállottként, hipnotizáltként, vagy tükröződöttként.",
 	["regenused"] = "Ebben a mászásban már regeneráltál.",
