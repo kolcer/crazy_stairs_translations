@@ -1,6 +1,5 @@
-
---VERSION 4.2--
---BRITISH ENGLISH--
+--VERSION 4.4 (FINAL) --
+--POLISH--
 
 local TowerData = require(game.ReplicatedFirst:WaitForChild('DataModules'):WaitForChild('TowerData'))
 local SpellData = require(game.ReplicatedFirst.DataModules:WaitForChild('SpellData'))
@@ -12,186 +11,182 @@ module.gui = {}
 
 module.gui.basic = {
 
-	["default"] = "DEFAULT",
-	["validate"] = "VALIDATE",
+	["default"] = "DOMYŚLNE",
+	["validate"] = "POTWIERDŹ",
+	["leftgame"] = "[gracz opuścił grę]",
 
 }
 
 module.gui.switcher = {
 
-	["join"] = "JOIN",
-	["friends"] = "FRIENDS ONLINE",
-	["refresh"] = "refreshing...",
-	["fail"] = "FAILED TO REFRESH!",
+	["join"] = "DOŁĄCZ",
+	["friends"] = "PRZYJACIELE",
+	["refresh"] = "odświeżanie",
+	["fail"] = "NIE UDAŁO SIĘ ODŻWIEŻYĆ!",
 
 	--NEW
-	["refreshbutton"] = "REFRESH",
-	["failed"] = "Teleport failed!",
-	["classic"] = "Classic Tower",
-	["pro"] = "Pro Tower",
-	["custom"] = "Custom Tower",
-	["noVR"] = "VR Free Tower",
+	["refreshbutton"] = "ODŚWIEŻ",
+	["failed"] = "Teleportacja nieudana!",
+	["classic"] = "Zwykła Wieża",
+	["pro"] = "Zaawansowana Wieża",
+	["custom"] = "Dostosowana Wieża",
+	["basic"] = "Podstawowa Wieża",
+	["infinite"] = "Niekończąca się Wieża",
 	--END NEW
 
 }
 
 module.gui.serversettings = {
 
-	["Drones"] = "DRONE SETTINGS",
-	["DronesReadOnly"] = "DRONE SETTINGS (read only)",
-	["DroneEnabled"] = "Drones enabled",
-	["DroneFix"] = "Drones restore stairs",
-	["DroneRemove"] = "Drones remove cursed intersections",
-	["DroneUnCurse"] = "Drones restore cursed stairs",
-	["DroneMove"] = "Drones move stairs in default mode",
-	["DroneSpin"] = "Drones spin stairs in default mode",
-	["DroneSpeed"] = "Drone travel speed (level/second)",
-	["DroneDelay"] = "Drone spin duration (seconds)",
-	["DroneMax"] = "Max staircases amount (drones will exclusively destroy above this limit)",
-	["DroneMin"] = "Min staircases amount (drones will exclusively create below this limit)",
-	["DroneBlock"] = "Cursed intersection chance for every empty intersection encounter (percent)",
-	["DroneCurse"] = "Cursed stairs chance for creation and normal stairs encounter (percent)",
+	["Drones"] = "USTAWIENIA DRONÓW",
+	["DronesReadOnly"] = "USTAWIENIA DRONÓW (tylko do odczytu)",
+	["DroneEnabled"] = "Drony włączone",
+	["DroneFix"] = "Drony naprawiają schody",
+	["DroneRemove"] = "Drony usuwają klątwy",
+	["DroneUnCurse"] = "Drony naprawiają przeklęte schody",
+	["DroneMove"] = "Drony przesuwają schody w trybie domyślnym",
+	["DroneSpin"] = "Drony zawracają schody w trybie domyślnym",
+	["DroneSpeed"] = "Prędkość dronów (poziomy na sekundę)",
+	["DroneDelay"] = "Długość rzucania zaklęć przed drony (sekundy)",
+	["DroneMax"] = "Maksymalna ilość schodów (drony będą wyłącznie niszczyć powyżej tego limitu)",
+	["DroneMin"] = "Minimalna ilość schodów (drony będą wyłącznie tworzyć poniżej tego limitu)",
+	["DroneBlock"] = "Szansa na klątwę w każdym pustym przedziale (w procentach)",
+	["DroneCurse"] = "Szansa na nowe przeklęte schody lub zamianę normalnych na przeklęte (w procentach)",
 
-	["Tower"] = "TOWER SETTINGS",
-	["TowerReadOnly"] = "TOWER SETTINGS (read only)",
-	["InfMode"] = "Infinite Mode (cannot be changed during a race or a regeneration)",
-	["CasualPlayers"] = "Casual players allowed to cast spells",
-	["Regeneration"] = "Auto Staircase generation after a Wicked's Purge (will not work in the infinite mode)",
-	["EvenLevels"] = "Even Levels Restricted",
-	["OrbMoves"] = "Endgame orb changes position",
-	["InfRegeneration"] = "Auto Staircase generation on new server, tower levels change and after the infinite race",
-	--deprecated
-	--["TowerLevels"] = "Tower levels (or active levels in the infinite mode). Cannot be changed during a race or a regeneration",
-	["TowerSize"] = "Tower grid size (experimental)",
-	["RaceDuration"] = "Maximum Race Duration. Will not affect current race. (seconds)",
-	["InfStart"] = "Initial Infinite mode round interval (2 levels are created each round) (seconds)",
-	["InfReduction"] = "Infinite mode interval reduction (each round is shorter by) (seconds)",
-	["InfMin"] = "Infinite mode minimum interval duration (seconds)",
-
-	--NEW KEY
-	["CooldownTime"] = "Event and Rig cool down period (seconds)",
-	--END NEW
-
+	["Tower"] = "USTAWIENIA WIEŻY",
+	["TowerReadOnly"] = "USTAWIENIA WIEŻY (tylko do odczytu)",
+	["InfMode"] = "Tryb nieskończony (nie można zmieniać podczas wyścigu i regeneracji)",
+	["CasualPlayers"] = "Zwykli gracze mogą rzucać czary",
+	["Regeneration"] = "Automatyczna regeneracja wieży po Czystce Wicked (nie zadziała w trybie nieskończonym)",
+	["EvenLevels"] = "Parzyste poziomy ograniczone",
+	["OrbMoves"] = "Kula końcowa sama zmienia pozycję",
+	["InfRegeneration"] = "Automatyczna regeneracja wieży po wyścigu w nieskończonym trybie, po zmianie poziomów i po uruchomieniu serwera",
+	["TowerSize"] = "Rozmiary Wieźy (opcja bardzo eksperymentalna)",
+	["RaceDuration"] = "Maksymalny czas wyścigu (nie zmieni czasu aktualnego wyścigu)",
+	["InfStart"] = "Początkujący czas rundy nieskończonej wieży (podniesienia o 2 poziomy) (sekundy)",
+	["InfReduction"] = "Redukcja czasu rundy nieskończonej wieży (każda runda jest krótsza o) (sekundy)",
+	["InfMin"] = "Minimalny czas rundy nieskończonej wieży (sekundy)",
+	["CooldownTime"] = "Czas pauzy na wydarzenia (sekundy)",
+	
 }
 
 
 module.gui.shop = {
 
-	--NEW
-	["architect"] = "The Architect game pass allows you to become an Architect without a VR headset.",
-	--END NEW
 
-	["chameleon"] = "Chameleons can change alignment during climb.",
-	["spectre"] = "Spectre is a teleport based alignment best for solo play.",
-	["mana"] = "Expand your Mana storage capacity by 10 points.",
+	["architect"] = "Ta przepustka pozwala na uźywanie klasy Architect bez okularów VR",
+	["chameleon"] = "Chameleon może zmieniać klasę podczas wspinaczki.",
+	["spectre"] = "Spectre jest klasą bazującą na teleportacjach, polecaną do gry solowej",
+	["mana"] = "Rozszerz pojemność Many o 10 punktów",
 
-	["3tokens"] = "Unlock one spell or cast up to 3 ultimate spells.",
-	["30tokens"] = "Unlock ten spells or cast up to 30 ultimate spells.",
-	["300tokens"] = "Enough to unlock all spells with 93 tokens left.",
+	["3tokens"] = "Odblokuj 1 zaklęcie lub rzuć maksymalnie do 3 specjalnych zaklęć",
+	["30tokens"] = "Odblokuj 10 zaklęć lub rzuć maksymalnie do 30 specjalnych zaklęć",
+	["300tokens"] = "Odblokuj wszystkie zaklęcia i miej nadal 93 żetony w zapasie",
 
-	["3TOKENS"] = "3 Multi Tokens (R$%d)",
-	["30TOKENS"] = "30 Multi Tokens (R$%d)",
-	["300TOKENS"] = "300 Multi Tokens (R$%d)",
-
-	--NEW
-	["SPECTRE"] = "Spectre game pass (R$%d)",
-	["MANA"] = "20 Mana Storage game pass (R$%d)",
-	["CHAMELEON"] = "Chameleon game pass (R$%d)",
-	["ARCHITECT"] = "Architect game pass (R$%d)",
-
-	--END NEW
-
+	["3TOKENS"] = "3 Multi Żetony (R$%d)",
+	["30TOKENS"] = "30 Multi Żetonów (R$%d)",
+	["300TOKENS"] = "300 Multi Żetonów (R$%d)",
+	
+	["ARCHITECT"] = "Przepustka Architect (R$%d)",
+	["SPECTRE"] = "Przepustka Spectre (R$%d)",
+	["MANA"] = "Przepustka podwójny zasobnik many (R$%d)",
+	["CHAMELEON"] = "Przepustka Chameleon (R$%d)",
+	
 }
 
 
 module.gui.nospellsbar = {
 
-	["nocasual"] = "ONLY RACERS CAN CAST SPELLS",
-	["possessed"] = "POSSESSED! (Find Mana to break free)",
-	--NEW
-	["permanent"] = "POSSESSED! (permanent mode)",
-	["cancelled"] = "CANCELLED...", --timed spell cancelled
-	--END NEW
+	["nocasual"] = "TYLKO GRACZE W WYŚCIGU MOGĄ RZUCAĆ ZAKLĘCIA",
+	["possessed"] = "GRACZ ZAKLĘTY! (Znajdź mana aby się wyzwolić)",
+	["permanent"] = "GRACZ ZAKLĘTY! (tryb stały)",
+	["cancelled"] = "ANULOWANO...", --timed spell cancelled
 
 }
 
 --NEW
 module.gui.stats = {
 
-	["badges"] = "YOUR BADGES",
-	["climbs"] = "YOUR CLIMBS",
-	["total"] = "TOTAL CLIMBS/WINS",
-	["best"] = "BEST TIME OVERALL",
-	["norecord"] = "[no record]",
+	["badges"] = "TWOJE ODZNAKI",
+	["climbs"] = "TWOJE WEJŚCIA",
+	["total"] = "WSZYSTKIE WEJŚCIA/WYGRANIA",
+	["best"] = "NAJLEPSZY CZAS OGÓLNY",
+	["norecord"] = "[brak danych]",
 
-	["2124486274"] = "Prank the Creator",
-	["1803533030753957"] = "Black Hole",
-	["2124480173"] = "Wicked's Treason",
-	["2124480172"] = "Joker's Trick",
-	["2124637294"] = "Drifter's Voyage",
-	["2124517579"] = "Thief's Heist",
-	["4464785885277417"] = "Splicer's Twist",
-	["2124480174"] = "Keeper's Order",
-	["2124637293"] = "Archon's Connection",
-	["2124517578"] = "Hacker's Exploit",
-	["707445818894757"] = "Gremlin's Spiral",
-	["2124480171"] = "Patron's Pride",
-	["1407551481032773"] = "Reaver's Reflection",
-	["2124637295"] = "Heretic's Curse",
-	["1885715582646280"] = "Necromancer's Rite",
-	["2124480175"] = "Muggle's Logic",
-	["2124826874"] = "Full Circle",
-	["2124529966"] = "Skipped the Tutorial",
-	["2124826880"] = "Possessed Fate",
-	["3731010929572663"] = "Hypnotised Dream",
-	["840574993122888"] = "Perspective Reflected",
-	["2124913225"] = "Architect's Design",
-	["2124702954"] = "Rootkit Installed",
-	["2124702945"] = "Destroy Everything",
-	["2124702946"] = "Order Restored",
-	["128721686760593"] = "You Spin me Round and Round.",
-	["2124702952"] = "I'll Take the Elevator",
-	["3121101516427751"] = "The Entanglement",
-	["2124702942"] = "Leave no Noob Behind",
-	["2124702950"] = "Illuminati Confirmed",
-	["2124702951"] = "Mine, Mine all MINE!",
-	["1165646024608180"] = "We are One.",
-	["2303731210592278"] = "Rise, Rise, RISE!",
-	["2124702949"] = "Excommunication",
-	["2124702943"] = "Pranking is Living",
-	["2124702948"] = "Spells are Overrated",
-	["2124826876"] = "Perfect Circle",
-	["2124645341"] = "Secret Badge",
-	["2126893403"] = "Super Secret Badge",
-	["2126893411"] = "Mega Secret Badge",
+	["2124486274"] = "Oszukaj właściciela",
+	["1803533030753957"] = "Czarna Dziura",
+	["2124480173"] = "Zdrada",
+	["2124480172"] = "Źart",
+	["2124637294"] = "Podróż",
+	["2124517579"] = "Ustawka",
+	["4464785885277417"] = "Zakręcenie",
+	["2124480174"] = "Porządek",
+	["2124637293"] = "Połączenie",
+	["2124517578"] = "Włam",
+	["707445818894757"] = "Spirala",
+	["2124480171"] = "Duma",
+	["1407551481032773"] = "Odbicie",
+	["2124637295"] = "Klątwa",
+	["1885715582646280"] = "Zwój",
+	["2124480175"] = "Logika",
+	["2124826874"] = "Pełne Koło",
+	["2124529966"] = "Nic Niczego",
+	["2124826880"] = "Los Possessed",
+	["3731010929572663"] = "Sen Hypnotised",
+	["840574993122888"] = "Reflected Perspektywa",
+	["2124913225"] = "Projekt Architect",
+	["2124702954"] = "Zainstalowano Rootkita",
+	["2124702945"] = "Zniscz wszystko",
+	["2124702946"] = "Porządek przywrócony",
+	["128721686760593"] = "Zakręcona, zakręcona...",
+	["2124702952"] = "To ja pojadę windą",
+	["3121101516427751"] = "Splątanie",
+	["2124702942"] = "Nie pozostawiamy noobów w tyle",
+	["2124702950"] = "Potwierdzono Illuminantów",
+	["2124702951"] = "Moje, moje, WSZYSTKO MOJE!",
+	["1165646024608180"] = "Jesteśmy jednością",
+	["2303731210592278"] = "Powstań, powstań, POWSTAŃ!!!",
+	["2124702949"] = "Ekskomunika",
+	["2124702943"] = "Źycie to źart",
+	["2124702948"] = "Zaklęcia są przereklamowane",
+	["2124826876"] = "Idealne Koło",
+	["2124645341"] = "Tajna Odznaka",
+	["2126893403"] = "Super Tajna Odznaka",
+	["2126893411"] = "Mega Tajna Odznaka",
 
 }
 
 
 module.gui.questions = {
-	["cancel"] = "Do you want to cancel this timed spell? Tokens will not be refunded.",
-	["tutorial"]= "Would you like to play the tutorial?",
-	["skip"] = "Would you like to skip the tutorial?",
-	["reshuffle"] = "Do you want the stairs to avoid collisions while moving? If not, any stairs in the way will be destroyed.",
 	
+	["cancel"] = "Czy chcesz anulować to czasowe zaklęcie? Nie odzyskasz żetonów.",
+	["tutorial"]= "Czy chcesz zagrać w samouczek?",
+	["skip"] = "Czy chcesz pominąć samouczek?",
+	["reshuffle"] = "Czy chcesz aby schody się wzajemie unicestwiały?",
+	["tonormal"] = "Klasa %s nie jest dostępna w Podstawowej Wieży. Czy chcesz się przenieść do Zwykłej Wieży?",
+	["raceconfirm"] = "Czy na pewno chcesz dołączyć do wyścigu? Zostaniesz przeniesiony(a) na spód wieży.",
+	["reset"] = "Czy chcesz skasować Twój %s rekord w %s?", --1st %s is alignment, 2nd is tower
+
 	--new
-	["gift"] = "Do you want to gift %s Game Pass to another player?",
-	["choose"] = "Choose a player to receive %s Game Pass", 
-	["confirm"] = "Do you want to gift %s Game Pass to %s?", --second %s is the chosen player
-	["received"] = "You have received %s Game Pass, courtesy of %s!",
-	
+	["gift"] = "Czy chcesz podarować przepuskę %s innemu graczowi?",
+	["choose"] = "Wybierz gracza, który otrzyma przepustkę %s.", 
+	["confirm"] = "Czy chcesz podarować przepuskę %s dla %s?", --second %s is the chosen player
+	["received"] = "Otrzymałeś(aś) przepustkę %s, od gracza %s!",
+
+	["notenough"] = "Musisz ukończyć przynajmniej %d wejść, aby móc się przenosić do innych wieź.",
+
 	["architect"] = "Architect",
-	["mana"] = "+10 Mana Storage",
+	["mana"] = "+10 Zasobnika Many",
 	["spectre"] = "Spectre",
 	["chameleon"] = "Chameleon",
 
 	--end new
 	--new
-	["race"] = "Join race?",
-	["racein"] = "Race in:",
-	["go"] = "GO!",
-	["raceoff"] = "Race cancelled",
- 	--end new
+	["race"] = "Dołączyć do wyścigu?",
+	["racein"] = "Wyścig za:",
+	["go"] = "RUSZAJCIE!",
+	["raceoff"] = "Wyścig anulowany",
+	--end new
 }
 --END NEW
 
@@ -199,305 +194,285 @@ module.gui.questions = {
 
 module.gui.codes = {
 
-	["title"] = "ENTER THE CODE",
-	["body"] = "Input Your code here:",
-	["prompt"] = "(code)",
-	["button"] = "VALIDATE",
+	["title"] = "WPROWADŹ KOD",
+	["body"] = "Wprowadź swój kod tutaj:",
+	["prompt"] = "(kod)",
+	["button"] = "POTWIERDŹ",
 
 }
 
+
 module.gui.jukebox = {
+	
+	["title"] = "POZYTYWKA",
 
-	["title"] = "JUKEBOX",
+	["master"] = "GŁÓWNA GŁOŚNOŚĆ",
+	["default"] = "(używa głównej głośności)",
+	["climb"] = "MUZYKA WSPINACZKI",
+	["endgame"] = "MUZYKA KOŃCOWA",
+	["failed"] = "[nieudane pobranie]",
+	["off"] = "WYCISZONO",
 
-	["master"] = "MASTER VOLUME",
-	["default"] = "(using master volume)",
-	["climb"] = "CLIMB MUSIC",
-	["endgame"] = "ENDGAME MUSIC",
-	["failed"] = "[failed to load]",
-	--NEW
-	["off"] = "MUTED",
-	--END NEW
 }
 
 module.gui.results = {
 
-	["title"] = "RACE RESULTS",
+	["title"] = "WYNIKI WYŚCIGU",
 
-	["place"] = "PLACE",
-	["name"] = "NAME",
-	["level"] = "MAX LEVEL",
-	["time"] = "TIME",
-	["rank"] = "RANK",
-	["not"] = "N/A",
-	[1] = "WINNER",
-	[2] = "2nd",
-	[3] = "3rd",
-	[4] = "4th",
-	[5] = "5th",
-	[6] = "6th",
-	[7] = "7th",
-	[8] = "8th",
-	[9] = "9th",
-	[10] = "10th",
-	[11] = "11th",
-	[12] = "12th",
-
+	["place"] = "MIEJSCE",
+	["name"] = "KSYWA",
+	["level"] = "NAJWYŻSZY POZIOM",
+	["time"] = "CZAS",
+	["rank"] = "RANGA",
+	["not"] = "N/D",
+	[1] = "ZWYCIĘZCA",
+	[2] = "Drugie",
+	[3] = "Trzecie",
+	[4] = "Czwarte",
+	[5] = "Piąte",
+	[6] = "Szóste",
+	[7] = "Siódme",
+	[8] = "Ósme",
+	[9] = "Dziewiąte",
+	[10] = "Dziesiąte",
+	[11] = "Jedenaste",
+	[12] = "Dwunaste",
+	
 }
 
 
 --NEW 
 
 module.gui.menu = {
-	
-	["Codes"] = "Code entry",
-	["Feedback"] = "Send game feedback",
-	["Language"] = "Change game language",
-	["Music"] = "Music Jukebox",
-	["RaceResults"] = "Last race results",
-	["ServerSettings"] = "Tower Settings (Custom Tower)",
-	["Settings"] = "Game settings",
-	["Shop"] = "Buy game passes and tokens",
-	["Spectate"] = "Spectate other players",
-	["Stats"] = "Your badges and achievements",
-	["SwitchServer"] = "Switch Tower",
-	["Tokens"] = "Your tokens",
-	["Tutorial"] = "Play the Tutorial",
+
+	["Codes"] = "Kody",
+	["Feedback"] = "Wyślij opinię",
+	["Language"] = "Zmień język",
+	["Music"] = "Pozytywka",
+	["RaceResults"] = "Wyniki ostaniego wyścigu",
+	["ServerSettings"] = "Ustawiena Wieży (Dostosowana Wieża)",
+	["Settings"] = "Ustawienia gry",
+	["Shop"] = "Kup przepustki i żetony",
+	["Spectate"] = "Śledź innych graczy",
+	["Stats"] = "Twoje odznaki i osiągnięcia",
+	["SwitchServer"] = "Zmień wieżę",
+	["Tokens"] = "Twoje żetony",
+	["Tutorial"] = "Zagraj w samouczek",
 
 }
-
---NEW
---end screen tutorial
-module.gui.tutorial = {
-	
-	["complete"] = "CLIMB COMPLETED!",
-	["choose"] = "Please choose your first alignment!",
-	["difficulty"] = "Difficulty:",
-	
-}
-
---END NEW
 
 module.spells = {}
 
 --SPELL NAMES
 
 local CommonSpellNames = {
-	["rigevent"] = "%s Rig",
-	["mode"] = "Drones %s Mode",
-	["refill"] = "Mana Overload (%s)",
-	["union"] = "Ghost Union (%s)",
+	["rigevent"] = "%s Ustawka",
+	["mode"] = "Tryb dronów: %s",
+	["refill"] = "Przeładowanie many (%s)",
+	["union"] = "Unia z duchem (%s)",
 }
 
 module.spells.names = {
 
 	--PATRON
-	["summon"] = "Create Stairs",
-	["restore"] = "Call the Orb", 
-	["split"] = "Rebuild Opposite",
-	["shrinkabove"] = "Shrink Above Stairs",
-	["link"] = "Create Link",
-	["portal"] = "Create Portal",
+	["summon"] = "Stwórz",
+	["restore"] = "Przywołaj Kulę", 
+	["split"] = "Odbuduj odwrotnie",
+	["shrinkabove"] = "Skurcz Powyższe",
+	["link"] = "Stwórz Most",
+	["portal"] = "Stwórz Portal",
 
-	["summoner"] = "Summoner",
-	["patronevent"] = "Stairs Overload",
-	["patronaltevent"] = "Shrinkage",
-
+	["summoner"] = "Tworzyciel",
+	["patronevent"] = "Wypełnienie",
+	["patronaltevent"] = "Skurczanie",
+	
+	
 	--JOKER 
-	["flip"] = "Flip Stairs",
-	["flipabove"] = "Flip Above Stairs",
-	["fake"] = "Create Fake Stairs",
-	["invisible"] = "Create Invisible Stairs",
-	["disco"] = "Disco Stairs",
-	["trap"] = "Create Trap",
+	["flip"] = "Wywróć",
+	["flipabove"] = "Wywróć Powyższe",
+	["fake"] = "Stwórz Oszukane",
+	["invisible"] = "Stwórz Niewidzialne",
+	["disco"] = "Dyskoteka",
+	["trap"] = "Pułapka",
 
-	["flipper"] = "Flipper",
-	["jokerevent"] = "The Cloak",
-	["jokeraltevent"] = "Flip Them All",
-
+	["flipper"] = "Wywracacz",
+	["jokerevent"] = "Zanikanie",
+	["jokeraltevent"] = "Wywracanie",
+	
 	--WICKED
-	["destroy"] = "Destroy Stairs",
-	["destroyabove"] = "Destroy Above Stairs",
-	["bend"] = "Bend Stairs Up",
-	["damage"] = "Damage Above Stairs",
-	["flatten"] = "Bend Opposite Stairs Down",
-	["wall"] = "Create Wall" ,
+	["destroy"] = "Zniszcz",
+	["destroyabove"] = "Zniszcz Powyższe",
+	["bend"] = "Zegnij do Góry",
+	["damage"] = "Uszkodź Powyższe",
+	["flatten"] = "Zegnij Preciwległe w Dół",
+	["wall"] = "Ściana i Most" ,
 
-	["bender"] = "Bender",
-	["wickedevent"] = "Destruction",
-	["wickedaltevent"] = "Purge",
+	["bender"] = "Zginacz",
+	["wickedevent"] = "Niszczenie",
+	["wickedaltevent"] = "Czystka",
 
 	--KEEPER
-	["move"] = "Move Stairs",
-	["rotate"] = "Rotate Stairs",
-	["moveup"] = "Move Stairs Up",
-	["movedown"] = "Restore Stairs",
-	["moverandom"] = "Random Above Move",
-	["rig"] = "Random Move",
+	["move"] = "Przesuń",
+	["rotate"] = "Przekręć",
+	["moveup"] = "Przesuń do Góry",
+	["movedown"] = "Napraw",
+	["moverandom"] = "Losowe Przesunięcie Powyższych",
+	["rig"] = "Losowe Przesunięcie",
 
-	["ascension"] = "Ascension",
-	["keeperevent"] = "Reshuffle",
-	["keeperaltevent"] = "Restoration",
-
+	["ascension"] = "Wzniesienie",
+	["keeperevent"] = "Przetasowanie",
+	["keeperaltevent"] = "Naprawa",
+	
 	--SPECTRE
-	["phantom"] = "Create Phantom Stairs",
-	["ghost"] = "Ghostify Above Stairs",
-	["shadow"] = "Ghostify Stairs",
-	["horizontal"] = "Horizontal Teleport",
-	["random"] = "Random Teleport",
-	["vertical"] = "Vertical Teleport",
+	["phantom"] = "Stwórz Tymczasowe",
+	["ghost"] = "Sublimacja Powyżej",
+	["shadow"] = "Resublimacja",
+	["horizontal"] = "Poziomy Teleport",
+	["random"] = "Losowy Teleport",
+	["vertical"] = "Pionowy Teleport",
 
-	["traveller"] = "Shimmering",
-	["spectreevent"] = "Phantom Shuffle",
-	["spectrealtevent"] = "Æther Realm",
-
+	["traveller"] = "Lśnienie",
+	["spectreevent"] = "Gazowe Przetasowanie",
+	["spectrealtevent"] = "Sublimowanie",
+	
 	--HACKER
-	["dash"] = "Dash",
-	["blink"] = "Blink",
-	["swap"] = "Swap",
-	["slide"] = "Escalator",
-	["slideup"] = "Hack In Stairs",
-	["glitch"] = "Glitch Stairs",
+	["dash"] = "Przeskocz",
+	["blink"] = "Przeniknij",
+	["swap"] = "Zamiana",
+	["slide"] = "Schody Ruchome",
+	["slideup"] = "Przywołanie Przeciwległych",
+	["glitch"] = "Usterka",
 
-	["hack"] = "Speed Hack",
-	["hackerevent"] = "Escalation",
-	["hackeraltevent"] = "Breach",
-
+	["speedup"] = "Przyspieszacz",
+	["hackerevent"] = "Eskalacja",
+	["hackeraltevent"] = "Włamanie",
+	
 	--THIEF
-	["steal"] = "Steal Stairs",
-	["stealabove"] = "Steal Above Stairs",
-	["place"] = "Place Stairs",
-	["uppass"] = "Spiral Staircase",
-	["sidepass"] = "Create Bypass",
-	["drop"] = "Ditch Stairs",
+	["steal"] = "Ukradnij",
+	["stealabove"] = "Ukradnij Powyżej",
+	["place"] = "Umiejscowij",
+	["uppass"] = "Umiejscowij Spiralne",
+	["sidepass"] = "Umiejscowij Obejście",
+	["drop"] = "Umiejscowij Płaskie",
 
-	["heist"] = "Heist",
-	["thiefevent"] = "Flat Land",
-	["thiefaltevent"] = "Mega Bypass",
+	["heist"] = "Przekręt",
+	["thiefevent"] = "Płaska Kraina",
+	["thiefaltevent"] = "Wielkie Obejście",
 
 	--ARCHON
-	["splitup"] = "Create Up Gate",
-	["splitrotate"] = "Create Rotated Gate",
-	["splitside"] = "Create Straight Gate",
-	["splitrandom"] = "Create Random Gate",
-	["cancelsplit"] = "Destroy Gate",
-	["splitforward"] = "Create Platform Gate",
+	["splitup"] = "Wrota do Góry",
+	["splitrotate"] = "Skręcone Wrota",
+	["splitside"] = "Poziome Wrota",
+	["splitrandom"] = "Losowe Wrota",
+	["cancelsplit"] = "Usuń Wrota",
+	["splitforward"] = "Wrota Platform",
 
-	["splitter"] = "Portalmania",
-	["archonevent"] = "StairGåte-1",
-	["archonaltevent"] = "Division",
-
+	["splitter"] = "Mania Wrót",
+	["archonevent"] = "Połączenie poziome",
+	["archonaltevent"] = "Połączenie pionowe",
+	
 	--DRIFTER
-	["indrift"] = "Surf",
-	["outdrift"] = "Random Drift",
-	["updrift"] = "Elevator",
-	["diagdrift"] = "Diagonal Drift",
-	["spin"] = "Spin Stairs",
-	["driftabove"] = "Lift Above Stairs",
+	["indrift"] = "Serfuj",
+	["outdrift"] = "Losowo Dryfuj Schody",
+	["updrift"] = "Unieś",
+	["diagdrift"] = "Stwórz Dryf Platformy",
+	["spin"] = "Obróć",
+	["driftabove"] = "Podnieś Powyżej",
 
-	["riser"] = "Riser",
-	["drifterevent"] = "Driftage",
-	["drifteraltevent"] = "Liftage",
+	["riser"] = "Uniesienie",
+	["drifterevent"] = "Dryfowanie",
+	["drifteraltevent"] = "Podnoszenie",
 
 	--HERETIC
-	["createcursed"] = "Create Cursed Stairs",
-	["curse"] = "Curse Stairs",
-	["curseabove"] = "Curse Above Stairs",
-	["curseinter"] = "Flicker",
-	["autodown"] = "Raise Schism",
-	["autoup"] = "Schism Opposite Down",
+	["createcursed"] = "Wywołaj",
+	["curse"] = "Przeklnij/Usuń przeklnięcie",
+	["curseabove"] = "Przeklnij/Usuń Przeklnięcie Powyżej",
+	["curseinter"] = "Mroczny Skok",
+	["autodown"] = "Schizma w Górę",
+	["autoup"] = "Schizma w Dół",
 
-	["malediction"] = "Malediction",
-	["hereticevent"] = "Disunion",
-	["hereticaltevent"] = "Vengeance",
+	["malediction"] = "Wywoływacz",
+	["hereticevent"] = "Wielka Schizma",
+	["hereticaltevent"] = "Zaklinanie",
+	
 
 	--SPLICER
-	["twistup"] = "Splice Stairs Up",
-	["twistside"] = "Splice Parallel Stairs",
-	["twistrotate"] = "Splice Adjacent Stairs",
-	["canceltwist"] = "Restore Twisted Stairs",
-	["split2"] = "Split Stairs",
-	["splitalt"] = "Split Stairs Forward",
+	["twistup"] = "Połącz do Góry",
+	["twistside"] = "Połącz Poziomo",
+	["twistrotate"] = "Połącz ze Skętem",
+	["canceltwist"] = "Odzyskaj Połączone",
+	["split2"] = "Podziel",
+	["splitalt"] = "Podziel do przodu",
 
-	["twister"] = "Twister",
-	["splicerevent"] = "Interweave",
-	["spliceraltevent"] = "Bisect",
+	["twister"] = "Tornado",
+	["splicerevent"] = "Przeplatanie",
+	["spliceraltevent"] = "Przepoławianie",
 
 	--NECROMANCER
-	["createdual"] = "Create Dual Stairs",
-	["copyplatform"] = "Copy Ghost's Platform",
-	["soulbridge"] = "Create Soul Bridge",
-	["undeadabove"] = "Remove Soul Above",
-	["revival"] = "Revival Point",
-	["regen"] = "Regenerate Mana",
+	["createdual"] = "Stwórz Podwójne",
+	["copyplatform"] = "Skopiuj Platformę ducha",
+	["soulbridge"] = "Stwórz Most",
+	["undeadabove"] = "Usuń duszę powyżej",
+	["revival"] = "Punkt Przywracania",
+	["regen"] = "Odzyskaj Manę",
 
-	["duality"] = "Duality",
-	["necromancerevent"] = "Resurrection",
-	["necromanceraltevent"] = "Soul Harvest",
+	["duality"] = "Dwoistość",
+	["necromancerevent"] = "Wskrzeszenie",
+	["necromanceraltevent"] = "Żniwa Dusz",
 
 	--REAVER
-	["createmirrored"] = "Create Mirrored Stairs",
-	["bigmirror"] = "Giant Mirror",
-	["smallmirror"] = "Small Mirror",
-	["outermirror"] = "Outer Mirror",
-	["merge"] = "Reaver Merge",
-	["oneway"] = "Glass Stairs",
+	["createmirrored"] = "Stórz z Wierciadłem",
+	["bigmirror"] = "Wielkie Lustro",
+	["smallmirror"] = "Małe Lustro",
+	["outermirror"] = "Zwierciadło na Obrzeżu",
+	["merge"] = "Połączenie z Duchem",
+	["oneway"] = "Lustrzane Powyżej",
 
-	["reflection"] = "Reflection",
-	["reaverevent"] = "Cross Roads",
-	["reaveraltevent"] = "Vitrification",
-
+	["reflection"] = "Odbicie",
+	["reaverevent"] = "Rozdwojenie",
+	["reaveraltevent"] = "Witryfikacja",
 
 	--GREMLIN
-	["tram"] = "Create Tram Stairs",
-	["screwup"] = "Up Corkscrew",
-	["revolve"] = "Revolve Stairs",
-	["trapstairs"] = "Trapdoor Stairs",
-	["screwdown"] = "Down Corkscrew",
-	["spinplatform"] = "Revolve Platform",
+	["tram"] = "Stwórz Tramwajowe",
+	["screwup"] = "Szalone Schody Powyżej",
+	["revolve"] = "Zakręcone Schody",
+	["trapstairs"] = "Schody—Pułapka",
+	["screwdown"] = "Szalone Schody",
+	["spinplatform"] = "Zakręcona platforma",
 
-	["tramway"] = "Tram-way",
-	["gremlinevent"] = "Revolvelution",
-	["gremlinaltevent"] = "Gridlock",
-	
-	--TUTORIAL
-	["tcreate"] = "Create Stairs",
-	["tflip"] = "Flip Stairs",
-	["tdestroy"] = "Destroy Above Stairs",
-	["tmove"] = "Move Stairs",
-	["tdash"] = "Dash",
-	["trestore"] = "Restore Stairs",
+	["tramway"] = "Zajezdnia Tramwajowa",
+	["gremlinevent"] = "Zakręcona Rewolucja",
+	["gremlinaltevent"] = "Paraliź komunikacyjny",
 
 	--CHAMELEON
-	["ditch"] = "Cross Stairs",
+	["cork"] = "Korkociąg",
 	["warp"] = "Warp Stairs",
-	["chamdown"] = "Move Stairs Down",
-	["chamdraw"] = "Below Drawbridge",
-	--["chamswap"] = "Copy Ghost (visual)",
-	["chamdrawabove"] = "Above Drawbridge",
-	["oneways"] = "One-Way Stairs",
-
+	["chamdown"] = "Przesuń w Dół",
+	["chamdraw"] = "Zwodzone",
+	["chamdrawabove"] = "Zwodzone Powyżej",
+	["oneways"] = "Jednokierunkowe",
+	
 	--NEW
 
-	["mugglereg"] = "Staircase is regenerating",
-	["mugglecd"] = "Events and Rigs Cooldown",
-	["share"] = "Share mana (requires 2 Mana minimum)",
+	["mugglereg"] = "Schody się odnawiają",
+	["mugglecd"] = "Pauza na zdarzenia",
+	["share"] = "Podziej się Maną (potrzeba minimum 2 many)",
 
 	--ARCHITECT
-	["archpatron"] = "Create or shrink",
-	["archarchon"] = "Gate stairs or platform",
-	["archthief"] = "Steal or place",
-	["archnecro"] = "Dual or Undead stairs",
-	["archhacker"] = "Escalator or Hack-in",
-	["archkeeper"] = "Move or Restore",
-	["archsplicer"] = "Splice or Split",
-	["archwicked"] = "Wall or Destroy",
-	["archgremlin"] = "Revolve stairs or a platform",
-	["archjoker"] = "Fake or Flip stairs",
-	["archdrifter"] = "Drift or Elevator",
-	["archspectre"] = "Phantom or Ghost stairs",
-	["archreaver"] = "Mirrored or One-way stairs",
-	["archheretic"] = "Curse intersection or stairs",
+	["archpatron"] = "Stwórz albo Skurcz",
+	["archarchon"] = "Wrota",
+	["archthief"] = "Ukradnij albo Umiejscowij",
+	["archnecro"] = "Podójne albo Bezduszne",
+	["archhacker"] = "Ruchome albo Przywołane",
+	["archkeeper"] = "Przesuń albo Przekęć",
+	["archsplicer"] = "Połącz albo Podziel",
+	["archwicked"] = "Zniscz albo Ściana",
+	["archgremlin"] = "Zakręć",
+	["archjoker"] = "Wywróć albo Oszukane",
+	["archdrifter"] = "Unieś albo Dryf",
+	["archspectre"] = "Gazowe albo Tymczasowe",
+	["archreaver"] = "Zwierciadlane albo jednokierunkowe",
+	["archheretic"] = "Przeklnij",
 
 	--END NEW
 
@@ -518,10 +493,10 @@ module.spells.descriptions = {
 	--PATRON
 	["summon"] = "This spell allows you to create stairs in the chosen direction. If there are any crossing stairs in the way, they will be destroyed.",
 	["restore"] = "This spell calls the orb on the top level to the chosen platform. Rank up to DEFENDER to reduce the cost to 2 Mana. Rank up to SAVIOUR to double the speed at which the orb will travel to You.",
-	["split"] = "This spell recreates below stairs in the opposite direction. Recreated stairs will be normal regardeless of original stairs type.",
+	["split"] = "This spell recreates below stairs in the opposite direction. Recreated stairs will be normal regardeless of original stairs type. Rank up to PROTECTOR to be able to rebuild any un-cursed stairs.",
 	["shrinkabove"] = "This spell shrinks above stairs, allowing you to walk around them.",
-	["link"] = "This spell creates an energy bridge between platforms for 60 seconds. Links are intangible from below. Rank up to the CREATOR rank to extend the time to 120 seconds.",
-	["portal"] = "This spell creates portal that will teleport all players one platform up. Portal lasts 60 seconds. Rank up to PROTECTOR to extend the time to 120 seconds.",
+	["link"] = "This spell creates an energy bridge between platforms for 60 seconds. Links are intangible from below. Rank up to the CREATOR rank to cast Link in any direction.",
+	["portal"] = "This spell creates portal that will teleport all players one platform up. Portal lasts 60 seconds.",
 
 	["summoner"] = timed ..  "It allows you to create as many stairs as you like for one minute. Keep jumping on the arrows to create stairs." .. string.format(timedExtra,RankData.PATRON[7].name,"Patrons",RankData.PATRON[3].name),
 	["patronrigevent"] = rig .."the Patron Rig. Patron Rig, once triggered, will increase triggering player Mana by one. If player has maximum Mana, stairs will not trigger. After triggering, stairs will become normal again.",
@@ -575,7 +550,7 @@ module.spells.descriptions = {
 	["keeperrigevent"] = rig .. "the Keeper Rig. Stairs, once triggered, will move or rotate in random direction. Rank up to OPERATOR, for any rigs that you trigger to never go down. Rank up to SENTINEL to have an option not to trigger them.",
 	["keeperevent"] = event .. "the Random Move spell. Before executing you can choose soft or forced mode. In soft mode, this spell will move or rotate all normal stairs in random direction, without destroying anything in the process. In forced mode, this spell will move or rotate all stairs in random direction, destroying any staircases in the way.",
 	["keeperaltevent"] = "This is an Event spell. It will restore all stairs in the game, including cursed ones. Unlike Purge it will not remove cursed intersections.",
-	["keepermode"] =  string.format(mode,"Keeper","Keeper Rig","Random Move Spell"),
+	["keepermode"] =  "This is a Drone spell. It will change the drone mode to Keeper. In this mode drones will cast randomly either Keeper Rig on normal stairs or Random Move Spell on any un-cursed stairs. Special stairs will be restored instead. Outside of limits, drones will create and destroy respectively.",
 	["keeperrefill"] = overload,
 	["keeperunion"] = union,
 
@@ -612,17 +587,17 @@ module.spells.descriptions = {
 	["hackerunion"] =  union,
 
 	--THIEF
-	["steal"] = "This spell allows you to steal a below normal or rigged stairs. Either this or steal above is required to cast other basic thief spells. Rank up to HIJACKER to be able to steal any un-cursed stairs. Rank up to OUTLAW to be able to steal 2 staircases at a time.",
-	["stealabove"] = "This spell allows you to steal an above normal or rigged stairs. Either this or steal below is required to cast other basic thief spells. Rank up to HIJACKER to be able to steal any un-cursed stairs. Rank up to OUTLAW to be able to steal 2 staircases at a time.",
-	["place"] = "This spell allows you to place the stolen stairs back in the chosen direction. However, this will not demolish crossing stairs, so you can only place stairs in an empty intersection.",
-	["uppass"] = "This spell allows you to create a spiral staircase from stolen stairs. It can only be cast on outer platforms and will last one minute. Rank up to BANDIT for the staircase to last two minutes.",
-	["sidepass"] = "This spell allows you to create a bent bypass from stolen stairs. It will be created in chosen direction and will last one minute. Rank up to ROBBER for the bypass to last two minutes.",
+	["steal"] = "This spell allows you to steal a below normal or rigged stairs. Either this or steal above is required to cast other basic thief spells. Rank up to HIJACKER to be able to steal any un-cursed stairs. Rank up BANDIT and OUTLAW to be able to steal 2 and 3 staircases respectively at a time.",
+	["stealabove"] = "This spell allows you to steal an above normal or rigged stairs. Either this or steal below is required to cast other basic thief spells. Rank up to HIJACKER to be able to steal any un-cursed stairs. Rank up BANDIT and OUTLAW to be able to steal 2 and 3 staircases respectively at a time",
+	["place"] = "This spell allows you to place the stolen stairs back in the chosen direction. However, this will not demolish crossing stairs, so you can only place stairs in an empty intersection. Rank up to ROBBER to place stairs on other normal or rigged stairs, crossing them.",
+	["uppass"] = "This spell allows you to create a spiral staircase from stolen stairs. It can only be cast on outer platforms and will last one minute.",
+	["sidepass"] = "This spell allows you to create a bent bypass from stolen stairs. It will be created in chosen direction and will last one minute.",
 	["drop"] = "This spell allows you to ditch stairs for free. You will need to find an empty intersection though. Ditched stairs are flat.",
 
-	["heist"] = timed .. "It allows you to cast place stairs spell as many times as you like. Unlike regular place spell, this spell can be cast through crossing stairs, as stairs will be stolen automatically in this mode." .. string.format(timedExtra,RankData.THIEF[7].name,"Thieves",RankData.THIEF[3].name),
+	["heist"] = timed .. "It allows you to cast place stairs spell as many times as you like. Unlike regular place spell, this spell can be cast without stealing stairs, as they will be stolen automatically in this mode." .. string.format(timedExtra,RankData.THIEF[7].name,"Thieves",RankData.THIEF[3].name),
 	["thiefrigevent"] = rig .. "the Thief Rig. Stairs once triggered, will steal one Mana from triggering player and add it to your own Mana. You will not receive Mana if your Mana is at maximum. You will also not receive Mana if you change alignment.",
 	["thiefevent"] = event .. "the Flatten Stairs spell.",
-	["thiefaltevent"] = "This is an Event spell. It will create bypass in each inward north and south intersection. If the intersection is cursed, bypass will not be created.",
+	["thiefaltevent"] = "This is an Event spell. It will create bypasses in every intersection at the edge of the staircase. If the intersection is cursed, bypass will not be created.",
 	["thiefmode"] = string.format(mode,"Thief","Thief Rig","Steal or Place spell"),
 	["thiefrefill"] = overload,
 	["thiefunion"] = union,
@@ -644,7 +619,7 @@ module.spells.descriptions = {
 	["archonunion"] =  union,
 
 	--DRIFTER
-	["indrift"] = "This spell will create a temporary surfboard, moving you to a platform in a direction of your choosing.  You cannot surf through blocking stairs.",
+	["indrift"] = "This spell will create a temporary surfboard, moving you to a platform in a direction of your choosing. You cannot surf through blocking stairs.",
 	["updrift"] = "This spell will create an elevator using below and above platforms. The platforms will be restored after a given time period. Rank up to VAGABOND to speed up the movement. Rank up to TRAVELLER to be able to boost the lift to second level. Rank up to STRIDER to be able to boost lift again to third level.",
 	["diagdrift"] = "This spell will either: Create a horizontal elevator using below and any platform in a diagonal fashion. Such elevator will disappear after 7 return journeys. OR: If cast in outside direction, this spell will create an elevator would circle around the Tower once.",
 	["spin"] = "This spell will rotate below stairs 180 degrees. Rank up to NOMAD to be able to spin any uncursed stairs.",
@@ -678,7 +653,7 @@ module.spells.descriptions = {
 	--SPLICER
 	["twistside"] = "This spell will twist stairs in right or left direction, connecting them to the neighbouring staircase. If there are no stairs in the chosen destination, they will be created. Rank up to TRANSFORMER to use this spell on already twisted stairs.",
 	["twistrotate"] = "This spell will twist stairs in the rotated horizontal direction, connecting them to the neighbouring staircase. If there are no stairs in the chosen destination, they will be created. Rank up to TRANSFORMER to use this spell on already twisted stairs.",
-	["twistup"] = "This spell will twist above stairs and likely below stairs too (if they are normal or rigged), so they create 2-level spiral staircase up. Rank up to TRANSFORMER to use this spell on already twisted stairs.",
+	["twistup"] = "This spell will twist stairs in the upward direction, connecting them to the above staircase. If there are no stairs above, they will be created. Rank up to TRANSFORMER to use this spell on already twisted stairs.",
 	["canceltwist"] = "This spell will restore any twisted stairs. Rank up to COMBINER to cast this spell from platform on disconnected twisted stairs. Rank up to MIXER to cast this spell for free. Rank up to OPTIMUS to gain 1 Mana every time You restore twisted stairs.",
 	["split2"] = "This spell splits stairs into two opposing staircases, allowing you to access all four platforms.",
 	["splitalt"] = "This spell splits stairs into two separated staircases, allowing you to bypass above stairs - even when they are cursed.",
@@ -717,7 +692,7 @@ module.spells.descriptions = {
 
 	["reflection"] = timed .. "It allows you to cast as many Giant Mirrors as you like for one minute. You will be merged with your ghost automatically." .. string.format(timedExtra,RankData.REAVER[7].name,"Reavers",RankData.REAVER[3].name), 
 	["reaverrigevent"] = rig .. "the Reaver Rig. Stairs, once triggered, will Reflect the triggering player. They would have to find Mana to break free. Reflected players must control their characters from their ghost perspective. Reflected players are unaffected by Reaver mirrors. Rank up to WIGHT to get Reaver Rig immunity.",
-	["reaverevent"] = event .. "the Random One-Way Stairs spell. One-Way stairs work like Mirrored Stairs, but can be only used in one direction. Rank up to ILLUSION, to circumvent this effect.",
+	["reaverevent"] = event .. "the Random One-Way Stairs spell. One-Way stairs work like Mirrored Stairs, but can be only used in one direction. Reavers can go both ways.",
 	["reaveraltevent"] = event .. "the Glass Stairs spell.",
 	["reavermode"] = string.format(mode,"Reaver","Reaver Rig","Random One-Way Stairs spell."),
 	["reaverrefill"] = overload,
@@ -725,8 +700,8 @@ module.spells.descriptions = {
 
 	--GREMLIN
 	["tram"] = "This spell will create Tram Stairs in the chosen direction. Tram stairs have only half the length of the normal stairs, and once created will automatically travel to the target platform. To make stairs travel back, jump on them without a spell equipped. Rank up to FIEND to remotely bring back away Trams from any platform.",
-	["screwdown"] = "This spell will turn below stairs into downwards corkscrew. It will be near to impossible to ascend such stairs. Rank up to DAEMON to manually control rotation with a switch. (it may not work when there is another Daemon nearby).",
-	["screwup"] = "This spell will turn above stairs into upwards corkscrew, allowing you to pass. It will be near to impossible to descend such stairs. Rank up to DAEMON to manually control rotation with a switch. (it may not work when there is another Daemon nearby).",
+	["screwdown"] = "This spell will turn below stairs into Crazy Stairs. Crazy Stairs will swing around 6 platforms 3 times, and you can choose thie initial rotation. Rank up to DAEMON to remotely bring back Crazy Stairs back to an adjacent platform.",
+	["screwup"] = "This spell will turn above stairs into Crazy Stairs. Crazy Stairs will swing around 6 platforms 3 times. The initial rotation will be random. Rank up to DAEMON to remotely bring back Crazy Stairs back to an adjacent platform.",
 	["revolve"] = "This spell will turn below stairs into revolving propeller on a Z axis. You can choose direction of the rotation. Stairs will stop briefly after each 180 turn.",
 	["trapstairs"] = "This spell will turn below stairs into a trap door. Stairs, once triggered, will revolve on X axis, dropping careless players below. Rank up to GOBLIN to detect Gremlin Traps. Rank up to DIABLO to be immune to Gremlin traps.",
 	["spinplatform"] = "This spell will revolve the whole platform with any adjacent stairs (including cursed ones), in the direction of your choice. Platform will pause briefly after each 90 degree turn. Once full 360 spin is achieved, platform will turn back to normal.",
@@ -743,8 +718,8 @@ module.spells.descriptions = {
 	--CHAMELEON
 	["chamdown"] = "This used to be a Keeper spell, before it got rejected. It will move any normal or rigged stairs down. If you have ranked Keeper to Captain, you may also move any un-cursed stairs.",
 	["chamdraw"] = "This used to be a Heretic spell, before it got rejected. It will turn stairs into drawbridge, making descent impossible unless other player activates bridge from below.",
-	["oneways"] = "This used to be a Reaver spell, before it got rejected. This spell will turn below stairs into one-way passage, while merging players with their ghost, if they walk in proper direction. You can choose which direction to block. Rank up to Illusion to be immune to one-way stairs effect. While merged with ghost, you can use floor mirrors but your ghost will not collect Mana for you.",
-	["ditch"] = "This used to be a thief spell, before it got rejected. It will turn stairs into a crossed staircase.",
+	["oneways"] = "This used to be a Reaver spell, before it got rejected. This spell will turn below stairs into one-way passage, while merging players with their ghost, if they walk in proper direction. You can choose which direction to block. Reavers can go both ways. While merged with ghost, you can use floor mirrors but your ghost will not collect Mana for you.",
+	["cork"] = "This used to be a Gremlin spell, before it got rejected. It will turn stairs into a corkscrew staircase. You can choose the direction of spin, when casting this spell. Old Daemon perk is no longer active.",
 	["chamdrawabove"] = "This used to be a Heretic spell, before it got rejected. It will turn above stairs into drawbridge, allowing you to pass. Ascend is impossible unless other player activates bridge from above. Old Unbeliever rank is no longer active and auto draw from below is no longer possible.",
 	["warp"] = "This used to be a wicked spell, before it got rejected. It will warp stairs back to the platform.",
 
@@ -791,7 +766,7 @@ module.gui.ranks = {
 	--none
 
 	["none_1"] = "You have not chosen an alignment!",
-	["none_2"] = "To cast spells, you MUST pick a class!",
+	["none_2"] = "To cast spells, you MUST pick an alignment!",
 
 	--NEW
 	["possessed_1"] = "You have been Possessed!",
@@ -799,17 +774,17 @@ module.gui.ranks = {
 
 	["hypnotised_1"] = "You have been Hypnotised!",
 	["hypnotised_3"] = "As Hypnotised, your controls are reversed!",
-	
+
 	["reflected_1"] = "You have been Reflected!",
 	["reflected_3"] = "As Reflected, you control yourself from your ghost perspective!",
-	
+
 	["findmana"] = "Find Mana or Patron Rig to break free.",
 	["permanent"] = "Permanent mode - Complete climb or visit sanctuary to de-morph.",
 
 	["architect_1"] = "You are now an Architect!",
 	["architect_2"] = "Architects cannot acquire any ranks.",
 	["architect_3"] = "Roam the tower to wreak havoc!",
-	
+
 	["tutorial_1"] = "You are in the tutorial!",
 	["tutorial_2"] = "Collect Mana and use spells to climb the tower.",
 	["tutorial_3"] = "Make sure to catch the White Orb at the top!",
@@ -826,8 +801,8 @@ module.gui.ranks = {
 	["next"] = "Click on the right arrow to check requirements for the next rank.",
 
 	["PATRON"] = {
-		[4] = "Your links will last twice as long (120s).",
-		[5] = "Your portals will last twice as long (120s).",
+		[4] = "You can now create links in any uncursed direction.",
+		[5] = "You can now rebuild any uncursed stairs.",
 		[6] = "The cost of the Call the Orb spell is reduced to 2 Mana.",
 		[8] = "If you are out of Mana, jump on a platform to be blessed with 1 Mana.",
 		[9] = "Called Orb will travel twice as fast.",
@@ -868,11 +843,11 @@ module.gui.ranks = {
 		[9] = "If there is at least one free intersection, casting Glitch on the top level will create stairs leading to the orb.", 
 	},
 	["THIEF"] = {
-		[4] = "Your Bypass will now last twice as long (120s).",
-		[5] = "Your Spiral Staircase will now last twice as long (120s).",
+		[4] = "You can now cast Place Stairs on any normal or rigged stairs as well as platforms.",
+		[5] = "You can now keep 2 stolen stairs at the same time.",
 		[6] = "You can now steal any un-cursed stairs.",
 		[8] = "If you are out of Mana, jump on a platform to get 1 Mana from your stash.", 
-		[9] = "You can now keep 2 stolen stairs at the same time.",
+		[9] = "You can now keep 3 stolen stairs at the same time.",
 	},
 	["ARCHON"] = {
 		[4] = "You can now cast the Destroy Gate spell on platforms, to remove Platform Gates.",
@@ -907,7 +882,7 @@ module.gui.ranks = {
 		[5] = "Your floor mirrors will last 50% longer. (15s big, 9s small)",
 		[6] = "You are now immune to Reaver Rigs.",
 		[8] = "Using merge spell will also affect nearby players.",
-		[9] = "You are now immune to one-way stairs.",
+		[9] = "You get a speed boost (25%) when walking on floor mirrors.",
 	},
 	["NECROMANCER"] = {
 		[4] = "Create Dual Stairs will ignore cursed intersections and stairs on ghost's platform.",
@@ -921,7 +896,7 @@ module.gui.ranks = {
 		[5] = "You can now jump on platform to call all adjacent Trams.",
 		[6] = "You are now immune to Gremlin Rigs.",
 		[8] = "You are now immune to Gremlin Traps.",
-		[9] = "You can now control Corkscrew Stairs via a toggle. This may not work if there is another Daemon nearby.",
+		[9] = "You can now jump on platforms to call and restore all adjacent Crazy Stairs.",
 	},
 	["MUGGLE"] = { 
 		[2] = "Your jump cooldown is reduced by 0.125s.",
@@ -949,7 +924,7 @@ module.gui.ranks = {
 		[1] = "This is your starter CHAMELEON rank. Other alignment rank bonuses still apply.",
 		[2] = "EXCEPTION! You will ONLY get bonus Mana when drones are in CHAMELEON mode.",
 		[3] = "Alignment change animation is much faster now.",
-		[4] = "Your hands will now glow purple when casting, disguising your motives.",
+		[4] = "Your hands will now glow pink when casting, disguising your motives.",
 		[5] = "Fake Stairs and Create Stairs spells will both have a purple glow.",
 		[6] = "You can now cast 4 spells which were rejected during development.",
 		[7] = "You can now cast 2 more spells which were rejected during development.",
@@ -968,7 +943,7 @@ module.gui.multitokens = {
 }
 
 module.gui.feedback = {
-	
+
 	["title"] = "SEND FEEDBACK",
 	["prompt"] = "Click here to send a message to the developers! (minimum of 20 characters. We know who you are so please - no spam.)",
 	["send"] = "SEND",
@@ -992,9 +967,9 @@ module.gui.settings = {
 	["HChoices"] = "Show direction selection for Hacker, when using the escalator spell",
 	["AChoices"] = "Show direction selection for Archon, when using gate spells",
 	["SChoices"] = "Show direction selection for Splicer, when using splice spells",
-	["GChoices"] = "Show direction selection for Gremlin, when using the revolve platform spell",
+	["GChoices"] = "Show direction selection for Gremlin, when using the revolve platform spell and the crazy stairs spell",
 	--new
-	["CChoices"] = "Show direction selection for Chameleon, when using the One-Way Stairs spell",
+	["CChoices"] = "Show direction selection for Chameleon, when using the One-Way Stairs spell and the corkscrew stairs spell",
 	--endnew
 
 
@@ -1011,29 +986,13 @@ module.gui.gameover = {}
 
 module.gui.gameover.results = {
 
-	["class"] = "YOUR ALIGNMENT",
-	["time"] = "YOUR CLIMB TIME",
-	["climbs"] = "CLIMBS AWARDED",
-	["tokens"] = "TOKENS AWARDED",
-	["rank"] = "YOUR CURRENT RANK",
-
-	--NEW
-	["role"] = "YOUR OVERALL RANK",
-	["classic"] = "CLASSIC TOWER RECORD",	
-	["pro"] = "PRO TOWER RECORD",	
-	["infinite"] = "INFINITE TOWER RECORD",
-	["custom"] = "CUSTOM TOWER RECORD", --this will show in custom tower, but it will always be N/A, as custom tower does not keep records
-	["noVR"] = "CLASSIC TOWER RECORD", --this will show in noVR tower, as they share the same record
-
+	["time"] = "TIME",
 	["cTime"] = "%s RECORD", --%s will be replaced by the used class
-	["levels"] = "LEVELS REACHED",
 	["cClimbs"]	= "%s CLIMBS", --%s will be replaced by the used class
-	["tClimbs"] = "TOTAL CLIMBS",
-	["tTokens"] = "%s TOKENS",	--%s will be replaced by the used class	(or multi)
-	["spells"] = "SPELLS USED",	--amount
-	["rRank"] = "RACE PLACEMENT",--if any
-	--END NEW
-
+	["tokens"] = "%s TOKENS", --%s will be replaced by the used class
+	["multitokens"] = "MULTI TOKENS",
+	["rank"] = "CURRENT RANK",
+	["role"] = "OVERALL RANK",
 }
 
 module.gui.gameover.messages = {
@@ -1239,7 +1198,7 @@ module.gui.gameover.maxrank ={
 	["SAVIOUR"] = "Leave no Noob Behind",
 	["IT"] = "Pranking is Living",
 	["ANNIHILATOR"] = "Destroy Everything!",
-	["AETHER"] = "Enter the Nether Realm",
+	["AETHER"] = "Enter the Æther Realm",
 	["DABSFORLIF"] = "Spells are Overrated",
 	["USURPER"] = "I just like all the Spells",
 	["ADMIRAL"] = "Order Restored",
@@ -1258,41 +1217,59 @@ module.gui.gameover.maxrank ={
 
 module.gui.gameover.credits = {
 
-	["common"] = {
-		"CRAZY STAIRS",
-		"Game conceptualized, designed and scripted by Sleazel",
-		"Help with design - cakegirlserina",
-		"Models by ZielonyLeszek",
-		"Skyboxes by @wwwtyro's generator",
-		"Datastore module, ProfileStore, by loleris",
-		"Thanks for playing!",	
-	},
-	["climb"] = "%s Climb Music - % by %",
-	["endgame"] = "%s Endgame Music - % by %",
-	["disco"] = "Disco stairs music - % by %",
-	["elevator"] = "Elevator music - % by %", --drifter platforms
+	["crazy"] = "CRAZY",
+	["stairs"] = "STAIRS",
+	["game"] = "A game by:",
+	["models"] = "Models by:",
+	["icons"] = "Spell Icons by:",
+	["boxes"] = "Skyboxes by:",
+	["data"] = "Datastore module by:",
+	["translators"] = "TRANSLATORS:",
 	["testers"] = "TESTERS:",
 	["thanks"] = "SPECIAL THANKS:",
+	["music"] = "MUSIC:",
+
+
+	["climb"] = "climb music",
+	["endgame"] = "endgame music",
+	["ghost"] = "Ghost Union music",
+	["disco"] = "Disco Stairs music",
+	["elevator"] = "Elevator music", --drifter platforms
+	["crazies"] = "Crazy Stairs music", --gremlin crazy stairs music
+	["finish"] = "Thanks for playing!",
 
 }
 
 module.static = {
 
-	["cla_1"] = "How do I play?",
-	["cla_2"] = "First, it is highly recommended to complete the tutorial. If you haven't done so, please rejoin the game, as the experience could get really confusing otherwise.",
-	["cla_3"] = "The goal of the game is to reach the top and collect the floating Energy Orb. First choose your alignment (class) by jumping on the glowing pads in the middle of the map.",
-	["cla_4"] = "Once happy with the choice, collect floating shapes to refill Mana and climb the stairs. Use your class spell to help you with the climb.",
-	["cla_5"] = "How do I cast spells?",
-	["cla_6"] = "Every spell has a mana cost that will be required to cast the spell. When you collect enough Mana click on the spell. Your hands will start to glow, indicating a successful cast.",
-	["cla_7"] = "After casting, the spell still needs to be executed. All spells are executed by jumping. Depending on the spell, you will need to jump either on platform or stairs. Guide arrows will appear, to help you with the execution.",
-	["cla_8"] = "Once you complete the climb, you will receive 3 spell tokens, that will let you unlock one spell. Complete the climb again to unlock more spells. You can't use tokens from one class to unlock a spell from another.",
-	["cla_9"] = "How do I cast ultimate spells?",
-	["cla_10"] = "First you will need to unlock all basic spells to access the ultimate spells. Ultimate spells do not require unlocking themself, but they use Tokens instead of Mana when cast.",
-	["cla_11"] = "Complete the climb enough times to unlock all basic spells. You may want to try to win the race to get extra Tokens. There is also option to purchase tokens. Once unlocked, click leftmost button or press 'C'",
-	["cla_12"] = "Some ultimate spells are timed, and do not require execution. Please read more info in the Alignment Guilds to learn more about an ultimate spell, before casting. Cancelling a timed spell will not refund tokens",
+	["bas_1"] = "BASIC TOWER",
+	["bas_2"] = "How do I play?",
+	["bas_3"] = "The goal of the game is to reach the top and collect the floating Energy Orb. First choose your alignment (class) by jumping on the glowing pads in the middle of the map.",
+	["bas_4"] = "Once happy with the choice, collect floating shapes to refill Mana and climb the stairs. Use your class spell to help you with the climb.",
+	["bas_5"] = "How do I cast spells?",
+	["bas_6"] = "Every spell has a mana cost that will be required to cast the spell. When you collect enough Mana click on the spell. Your hands will start to glow, indicating a successful cast.",
+	["bas_7"] = "After casting, the spell still needs to be executed. All spells are executed by jumping. Depending on the spell, you will need to jump either on platform or stairs. Guide arrows will appear, to help you with the execution.",
+	["bas_8"] = "Once you complete the climb, you will receive 3 spell tokens, that will let you unlock one spell. Complete the climb again to unlock more spells. You can't use tokens from one class to unlock a spell from another.",
+	["bas_9"] = "How do I cast ultimate spells?",
+	["bas_10"] = "First you will need to unlock all basic spells to access the ultimate spells. Ultimate spells do not require unlocking themself, but they use Tokens instead of Mana when cast.",
+	["bas_11"] = "Complete the climb enough times to unlock all basic spells. You may want to try to win the race to get extra Tokens. There is also option to purchase tokens. Once unlocked, click leftmost button or press 'C'",
+	["bas_12"] = "Some ultimate spells are timed, and do not require execution. Please read more info in the Alignment Guilds to learn more about an ultimate spell, before casting. Cancelling a timed spell will not refund tokens",
+
+	["cla_1"] = "NORMAL TOWER",
+	["cla_2"] = "More alignments!",
+	["cla_3"] = "In the Normal Tower, in addition to Basic Tower alignments, you may also play as Gremlin, Splicer, Archon, Reaver, Heretic or even as a Muggle with no spells.",
+	["cla_4"] = "Those alignments are significantly harder to master than Basic Tower classes, and you may encounter more Crazy Stairs in this tower.",
+	["cla_5"] = "Be aware of the Architects!",
+	["cla_6"] = "Unlike Basic Tower, Normal Tower includes both VR and game pass Architects.",
+	["cla_7"] = "Architect is a special alignment, with an ability to fly. Architects have unlimited Mana and can be a help or a nuisance to other players. Architects are banned from Basic Tower only.",
+	["cla_8"] = "Encountering an Architect may be a blessing or a curse, and succesfully dodging Architect will require a maximum knowledge and practice of your preffered alignment skills.",
+	["cla_9"] = "Events and Rigs!",
+	["cla_10"] = "In the Normal Tower players are allowed to cast Ultimate Events and Rigs.",
+	["cla_11"] = "Unlike Basic Tower, all your Ultimate spells are unlocked. You may cast Events that affect the whole staicase, or Rigs that will enchant all stairs with your chosen alignment spell.",
+	["cla_12"] = "",
 
 	["pro_1"] = "PRO TOWER",
-	["pro_2"] = "Even levels restrictions",
+	["pro_2"] = "Even levels restrictions...",
 	["pro_3"] = "In the Pro Tower some platform spells cannot be cast on the even levels. Trap, Create Portal, Vertical Teleport, Spiral Staicase and Random Teleport can only be executed on odd levels.",
 	["pro_4"] = "Drifters cannot drift those platforms neither.Affected platforms are marked with the red circle in the middle.",
 	["pro_5"] = "Cursed Stairs",
@@ -1302,14 +1279,14 @@ module.static = {
 	["pro_9"] = "Cursed Intersections",
 	["pro_10"] = "In the Pro Tower Drones will randomly create Cursed Intersections too. When Drone finds an empty Intersection, there is 20% chance of the Curse. Guide Arrows will turn to crosses to mark the intersection.",
 	["pro_11"] = "Cursed Intersections prevent all platform spells, that are executed on arrows. You cannot create stairs, links nor teleport through Cursed Intersection.",
-	["pro_12"] = "Only Heretics, Admirals and Drones can restore Cursed Intersections. As with Cursed Stairs, Wicked's Purge Event will remove all Curses, but during regeneration new ones will appear.",
+	["pro_12"] = "Only Heretics, Admirals, Architects and Drones can restore Cursed Intersections. As with Cursed Stairs, Wicked's Purge Event will remove all Curses, but during regeneration new ones will appear.",
 
 	["inf_1"] = "INFINITE TOWER",
 	["inf_2"] = "RACE MANDATORY",
 	["inf_3"] = "In the infinite tower, participating in the race is mandatory. Casual players are not allowed to cast spells and will not receive any awards for climbing. Touching the orb will just grant 10 Mana.",
 	["inf_4"] = "To 'complete' infinite tower you need to join the race and try to stay on it as long as you can. You will receive rewards (if any) upon elimination.",
 	["inf_5"] = "Fallen Drone",
-	["inf_6"] = "Unlike classic and pro towers, Fallen Drone has a special task in the infinite tower.",
+	["inf_6"] = "Unlike basic, normal and pro towers, Fallen Drone has a special task in the infinite tower.",
 	["inf_7"] = "Each 'raise interval', Fallen Drone will create 2 new levels. Each even level will be restricted. On top of that, some stairs or intersections may even become cursed.",
 	["inf_8"] = "First interval lasts for 20 seconds. Each raise will reduce the interval by half second, until the levels are created faster than they could be climbed.",
 	["inf_9"] = "Eraser",
@@ -1324,20 +1301,24 @@ module.static = {
 	["cus_5"] = "Tower Settings",
 	["cus_6"] = "By changing the tower settings you can have it your way. Choose levels, restrict even levels or even set the tower to the infinite mode.",
 	["cus_7"] = "Only server owner can adjust the settings.",
-	["cus_8"] = "Drone Settings",
-	["cus_9"] = "You can also change the small drone setting. Adjust the max count, the min count or even disable them altoghether.",
+	["cus_8"] = "",
+	["cus_9"] = "Drone Settings",
+	["cus_10"] = "You can also change the small drone setting. Adjust the max count, the min count or even disable them altoghether.",
+	["cus_11"] = "",
+	["cus_12"] = "",
 
-	["vr_1"] = "By launching Crazy Stairs in VR mode you automatically become an Architect.",
-	["vr_2"] = "Unlike regular players, Architects do not need to ascend the staircase. Your goal is to help or troll other players that are climbing the tower.",
-	["vr_3"] = "The choice is yours. Will you be a menace or a saviour? Or do you simply want to mess around? Have fun!",
-	["vr_4"] = "How do I navigate?",
-	["vr_5"] = "Use your left thumbstick to move forward or backward. Tilting the left thumbstick sideways will make you move left and right instead.",
-	["vr_6"] = "Use your right thumbstick to move up or down. Tilting the right thubmstick left or right will result in 'snap' turning of the camera.",
-	["vr_7"] = "Try to stay outside of the staircase for better view and ease of targeting.",
-	["vr_8"] = "How do I cast spells?",
-	["vr_9"] = "To cast a spell, squeeze magic orb with the grip button. Laser pointer will appear that will help you target stairs and platforms for spell execution.",
-	["vr_10"] = "Execute the spell with the trigger button, while still holding the grip button. Each alignment in VR has two spells. One platform and one stairs spell. Depending on the target, a proper spell will be chosen.",
-	["vr_11"] = "To change an alingment in the VR mode, press and hold the trigger button, without the grip button. You can then change alignment with the corresponding hand's thumbstick.",
+	["vr_1"] = "VIRTUAL REALITY",
+	["vr_2"] = "Architect in VR mode",
+	["vr_3"] = "Unlike regular players, Architects do not need to ascend the staircase. Your goal is to help or troll other players that are climbing the tower.",
+	["vr_4"] = "The choice is yours. Will you be a menace or a saviour? Or do you simply want to mess around? Have fun!",
+	["vr_5"] = "How do I navigate?",
+	["vr_6"] = "Use your left thumbstick to move forward or backward. Tilting the left thumbstick sideways will make you move left and right instead.",
+	["vr_7"] = "Use your right thumbstick to move up or down. Tilting the right thubmstick left or right will result in 'snap' turning of the camera.",
+	["vr_8"] = "Try to stay outside of the staircase for better view and ease of targeting.",
+	["vr_9"] = "How do I cast spells?",
+	["vr_10"] = "To cast a spell, squeeze magic orb with the grip button. Laser pointer will appear that will help you target stairs and platforms for spell execution.",
+	["vr_11"] = "Execute the spell with the trigger button, while still holding the grip button. Each alignment in VR has two spells. One platform and one stairs spell. Depending on the target, a proper spell will be chosen.",
+	["vr_12"] = "To change an alignment in the VR mode, press and hold the trigger button, without the grip button. You can then change alignment with the corresponding hand's thumbstick.",
 
 	["home_1"] = "MUGGLE'S HOME",
 	["home_2"] = "OUR MOTTO:\nWALK\nJUMP\nAND\nFALL",
@@ -1424,6 +1405,8 @@ module.static = {
 	["studio_2"] = "OUR MOTTO:\nDESIGN\nIMPLEMENT\nAND\nTEST",
 	["studio_3"] = "PROS:\nAbility to Fly\nDoes not use Mana\nCONS:\nCost Robux\nCannot acquire climbs",
 	["studio_4"] = "'Now I rule this staircase!'\nour founder's quote",
+
+	["not_available"] = "NOT AVAILABLE IN THE BASIC TOWER",
 	--END NEW
 
 	--SHARED
@@ -1509,29 +1492,32 @@ module.tutorial = {
 
 
 	["tut_big_1"] = "Welcome to Crazy Stairs!",
-	["tut_big_2"] = "First, collect some Mana.",
-	["tut_big_3"] = "You can create stairs with this spell.",
-	["tut_big_4"] = "All spells need to be executed by jumping.",
-	["tut_big_5"] = "Collect this Mana:",
-	["tut_big_6"] = "You can flip stairs with this spell.",
-	["tut_big_7"] = "Some spells need to be executed on stairs.",
-	["tut_big_8"] = "Collect this Mana:",
-	["tut_big_9"] = "You can move stairs with this spell.",
-	["tut_big_10"] = "Jump on the forward arrow to move stairs.",
-	["tut_big_11"] = "You will encounter many blocking stairs in this game.",
-	["tut_big_12"] = "Use this spell to destroy blocking stairs.",
-	["tut_big_13"] = "You can destroy above stairs, by jumping on below ones.",
-	["tut_big_14"] = "Collect this Mana:",
-	["tut_big_15"] = "Use this spell to teleport across platforms.",
-	["tut_big_16"] = "Jump on arrow to teleport.",
-	["tut_big_17"] = "You may find that some stairs are impossible to ascend.",
-	["tut_big_18"] = "Use this spell to fix them.",
-	["tut_big_19"] = "Restore can be cast either on stairs or on adjacent arrow.",
-	["tut_big_20"] = "You need to get to this orb at the top of the staircase to win. Good luck!",
+	["tut_big_2"] = "First, learn how to morph. Jump on this pad to morph to Patron!",
+	["tut_big_3"] = "Patrons can create stairs, but you will need mana to cast spells. Here is some Mana for You.",
+	["tut_big_4"] = "You can create stairs with this spell. Click on the corresponding button on the bottom of your screen.",
+	["tut_big_5"] = "All spells need to be executed by jumping.",
+	["tut_big_6"] = "Cool huh? Now morph to Joker. Jokers can flip stairs.",
+	["tut_big_7"] = "Collect this Mana:",
+	["tut_big_8"] = "You can flip stairs with this spell.",
+	["tut_big_9"] = "Some spells need to be executed on stairs.",
+	["tut_big_10"] = "Now morph to Keeper. Keepers can move stairs around.",
+	["tut_big_11"] = "Collect this Mana:",
+	["tut_big_12"] = "You can move stairs with this spell.",
+	["tut_big_13"] = "Jump on the forward arrow to move stairs.",
+	["tut_big_14"] = "Now morph to Wicked. Wickeds can destroy stairs.",
+	["tut_big_15"] = "You will encounter many blocking stairs in this game.",
+	["tut_big_16"] = "Use this spell to destroy blocking stairs.",
+	["tut_big_17"] = "You can destroy above stairs, by jumping on below ones.",
+	["tut_big_18"] = "Now morph to Hacker. Hackers can teleport.",
+	["tut_big_19"] = "Collect this Mana:",
+	["tut_big_20"] = "Use this spell to teleport across platforms.",
+	["tut_big_21"] = "Jump on arrow to teleport.",
+	["tut_big_22"] = "You need to get to this orb at the top of the staircase to win. Good luck!",
 
 	["tut_select"] = "Select this spell.",
 
 	["tut_small_init"] = "Jump to spawn tutorial",
+	["tut_small_morph"] = "Jump to morph",
 	["tut_small_collect"] = "Collect Mana",
 	["tut_small_arrow"] = "Jump on arrow",
 	["tut_small_stairs"] = "Jump on stairs",
@@ -1549,6 +1535,7 @@ module.where = {
 	["dynamic"] = "May affect both below and above stairs.",
 	["both"] = "Can be executed on either platform's arrows or stairs.",
 	["both2"] = "Can be executed on either platform or stairs.",
+	["both3"] = "Can be executed on platform's arrows or stairs on higher ranks.",
 	["anywhere"] = "Can be executed anywhere.",
 	["nowhere"] = "This spell does not require an execution.",
 
@@ -1559,6 +1546,7 @@ module.guide = {
 	--arrows
 	["arrow"] = {
 		["through"] = "Can be executed on an empty intersection or through non-blocking stairs",
+		["link"] = "Can be executed on an empty intersection or through non-blocking stairs. Rank up to Creator to cast Link in any direction.",
 		["superforced"] = "Can be executed on an empty intersection, or through crossing stairs. Rank up to Banished to demolish crossing cursed stairs.",
 		--new
 		["superforcednecro"] = "Can be executed on an empty intersection, or through crossing stairs. Rank up to Lich to demolish crossing cursed stairs.",
@@ -1569,6 +1557,7 @@ module.guide = {
 		["forced"] = "Can be executed on an empty intersection, or through un-cursed crossing stairs.",
 		["halfsoft"] = "Can be executed on an empty intersection, or through un-cursed crossing stairs on higher ranks.",
 		["soft"] = "Can be executed on an empty intersection only.",
+		["soft2"] = "Can be executed on an empty intersection. Ranked up Thieves can cast this spell on normal or rigged stairs.",
 		["hack"] = "Can be executed on an intersection with any un-cursed crossing stairs only.",
 		["sidepass"] = "Can be executed on any un-cursed intersection without a Bypass yet.",
 	},
@@ -1594,6 +1583,7 @@ module.guide = {
 		["onedirection"] = "Can be executed on normal or rigged stairs. Rank up to Controller to move any un-cursed stairs.",
 		["straight"] = "Can be executed on normal or rigged stairs. Rank up to Controller to move any un-cursed stairs.",
 		["rotate"] = "Can be executed on normal or rigged stairs. Rank up to Controller to move any un-cursed stairs.",
+		["rebuild"] = "Can be executed on normal or rigged stairs. Rank up to Protector to rebuild any un-cursed stairs.",
 		["flip"]= "Can be executed on normal, flipped or rigged stairs.",
 		["gate"] = "Can be executed on normal or rigged stairs. Rank up to Prodigy to override gates.",
 		["gatestr"] = "Can be executed on normal or rigged stairs. Rank up to Prodigy to override gates",
@@ -1601,12 +1591,13 @@ module.guide = {
 		["twist"] = "Can be executed on normal or rigged stairs. Rank up to Transformer to override splices.",
 		["twiststr"] = "Can be executed on normal or rigged stairs. Rank up to Transformer to override splices.",
 		["twistrot"] = "Can be executed on normal or rigged stairs. Rank up to Transformer to override splices.",
-		["spin"] = "Can be executed on normal or rigged stairs. Rank up to Nomad to spin already drifted stairs.",
+		["spin"] = "Can be executed on normal or rigged stairs. Rank up to Nomad to spin any un-cursed stairs.",
 		["drift"] = "Can be executed on normal or rigged stairs. Rank up to Nomad to drift already drifted stairs.",
 		["escalator"] = "Can be executed on normal or rigged stairs only.",
 		["oneway"] = "Can be executed on normal or rigged stairs only.",
 		["revolve"] = "Can be executed on normal or rigged stairs only.",
 		["normalrig"] = "Can be executed on normal or rigged stairs only.",
+		["corkscrew"] = "Can be executed on normal or rigged stairs only."
 
 	},
 
@@ -1657,6 +1648,9 @@ module.guide = {
 		["archgremlin"] = "Gremlin's Revolve Platform (when used on platform) or Revolve Stairs (when used on stairs)",
 		["archdrifter"] = "Drifter's Elevator (when used on platform) or Random Drift Stairs (when used on stairs)",
 	},
+	['both3'] = {
+		["soft2"] = "Can be executed on an empty intersection only. Rank up to cast this spell on Normal or Rigged stairs too."
+	},
 
 	['anywhere'] = {
 		['anywhere'] = "This spell can be executed anywhere.",
@@ -1705,7 +1699,9 @@ module.serverfeedback = {
 	--new
 	["noreflected"] = "This spell cannot be used when you are Reflected.",
 	["noflyarch"] = "You cannot fly as Architect when Possessed, Hypnotized or Reflected.",
+	["noflyarchperm"] = "You cannot fly as Architect when Possessed, Hypnotized or Reflected.",
 	["noblackhole"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
+	["noblackholeperm"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
 	--end new
 	["regenused"] = "Regen already used during this climb.",
 
@@ -1758,7 +1754,6 @@ module.serverfeedback = {
 	["noghost"] = "This spell only works on normal, rigged and ghosted stairs.",
 	["wrongplace"] = "Other stairs must be in the game area.",
 	["archrace"] = "Architects cannot race!",
-	["noobrace"] = "You cannot race in the tutorial!",
 	["toolate"] = "A race is already in progress, try again later.",
 	["blockedplit"] = "Target intersection is cursed.",
 	--END NEW
@@ -1767,6 +1762,7 @@ module.serverfeedback = {
 	["failedgate"] = "Split creation has failed.",
 	["notwist"] = "Those stairs are not twisted.",
 	["wrongmove"] = "Stairs cannot be moved out of game area.",
+	["wrongspiralmove"] = "Spiral stairs cannot be moved into the game area.",
 	["blockedmove"] = "Can't move stairs, target intersection is cursed.",
 	["lockedmove"] = "Cannot move stairs yet, blocking stairs are locked.",
 	["normal"] = "These stairs are normal.",
@@ -1782,6 +1778,7 @@ module.serverfeedback = {
 	["banished"] = "Rank up to Banished, to destroy crossing Cursed Stairs.",
 	["annihilator"] = "Rank up to Annihilator to destroy Cursed Stairs.",
 	["disciple"] = "Rank up to Disciple to destroy Platform Splits.",
+
 	--NEW
 	["nomad1"] = "Rank up to Nomad to spin any uncursed stairs.",
 	["nomad2"] = "Rank up to Nomad to drift already drifted stairs.",
@@ -1797,6 +1794,11 @@ module.serverfeedback = {
 	["transformer"] = "Rank up to Transformer to splice already spliced stairs.",
 	["strider"] = "Rank up to Strider to double boost UP DRIFTS.",
 	["lich"] = "Rank up to Lich to demolish crossing cursed stairs.",
+	--new for 4.4
+	["creator"] = "Rank up to Creator to cast links in any direction.",
+	["protector"] = "Rank up to Protector to rebuild any uncursed stairs.",
+	["robber"] = "Rank up to Robber to cast this spell on stairs.",
+
 
 	--rig activation
 	["keeperrig"] = "Stairs are moving!",
@@ -1852,13 +1854,12 @@ module.serverfeedback = {
 	["chamhypnotised"] = "You can't use chameleon while hypnotised.",
 	["chamreflected"] = "You can't use chameleon while reflected.",
 	--["chamspell"] = "Please execute or cancel current spell first.", --removed
-	["morphpossessed"] = "You can't change alignment while possessed.",
-	["morphhypnotised"] = "You can't change alignment while hypnotised.",
-	["morphreflected"] = "You can't change alignment while reflected.",
+	["bannedclass"] = "%s cannot be used in the Basic Tower.",
 
 	["nocode"] = "Please enter the code first.",
 	["invalid"] = "This code is invalid.",
 	["old"] = "This code is no longer active.",
+	["basic_arch"] = "You cannot claim free Architect demo in the Basic Tower.",
 	["accepted"] = "Code accepted.",
 
 	--free demos
@@ -1881,13 +1882,11 @@ module.serverfeedback = {
 	["used"] = "Code has been used already.",
 	["tooshort"] = "Your message was too short and not sent.",
 	["sent"] = "Your message was sent successfully, thank you.",
-	
-	--NEW
-	['noobteleport'] = "You cannot switch towers in the tutorial!",
-	['noobmorph'] = "Complete the tutorial to be able to morph!",
-	['noobnocode'] = "Complete the tutorial to be able to use codes!",
-	['noobchameleon'] = "Complete the tutorial to be able to use Chameleon!",
-	
+
+	--NEW 
+	["noobteleport"] = "Complete the tutorial to be able to switch towers!",
+	["noobchameleon"] = "Complete the tutorial to be able to use Chameleon!",
+
 	--GIFTING
 	['notingame'] = "Player has left the game, you cannot give the game pass!",
 	['alreadyowns'] = "Player already owns this game pass.",
@@ -1972,7 +1971,7 @@ module.serverbroadcast = {
 	["joined"] = "%s has joined the	race!",
 	["2min"] = "Nobody has challenged %s!",
 	["infstart"] = "Infinite race started!",
-	
+
 	--END NEW
 
 }
@@ -1985,6 +1984,8 @@ module.localfeedback = {
 	["unlocked"] = "Spell unlocked!",
 	["maxmana"] = "Your mana is already at maximum!",
 	["nopurchase"] = "You do not need to purchase mana in the tutorial!",
+	["notinbasic"] = "Events cannot be cast in the Basic Tower.",
+	--this is for chamelon clicking on the basic tower banned class
 	--NEW
 	["limitset"] = "You have a mana limiter active - purchase prevented.", --for refill mana
 	["hasarchitect"] = "You already have the Architect Pass!",
@@ -2002,7 +2003,7 @@ module.localfeedback = {
 	["noteleport"] = "Teleport failed!", 
 	["norefresh"] = "You cannot refresh yet.",
 	["nounion"] = "You can't use Ghost Union right now.",
-	
+
 	--NEW
 	["failedjoin"] = "Failed to join the race.",
 	--END NEW
@@ -2019,11 +2020,11 @@ module.switchon = {
 	["SPECTRE1"] = "You will no longer trigger below Spectre Rigs.",
 	["HACKER1"] = "Escalators immunity on.",
 	["HACKER2"] = "Escalators and rig immunity on.",
-	["ARCHON1"] = "Only upward splits will teleport you.",
+	["ARCHON1"] = "Only upward gates will teleport you.",
 	["DRIFTER1"] = "You will no longer trigger below Drifter Rigs.",
 	["SPLICER1"] = "You will no longer trigger below Splicer Rigs.",
 	--["REAVER1"] = "You will no longer trigger below Reaver Rigs.", --removed
-	["GREMLIN1"] = "Nearby Corkscrews locked.",
+	--["GREMLIN1"] = "Nearby Corkscrews locked.", --removed
 	["NONE"] = "All special effects immunity on.",
 
 }
@@ -2036,11 +2037,11 @@ module.switchoff = {
 	["SPECTRE1"] = "You will now trigger below Spectre Rigs.",
 	["HACKER1"] = "Escalator immunity off.",
 	["HACKER2"] = "Escalator and rig immunity off.",
-	["ARCHON1"] = "All except down splits will teleport you.",
+	["ARCHON1"] = "All except down gates will teleport you.",
 	["DRIFTER1"] = "You will now trigger below Drifter Rigs.",
 	["SPLICER1"] = "You will now trigger below Splicer Rigs.",
 	--["REAVER1"] = "You will now trigger below Reaver Rigs.", --removed
-	["GREMLIN1"] = "Nearby Corkscrews unlocked.",
+	--["GREMLIN1"] = "Nearby Corkscrews unlocked.", --removed
 	["NONE"] = "All special effects immunity off.",
 }
 --END NEW
@@ -2186,7 +2187,7 @@ module.gui.gameover.extras = {
 	["reflected"] = "Let me out!",
 	--END NEW
 	["new"] = "New rank acquired - %s",
-
+	["record"] = "NEW RECORD!",
 }
 
 module.gui.gameover.raceplacements = {
@@ -2261,5 +2262,3 @@ for spell, data in pairs(SpellData) do
 end
 
 return module
-
-
