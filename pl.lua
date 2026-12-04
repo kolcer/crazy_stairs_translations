@@ -63,7 +63,7 @@ module.gui.serversettings = {
 	["InfRegeneration"] = "Automatyczna regeneracja wieży po wyścigu w nieskończonym trybie, po zmianie poziomów i po uruchomieniu serwera",
 	["TowerSize"] = "Rozmiary Wieży (opcja bardzo eksperymentalna)",
 	["RaceDuration"] = "Maksymalny czas wyścigu (nie zmieni czasu aktualnego wyścigu)",
-	["InfStart"] = "Początkujący czas rundy nieskończonej wieży (podniesienia o 2 poziomy) (sekundy)",
+	["InfStart"] = "Początkowy czas rundy nieskończonej wieży (podniesienia o 2 poziomy) (sekundy)",
 	["InfReduction"] = "Redukcja czasu rundy nieskończonej wieży (każda runda jest krótsza o) (sekundy)",
 	["InfMin"] = "Minimalny czas rundy nieskończonej wieży (sekundy)",
 	["CooldownTime"] = "Czas pauzy na wydarzenia (sekundy)",
@@ -136,7 +136,7 @@ module.gui.stats = {
 	["840574993122888"] = "Reflected Perspektywa",
 	["2124913225"] = "Projekt Architect",
 	["2124702954"] = "Zainstalowano Rootkita",
-	["2124702945"] = "Zniscz wszystko",
+	["2124702945"] = "Zniszcz wszystko",
 	["2124702946"] = "Porządek przywrócony",
 	["128721686760593"] = "Zakręcona, zakręcona...",
 	["2124702952"] = "To ja pojadę windą",
@@ -162,13 +162,13 @@ module.gui.questions = {
 	["cancel"] = "Czy chcesz anulować to czasowe zaklęcie? Nie odzyskasz żetonów.",
 	["tutorial"]= "Czy chcesz zagrać w samouczek?",
 	["skip"] = "Czy chcesz pominąć samouczek?",
-	["reshuffle"] = "Czy chcesz aby schody się wzajemie unicestwiały?",
+	["reshuffle"] = "Czy chcesz, aby schody się wzajemnie unicestwiały?",
 	["tonormal"] = "Klasa %s nie jest dostępna w Podstawowej Wieży. Czy chcesz się przenieść do Zwykłej Wieży?",
 	["raceconfirm"] = "Czy na pewno chcesz dołączyć do wyścigu? Zostaniesz przeniesiony(a) na spód wieży.",
 	["reset"] = "Czy chcesz skasować Twój %s rekord w %s?", --1st %s is alignment, 2nd is tower
 
 	--new
-	["gift"] = "Czy chcesz podarować przepuskę %s innemu graczowi?",
+	["gift"] = "Czy chcesz podarować przepustkę %s innemu graczowi?",
 	["choose"] = "Wybierz gracza, który otrzyma przepustkę %s.", 
 	["confirm"] = "Czy chcesz podarować przepuskę %s dla %s?", --second %s is the chosen player
 	["received"] = "Otrzymałeś(aś) przepustkę %s, od gracza %s!",
@@ -249,8 +249,8 @@ module.gui.menu = {
 	["Feedback"] = "Wyślij opinię",
 	["Language"] = "Zmień język",
 	["Music"] = "Pozytywka",
-	["RaceResults"] = "Wyniki ostaniego wyścigu",
-	["ServerSettings"] = "Ustawiena Wieży (Dostosowana Wieża)",
+	["RaceResults"] = "Wyniki ostatniego wyścigu",
+	["ServerSettings"] = "Ustawienia Wieży (Dostosowana Wieża)",
 	["Settings"] = "Ustawienia gry",
 	["Shop"] = "Kup przepustki i żetony",
 	["Spectate"] = "Śledź innych graczy",
@@ -385,7 +385,7 @@ module.spells.names = {
 
 	--HERETIC
 	["createcursed"] = "Wywołaj",
-	["curse"] = "Przeklnij/Usuń przeklnięcie",
+	["curse"] = "Przeklnij/Usuń przekleństwo",
 	["curseabove"] = "Przeklnij/Usuń Przeklnięcie Powyżej",
 	["curseinter"] = "Mroczny Skok",
 	["autodown"] = "Schizma w Górę",
@@ -434,10 +434,10 @@ module.spells.names = {
 
 	--GREMLIN
 	["tram"] = "Stwórz Tramwajowe",
+	["screwdown"] = "Szalone Schody",
 	["screwup"] = "Szalone Schody Powyżej",
 	["revolve"] = "Zakręcone Schody",
 	["trapstairs"] = "Schody—Pułapka",
-	["screwdown"] = "Szalone Schody",
 	["spinplatform"] = "Zakręcona platforma",
 
 	["tramway"] = "Zajezdnia Tramwajowa",
@@ -456,21 +456,21 @@ module.spells.names = {
 
 	["mugglereg"] = "Schody się odnawiają",
 	["mugglecd"] = "Pauza na zdarzenia",
-	["share"] = "Podziej się Maną (potrzeba minimum 2 Many)",
+	["share"] = "Podziel się Maną (potrzeba minimum 2 Many)",
 
 	--ARCHITECT
 	["archpatron"] = "Stwórz albo Skurcz",
 	["archarchon"] = "Wrota",
 	["archthief"] = "Ukradnij albo Umiejscowij",
-	["archnecro"] = "Podójne albo Bezduszne",
+	["archnecro"] = "Podwójne albo Bezduszne",
 	["archhacker"] = "Ruchome albo Przywołane",
-	["archkeeper"] = "Przesuń albo Przekęć",
+	["archkeeper"] = "Przesuń albo Przekręć",
 	["archsplicer"] = "Połącz albo Podziel",
-	["archwicked"] = "Zniscz albo Ściana",
+	["archwicked"] = "Zniszcz albo Ściana",
 	["archgremlin"] = "Zakręć",
 	["archjoker"] = "Wywróć albo Oszukane",
 	["archdrifter"] = "Unieś albo Dryf",
-	["archspectre"] = "Gazowe albo Tymczasowe",
+	["archspectre"] = "Sublimacja albo Tymczasowe",
 	["archreaver"] = "Zwierciadlane albo jednokierunkowe",
 	["archheretic"] = "Przeklnij",
 
@@ -479,13 +479,13 @@ module.spells.names = {
 }
 
 -- common description stuff
-local union = "To jest czasowe zaklęcie Unii z Duchem. Podczas działania tego zaklęcia, możesz przenikać przez blokujące schody, a także chodzić po wszystkich specjanych schodach. and walk on ghost, obby, and fake stairs. Będziesz również odprony(a) na specjane efeckty a Ustawki nie będą się aktywować. W trybie Unii nie można używać innych zaklęć."
+local union = "To jest czasowe zaklęcie Unii z Duchem. Podczas działania tego zaklęcia, możesz przenikać przez blokujące schody, a także chodzić po wszystkich specjalnych schodach. Będziesz również odporny(a) na specjalne efekty, a Ustawki nie będą się aktywować. W trybie Unii nie można używać innych zaklęć."
 local overload = "To jest zaklęcie przeładowania Many. Dostaniesz 1 punkt Many co 6 sekund (maksymalnie 10). Jeśli masz już maksymalną ilość Many, bonus zostanie stracony. Możesz mieć tylko jedno przeładowanie aktywne."
 local timed = "To zaklęcie jest czasowe. "  -- do not remove space
 local rig = "To jest zaklęcie Ustawki. Wszystkie normalne schody, jedne po drugich dostaną Ustawkę " -- do not remove space
 local event = "To jest zaklęcie Zdarzeniowe. Wszystkie normalne schody zostaną zaklęte zaklęciem " -- do not remove space
 local fill = "To jest zaklęcie Wypełniające. Utworzy schody w każdym wolnym przedziale w losowym kierunku. " -- do not remove spaces
-local mode = "To jest zaklęcie Dronów. Zmieni tryb Dronów na %s. W tym Trybie Drony będą zaklinać normalne schody zaklęciami %s lub %s. Specjane schody będą naprawiane. Jeśli schodów będzie za mało lub za dużo, Drony zignorują tryb i będą tworzyć lub niszczyć schody."
+local mode = "To jest zaklęcie Dronów. Zamieni tryb Dronów na %s. W tym trybie Drony będą zaklinać normalne schody zaklęciami %s lub %s. Specjalne schody będą naprawiane. Jeśli schodów będzie za mało lub za dużo, Drony zignorują tryb i będą tworzyć lub niszczyć schody."
 local timedExtra = " Podnieś rangę do %s, aby zwiększyć czas do 90 sekund. Użycie tego zaklęcia spowoduje również odzyskanie Many dla wszystkich graczy %s, którzy mają przynajmniej rangę %s." -- do not remove leading space
 
 module.spells.descriptions = {
@@ -493,12 +493,12 @@ module.spells.descriptions = {
 	--PATRON
 	["summon"] = "To zaklęcie stworzy schody w wybranym kierunku. Przeciwległe schody (jeśli istnieją), zostaną zniszczone.",
 	["restore"] = "To zaklęcie przywoła Końcową Kulę do wybranej platformy. Uzyskaj rangę DEFENDER, aby zredukować koszt do 2 Mana. Uzyskaj rangę SAVIOUR, aby przyspieszyć poruszanie się kuli podczas zaklęcia.",
-	["split"] = "To zaklęcie odtworzy schody w przeciwnym kierunku. Odtworzone schody będą normalne, bez względu na rodzaj orginalnych schodów. Uzyskaj rangę PROTECTOR, aby odtwarzać dowolne nieprzeklęte schody.",
+	["split"] = "To zaklęcie odtworzy schody w przeciwnym kierunku. Odtworzone schody będą normalne, bez względu na rodzaj oryginalnych schodów. Uzyskaj rangę PROTECTOR, aby odtwarzać dowolne nieprzeklęte schody.",
 	["shrinkabove"] = "To zaklęcie skurczy powyższe schody, pozwalając Ci przejść naokoło.",
 	["link"] = "To zaklęcie stworzy most energetyczny pomiędzy platformami na 60 sekund. Mosty nie blokują graczy pod nimi. Uzyskaj rangę CREATOR, aby użyć tego zaklęcia w dowolnym nieprzeklętym kierunku.",
-	["portal"] = "To zaklęcie stworzy portal, który przeniesie wszystkich graczy jedną platformę wyżej. Portal będzie aktywny przez 60 sekund.",
+	["portal"] = "To zaklęcie stworzy portal, który przeniesie wszystkich graczy o jedną platformę wyżej. Portal będzie aktywny przez 60 sekund.",
 	
-	["summoner"] = timed ..  "Możesz stworzyć dowolną ilość schodów przez minutę. Skacz po strzałkach aby tworzyć kolejne schody." .. string.format(timedExtra,RankData.PATRON[7].name,"Patrons",RankData.PATRON[3].name),
+	["summoner"] = timed ..  "Możesz stworzyć dowolną ilość schodów przez minutę. Skacz po strzałkach, aby tworzyć kolejne schody." .. string.format(timedExtra,RankData.PATRON[7].name,"graczy PATRON",RankData.PATRON[3].name),
 	["patronrigevent"] = rig .."PATRON. Ustawka PATRON, po aktywacji, podaruje 1 Mana aktywującemu graczowi. Jeśli gracz ma już maksimum Many, schody się nie aktywują. Po aktywacji schody zamienią się w normalne.",
 	["patronevent"] = fill ..  "Stworzone schody będą normalne.",
 	["patronaltevent"] = event .. "Skurczenia.",
@@ -511,10 +511,10 @@ module.spells.descriptions = {
 	["flipabove"] = "To zaklęcie wywraca powyższe schody, tak że góra staje się dołem, dół górą. Wywrócone schody można ponownie wywrócić.",
 	["fake"] = "To zaklęcie stworzy oszukane schody w wybranym kierunku. Przeciwległe schody (jeśli istnieją), zostaną zniszczone. Każdy gracz (z Tobą włącznie), który będzie próbował na nie wejść, spadnie przez nie. Jedyni odporni na ten efekt to JOKER z rangą TRICKSTER, oraz gracze w trybie Unii z Duchem.",
 	["invisible"] = "To zaklęcie stworzy niewidzialne schody. To zaklęcie nie jest w stanie zniszczyć przeciwległych schodów, więc można je używać tylko w pustych przedziałach. Uzyskaj rangę JESTER, aby wykrywać niewidzialne schody i móc wyłączyć opcję automatycznego odkrywania.",
-	["disco"] = "To zaklęcie zamieni schody w tryb dyskotekowy. Każdy gracz (łącznie z Tobą) zatrzyma się aby potańczyć przez 5 sekund (przeważnie dwa razy). Uzyskaj rangę COMIC, aby uodpornić się na magię muzyki.",
+	["disco"] = "To zaklęcie zamieni schody w tryb dyskotekowy. Każdy gracz (łącznie z Tobą) zatrzyma się, aby potańczyć przez 5 sekund (przeważnie dwa razy). Uzyskaj rangę COMIC, aby uodpornić się na magię muzyki.",
 	["trap"] = "To zaklęcie zamieni platformę w pułapkę na 60 sekund. Każdy gracz (łącznie z Tobą), który nadepnie na pułapkę, spadnie na platformę poniżej. Uzyskaj rangę JOKESTER aby wykrywać pułapki. Uzyskaj rangę TRICKSTER, aby być odpornym na działanie pułapki.",
 
-	["flipper"] = timed ..  "Pozwoli Ci na wywrócenie nieograniczonej ilości schodów w ciągu jednej minuty. Zawsze powyższe schody zostaną wywrócone w pierwszej kolejności. Jeśli ich nie ma, albo nie jest możliwe ich wywrócenie, wtedy poniższe schody będą wywrócone."  .. string.format(timedExtra,RankData.JOKER[7].name,"Jokers",RankData.JOKER[3].name),
+	["flipper"] = timed ..  "Pozwoli Ci na wywrócenie nieograniczonej ilości schodów w ciągu jednej minuty. Zawsze powyższe schody zostaną wywrócone w pierwszej kolejności. Jeśli ich nie ma, albo nie jest możliwe ich wywrócenie, wtedy poniższe schody będą wywrócone."  .. string.format(timedExtra,RankData.JOKER[7].name,"graczy JOKER",RankData.JOKER[3].name),
 	["jokerrigevent"] = rig .. "JOKER. Ustawka JOKER, po aktywacji, wywróci schody.",
 	["jokerevent"] = event .. "Niewidzialności.",
 	["jokeraltevent"] = event .. "Wywrócenia.",
@@ -524,47 +524,47 @@ module.spells.descriptions = {
 
 	--WICKED
 	["destroy"] = "To zaklęcie unicestwia schody. W przeciwieństwie do innych zaklęć, zadziała na każdy rodzaj schodów. Uzyskaj rangę VILE, aby rzucić to zaklęcie za darmo. Ranga VICIOUS będzie Ci dodawać 1 Mana za niszczenie specjalnych schodów. Ranga ANNIHILATOR pozwoli na niszczenie przeklętych schodów.",
-	["destroyabove"] = "To zaklęcie unicestwia powyższe schody. W przeciwieństwie do innych zaklęć, zadziała na każdy rodzaj schodów. Uzyskaj rangę VICIOUS, aby uzyskać 1 Mana za nisczenie specjalnych schodów. Ranga ANNIHILATOR pozwoli na niszczenie przeklętych schodów.",
+	["destroyabove"] = "To zaklęcie unicestwia powyższe schody. W przeciwieństwie do innych zaklęć, zadziała na każdy rodzaj schodów. Uzyskaj rangę VICIOUS, aby uzyskać 1 Mana za niszczenie specjalnych schodów. Ranga ANNIHILATOR pozwoli na niszczenie przeklętych schodów.",
 	["bend"] = "To zaklęcie wygina schody do góry. Użyj je aby się dostać do powyższej platformy.",
 	["damage"] = "To zaklęcie uszkadza schody, zamieniając je w obby. Jeśli spróbujesz je pokonać, pamiętaj o pauzie na skoki. Uzyskaj rangę DESTROYER, a będziesz mógł chodzić po obby jak po normalnych schodach.",
 	["flatten"] = "To zaklęcie wygnie przeciwległe schody w dół, tworząc most pomiędzy platformami. Możesz również użyć to zaklęcie na schodach w celach sabotażowych.",
 	["wall"] = "To zaklęcie utworzy energetyczną ścianę i most do przeciwległej platformy na 60 sekund. Tylko klasa WICKED i Unie z Duchem mogą przejść przez ścianę i chodzić po moście.",
 
-	["bender"] = timed .. "Pozwala na wygięcie do góry nieograniczonej liczby schodów, przez minutę. Zarówno powyższe i poniższe schody zostaną wygięte, jeśli będzie to możliwe."  .. string.format(timedExtra,RankData.WICKED[7].name,"Wickeds",RankData.WICKED[3].name),
-	["wickedrigevent"] = rig .. "WICKED. Ustawka WICKED, po aktywacji, zniszczy schody. Uzyskaj rangę DEVIL, aby móc chodzić po Ustwce WICKED, jak po zwykłych schodach.",
+	["bender"] = timed .. "Pozwala na wygięcie do góry nieograniczonej liczby schodów, przez minutę. Zarówno powyższe i poniższe schody zostaną wygięte, jeśli będzie to możliwe."  .. string.format(timedExtra,RankData.WICKED[7].name,"graczy WICKED",RankData.WICKED[3].name),
+	["wickedrigevent"] = rig .. "WICKED. Ustawka WICKED, po aktywacji, zniszczy schody. Uzyskaj rangę DEVIL, aby móc chodzić po Ustawce WICKED, jak po zwykłych schodach.",
 	["wickedevent"] = event .. "Zniszczenia. Wieża się nie zregeneruje.",
-	["wickedaltevent"] = "To jest zaklęcie Zdarzeniowe. WSZYSTKIE schody zostaną znisczone, a klątwy usunięte. Bez wyjątków. Po tym zaklęciu, wieża sią zregeneruje.",
+	["wickedaltevent"] = "To jest zaklęcie Zdarzeniowe. WSZYSTKIE schody zostaną zniszczone, a klątwy usunięte. Bez wyjątków. Po tym zaklęciu, wieża się zregeneruje.",
 	["wickedmode"] =  string.format(mode,"WICEKD","Ustawka WICKED","Wygięcie"),
 	["wickedrefill"] = overload,
 	["wickedunion"] = union,
 
 	--KEEPER
-	["move"] = "To zaklęcie przesunie schody w poziomie, niszcząc schody (jeśli istnieją) w docelowym przedziale. Po rzuceniu na schodach pojawią się strzałki pokazujące możliwe kierunki. Skocz na odpowiednij strzałce, aby przesunąć schody w wybranym kierunku. Nie można przesuwać schodów poza teren gry. Uzyskaj rangę CONTROLLER, aby przesuwać dowolne nieprzeklęte schody.",
-	["rotate"] = "To zaklęcie obróci schody w poziomie, niszcząc schody (jeśli istnieją) w docelowym przedziale. Po rzuceniu na schodach pojawią się strzałki pokazujące możliwe kierunki. Skocz na odpowiednij strzałce, aby obrócić schody w wybranym kierunku. Nie można obracać schodów poza teren gry. Uzyskaj rangę CONTROLLER, aby obracać dowolne nieprzeklęte schody.",
+	["move"] = "To zaklęcie przesunie schody w poziomie, niszcząc schody (jeśli istnieją) w docelowym przedziale. Po rzuceniu na schodach pojawią się strzałki pokazujące możliwe kierunki. Skocz na odpowiedniej strzałce, aby przesunąć schody w wybranym kierunku. Nie można przesuwać schodów poza teren gry. Uzyskaj rangę CONTROLLER, aby przesuwać dowolne nieprzeklęte schody.",
+	["rotate"] = "To zaklęcie obróci schody w poziomie, niszcząc schody (jeśli istnieją) w docelowym przedziale. Po rzuceniu na schodach pojawią się strzałki pokazujące możliwe kierunki. Skocz na odpowiedniej strzałce, aby obrócić schody w wybranym kierunku. Nie można obracać schodów poza teren gry. Uzyskaj rangę CONTROLLER, aby obracać dowolne nieprzeklęte schody.",
 	["moveup"] = "To zaklęcie przesunie schody do góry, niszcząc schody (jeśli istnieją) w docelowym przedziale. Nie można przesuwać schodów poza teren gry. Uzyskaj rangę CONTROLLER, aby przesuwać dowolne nieprzeklęte schody.",
 	["movedown"] = "To zaklęcie naprawi schody. Jeśli schody są już normalne, zaklęcie nie zadziała. Uzyskaj rangę CAPTAIN, aby rzucać to zaklęcie za darmo. Ranga ADMIRAL pozwoli na naprawianie przeklętych schodów i usuwanie klątw.",
-	["moverandom"] = "To zaklęcie przesunie bądź obróci powyższe schody w losowym kierunku, niscząc schody (jeśli istnieją) w docelowym przedziale. Uzyskaj rangę OPERATOR, aby uniknać szansy na przesunięcie schodów w dół. Ranga CONTROLLER pozwoli na przesuwanie dowolnych nieprzeklętych schodów.",
-	["rig"] = "To zaklęcie przesunie bądź obróci schody w losowym kierunku, niszcząc schody (jeśli istnieją) w docelowym przedziale. Uzyskaj rangę OPERATOR, aby uniknać szansy na przesunięcie schodów w dół. Ranga CONTROLLER pozwoli na przesuwanie dowolnych nieprzeklętych schodów.",
+	["moverandom"] = "To zaklęcie przesunie bądź obróci powyższe schody w losowym kierunku, niscząc schody (jeśli istnieją) w docelowym przedziale. Uzyskaj rangę OPERATOR, aby uniknąć szansy na przesunięcie schodów w dół. Ranga CONTROLLER pozwoli na przesuwanie dowolnych nieprzeklętych schodów.",
+	["rig"] = "To zaklęcie przesunie bądź obróci schody w losowym kierunku, niszcząc schody (jeśli istnieją) w docelowym przedziale. Uzyskaj rangę OPERATOR, aby uniknąć szansy na przesunięcie schodów w dół. Ranga CONTROLLER pozwoli na przesuwanie dowolnych nieprzeklętych schodów.",
 	
-	["ascension"] = timed .. "Pozwala na przesnięcie dowolnej ilości schodów w górę, przez minutę."  .. string.format(timedExtra,RankData.KEEPER[7].name,"Keepers",RankData.KEEPER[3].name),
-	["keeperrigevent"] = rig .. "KEEPER. Ustawka KEEPER, po aktywacji, przesunie lub obróci schody w losowym kierunku. Uzyskaj rangę OPERATOR, aby uniknać szansy na przesunięcie schodów w dół. Uzyskaj rangę SENTINEL, aby mieć możliwość unikania aktywacji.",
-	["keeperevent"] = event .. "Losowe Przesunięcie. Przed wykonaniem, trzeba wybrać tryb miękki bądź siłowy. Wszystkie normalne schody zostaną przesunięte bądź obórcone w losowy sposób. Tryb miękki przetasuje schody, unikając kolizji. Tryb siłowy spowoduje duże zniszczenia.",
-	["keeperaltevent"] = "To jest zaklęcie Zdarzeniowe. Naprawi wszyskie schody w grze, łącznie z przeklętymi. W przeciwieństwie jednak do Czystki WICKED, nie usunie przeklętych przediałów.",
-	["keepermode"] =  "To jest zaklęcie Dronów. Zmieni tryb Dronów na KEEPER. W tym trybie Drony będą zaklinać normalne schody zaklęciami Ustawka Keeper lub dowolne nieprzeklęte schody zaklęciem Losowe Przesunięcie. Jeśli schodów będzie za mało lub za dużo, Drony zignorują tryb i będą tworzyć lub niszczyć schody.",
+	["ascension"] = timed .. "Pozwala na przesunięcie dowolnej ilości schodów w górę, przez minutę."  .. string.format(timedExtra,RankData.KEEPER[7].name,"graczy KEEPER",RankData.KEEPER[3].name),
+	["keeperrigevent"] = rig .. "KEEPER. Ustawka KEEPER, po aktywacji, przesunie lub obróci schody w losowym kierunku. Uzyskaj rangę OPERATOR, aby uniknąć szansy na przesunięcie schodów w dół. Uzyskaj rangę SENTINEL, aby mieć możliwość uniknięcia aktywacji.",
+	["keeperevent"] = event .. "Losowe Przesunięcie. Przed wykonaniem, trzeba wybrać tryb miękki bądź siłowy. Wszystkie normalne schody zostaną przesunięte bądź obrócone w losowy sposób. Tryb miękki przetasuje schody, unikając kolizji. Tryb siłowy spowoduje duże zniszczenia.",
+	["keeperaltevent"] = "To jest zaklęcie Zdarzeniowe. Naprawi wszystkie schody w grze, łącznie z przeklętymi. W przeciwieństwie jednak do Czystki WICKED, nie usunie przeklętych przediałów.",
+	["keepermode"] =  "To jest zaklęcie Dronów. Zamieni tryb Dronów na KEEPER. W tym trybie Drony będą zaklinać normalne schody zaklęciami Ustawka Keeper lub dowolne nieprzeklęte schody zaklęciem Losowe Przesunięcie. Jeśli schodów będzie za mało lub za dużo, Drony zignorują tryb i będą tworzyć lub niszczyć schody.",
 	["keeperrefill"] = overload,
 	["keeperunion"] = union,
 
 	--SPECTRE
 	["phantom"] = "To zaklęcie stworzy tymczasowe schody w wybranym kierunku. Przeciwległe schody (jeśli istnieją), zostaną zniszczone. Tymczasowe schody będą szybko zanikać, aż znikną całkowicie.",
-	["ghost"] = "To zaklęcie zamieni powyższe schody w formę duchową. Możesz przejść przez takie schody, ale nie możesz po nich chodzić. Wyjątkiem są gracze SPECTRE z rangą ÆTHER i gracze w Unii z Duchem. Użyj ponownie tego zaklęcia aby odczarować schody.",
+	["ghost"] = "To zaklęcie zamieni powyższe schody w formę duchową. Możesz przejść przez takie schody, ale nie możesz po nich chodzić. Wyjątkiem są gracze SPECTRE z rangą ÆTHER i gracze w Unii z Duchem. Użyj ponownie tego zaklęcia, aby odczarować schody.",
 	["shadow"] = "To zaklęcie zamieni schody w formę duchową. Możesz przejść przez takie schody, ale nie możesz po nich chodzić. Wyjątkiem są gracze SPECTRE z rangą ÆTHER i gracze w Unii z Duchem. Uzyskaj rangę PHANTOM, aby rzucać to zaklęcie za darmo. Użyj ponownie tego zaklęcia aby odczarować schody.",
 	["horizontal"] = "To zaklęcie przeteleportuje Cię w wybranym kierunku. Możesz się przeteleportować przez dowolne nieprzeklęte schody, które są na drodze.",
 	["random"] = "To zaklęcie przeteleportuje Cię na losową platformę, na tym samym poziomie.",
 	["vertical"] = "To zaklęcie przeteleportuje Cię do góry, na platformę powyżej.",
 	
-	["traveller"] = timed ..  "Pozwala na użycie zaklęcia Poziomy Teleport nieograniczoną liczbę razy przez minutę."  .. string.format(timedExtra,RankData.SPECTRE[7].name,"Spectres",RankData.SPECTRE[3].name),
-	["spectrerigevent"] = rig .. "SPECTRE. Ustawka SPECTRE, po aktywacji, sublimuje schody w 50% przypadków. Uzyskaj rangą VISION, aby mieć możliwość unikania aktywacji.",
-	["spectreevent"] = event .. "Losowe Duchowe Przesunięcie. Podczas ruchu schody będą w trybie duchowym. Przed wykonaniem, trzeba wybrać tryb miękki bądź siłowy. Wszystkie normalne schody zostaną przesunięte bądź obórcone w losowy sposób. Tryb miękki przetasuje schody, unikając kolizji. Tryb siłowy spowoduje duże zniszczenia.",
+	["traveller"] = timed ..  "Pozwala na użycie zaklęcia Poziomy Teleport nieograniczoną liczbę razy przez minutę."  .. string.format(timedExtra,RankData.SPECTRE[7].name,"graczy SPECTRES",RankData.SPECTRE[3].name),
+	["spectrerigevent"] = rig .. "SPECTRE. Ustawka SPECTRE, po aktywacji, sublimuje schody w 50% przypadków. Uzyskaj rangę VISION, aby mieć możliwość uniknięcia aktywacji.",
+	["spectreevent"] = event .. "Losowe Duchowe Przesunięcie. Podczas ruchu schody będą w trybie duchowym. Przed wykonaniem, trzeba wybrać tryb miękki bądź siłowy. Wszystkie normalne schody zostaną przesunięte bądź obrócone w losowy sposób. Tryb miękki przetasuje schody, unikając kolizji. Tryb siłowy spowoduje duże zniszczenia.",
 	["spectrealtevent"] = event .. "Sublimacji. Uzyskaj rangę ÆTHER aby móc chodzić po duchowych schodach. Gracze w Unii z duchem również mogą się poruszać po takich schodach.",
 	["spectremode"] = string.format(mode,"SPECTRE","Ustawka SPECTRE","Losowe Duchowe Przesunięcie"),
 	["spectrerefill"] = overload,
@@ -578,8 +578,8 @@ module.spells.descriptions = {
 	["slideup"] = "To zaklęcie przeteleportuje przeciwległe schody w Twoim kierunku. Nie muszą być normalne, ale nie mogą być przeklęte. Jeśli były specjalne, to zostaną naprawione podczas teleportacji.",
 	["glitch"] = "To zaklęcie przeteleportuje schody i Ciebie na inny przedział na tym samym poziomie. Dojdź do ragi ZERO, aby przeteleportować schody do przedziału przy Kuli Końcowej, jeśli już jesteś na najwyższym poziomie.",
 
-	["hack"] = timed .. "Pozwala na użycie zaklęcia Ruchome Schody nieogrniczoną liczbę razy przez minutę. Jeśli nad tobą znajdują się jakieś nieprzeklęte blokujące schody, zostaną one zniszczone." .. string.format(timedExtra,RankData.HACKER[7].name,"Hackers",RankData.HACKER[3].name),
-	["hackerrigevent"] = rig .. "HACKER. Ustawka HACKER, po aktywacji, przeteleportuje gracza i schody na inny losowy przedział na tym samym poziomie. Tylko aktywujący gracz zostanie przeniesiony. Uzyskaj rangę REAPER, aby mieć możliwość unikania aktywacji.",
+	["hack"] = timed .. "Pozwala na użycie zaklęcia Ruchome Schody nieogrniczoną liczbę razy przez minutę. Jeśli nad tobą znajdują się jakieś nieprzeklęte blokujące schody, zostaną one zniszczone." .. string.format(timedExtra,RankData.HACKER[7].name,"graczy HACKER",RankData.HACKER[3].name),
+	["hackerrigevent"] = rig .. "HACKER. Ustawka HACKER, po aktywacji, przeteleportuje gracza i schody na inny losowy przedział na tym samym poziomie. Tylko aktywujący gracz zostanie przeniesiony. Uzyskaj rangę REAPER, aby mieć możliwość uniknięcia aktywacji.",
 	["hackerevent"] = event .. "Ruchome Schody w losowym kierunku.",
 	["hackeraltevent"] = event ..  "Ruchome Schody w kierunku do góry.",
 	["hackermode"] =  string.format(mode,"HACKER","Ustawka HACKER","Ruchome Schody w losowym kierunku"),
@@ -587,30 +587,30 @@ module.spells.descriptions = {
 	["hackerunion"] =  union,
 
 	--THIEF
-	["steal"] = "To zaklęcie pozwala na kradzież schodów. To zaklęcie (albo Ukradnij Powyżej) jest wymagane aby rzucić pozostałe bazowe zaklęcia klasy THIEF. Uzyskaj rangę HIJACKER, aby móc skraść dowolne, nieprzeklęte schody. Uzyskaj rangę BANDIT i OUTLAW aby móc odpowiednio kraść 2 i 3 zestawy schodów jednocześnie.",
-	["stealabove"] = "To zaklęcie pozwala na kradzież powyższych schodów. To zaklęcie (albo Ukradnij Poniżej) jest wymagane aby rzucić pozostałe bazowe zaklęcia klasy THIEF. Uzyskaj rangę HIJACKER, aby móc skraść dowolne, nieprzeklęte schody. Uzyskaj rangę BANDIT i OUTLAW aby móc odpowiednio kraść 2 i 3 zestawy schodów jednocześnie.",
+	["steal"] = "To zaklęcie pozwala na kradzież schodów. To zaklęcie (albo Ukradnij Powyżej) jest wymagane, aby rzucić pozostałe bazowe zaklęcia klasy THIEF. Uzyskaj rangę HIJACKER, aby móc skraść dowolne, nieprzeklęte schody. Uzyskaj rangę BANDIT i OUTLAW aby móc odpowiednio kraść 2 i 3 zestawy schodów jednocześnie.",
+	["stealabove"] = "To zaklęcie pozwala na kradzież powyższych schodów. To zaklęcie (albo Ukradnij Poniżej) jest wymagane, aby rzucić pozostałe bazowe zaklęcia klasy THIEF. Uzyskaj rangę HIJACKER, aby móc skraść dowolne, nieprzeklęte schody. Uzyskaj rangę BANDIT i OUTLAW aby móc odpowiednio kraść 2 i 3 zestawy schodów jednocześnie.",
 	["place"] = "To zaklęcie umiejscowi schody w wybranym kierunku. Jednakże nie jest w stanie zniszczyć przeciwległych schodów, więc można je używać tylko na pustych przedziałach. Uzyskaj rangę ROBBER, aby umiejscowić schody na innych normalnych schodach, tworząc schody krzyżowe.",
-	["uppass"] = "To zaklęcie umiejscowi schody w formie spiralnej. Można je używać tylko na zewnętrznych platfomach i pozostanią w grze przez minutę.",
+	["uppass"] = "To zaklęcie umiejscowi schody w formie spiralnej. Można je używać tylko na zewnętrznych platformach i pozostaną w grze przez minutę.",
 	["sidepass"] = "To zaklęcie umiejscowi schody w formie obejścia w wybranym, nieprzeklętym kierunku. Obejście pozostanie w grze przez minutę.",
 	["drop"] = "To zaklęcie pozbędzie się skradzionych schodów za darmo. Musisz jednak znaleźć wolny, nieprzeklęty przedział. Porzucone schody będą płaskie.",
 	
-	["heist"] = timed .. "Pozwala na użycie zaklęcia Umiejscowij Schody nieograniczoną liczbę razy przez minutę. W przeciwieństwie do zwykłego zaklęcia, uprzednia kradzież nie jest wymagana." .. string.format(timedExtra,RankData.THIEF[7].name,"Thieves",RankData.THIEF[3].name),
-	["thiefrigevent"] = rig .. "THIEF. Ustawka THIEF, po aktywacji, ukradnie 1 Mana aktywującemu graczowi i doda tę Manę do twojego zasobnika. Nie dostaniesz Many jak już masz maksimum Many, ablo jak zmieniłeś(aś) klasę.",
+	["heist"] = timed .. "Pozwala na użycie zaklęcia Umiejscowij Schody nieograniczoną liczbę razy przez minutę. W przeciwieństwie do zwykłego zaklęcia, uprzednia kradzież nie jest wymagana." .. string.format(timedExtra,RankData.THIEF[7].name,"graczy THIEF",RankData.THIEF[3].name),
+	["thiefrigevent"] = rig .. "THIEF. Ustawka THIEF, po aktywacji, ukradnie 1 Mana aktywującemu graczowi i doda tę Manę do twojego zasobnika. Nie dostaniesz Many jak już masz maksimum Many, albo jak zmieniłeś(aś) klasę.",
 	["thiefevent"] = event .. "Płaskie Schody.",
-	["thiefaltevent"] = "To jest zaklęcie zdarzeniowe. Stworzy obejścia na każdym przedziale na około wieży i na każdym poziomie. Wyjątkiem są przeklęte przedziały.",
+	["thiefaltevent"] = "To jest zaklęcie zdarzeniowe. Stworzy obejścia na każdym przedziale naokoło wieży i na każdym poziomie. Wyjątkiem są przeklęte przedziały.",
 	["thiefmode"] = string.format(mode,"THIEF","Ustawka THIEF","Kradzież lub Umiejscowij"),
 	["thiefrefill"] = overload,
 	["thiefunion"] = union,
 
 	--ARCHON
 	["splitside"] = "To zaklęcie połączy wrotami schody ze innymi schodami w wybranym kierunku ruchu. Jeśli nie ma tam schodów, zostaną one stworzone. Uzyskaj rangę PRODIGY aby nadpisywać istniejące połączenia. Ranga ILLUMINATI pozwoli na ignorowanie poziomych połączeń.",
-	["splitrotate"] = "To zaklęcie połączy wrotami schody ze innymi schodami w wybranym kierunku obrotu. Jeśli nie ma tam schodów, zostaną one stworzone. Uzyskaj rangę PRODIGY aby nadpisywać instniejące połączenia. Ranga ILLUMINATI pozwoli na ignorowanie poziomych połączeń.",
+	["splitrotate"] = "To zaklęcie połączy wrotami schody ze innymi schodami w wybranym kierunku obrotu. Jeśli nie ma tam schodów, zostaną one stworzone. Uzyskaj rangę PRODIGY aby nadpisywać istniejące połączenia. Ranga ILLUMINATI pozwoli na ignorowanie poziomych połączeń.",
 	["splitup"] = "To zaklęcie połączy wrotami schody ze schodami powyżej. Jeśli nie ma schodów powyżej, zostaną one stworzone. Uzyskaj rangę PRODIGY aby nadpisywać istniejące połączenia. Ranga SAGE uodporni Cię na połączania w dół.",
 	["cancelsplit"] = "To zaklęcie usunie wrota ze schodów. Uzyskaj rangę DISCIPLE aby móc również usuwać wrota platform. Ranga SCHOLAR pozwoli na używanie tego zaklęcia za darmo.",
 	["splitrandom"] = "To zaklęcie połączy wrotami schody z innymi schodami w losowym przedziale, na tym samym poziomie. Jeśli nie ma tam schodów, zostaną one stworzone. Uzyskaj rangę PRODIGY aby nadpisywać istniejące połączenia. Ranga ILLUMINATI pozwoli na ignorowanie poziomych połączeń.",
 	["splitforward"] = "To zaklęcie połączy wrotami platformę z inną platformą w wybranym kierunku. Uzyskaj rangę DISCIPLE aby móc usuwać połączenia platform. Nieprzeklęte Schody na drodze nie zablokują zaklęcia. Uzyskaj rangę ILLUMINATI, aby móc ignorować wrota platform.",
 	
-	["splitter"] = timed .. "Pozwala na użycie zaklęcia Wrota Platfrom nieograniczoną ilość razy przez minutę." .. string.format(timedExtra,RankData.ARCHON[7].name,"Archons",RankData.ARCHON[3].name), 
+	["splitter"] = timed .. "Pozwala na użycie zaklęcia Wrota Platform nieograniczoną ilość razy przez minutę." .. string.format(timedExtra,RankData.ARCHON[7].name,"graczy ARCHON",RankData.ARCHON[3].name), 
 	["archonrigevent"] = rig .. "ARCHON. Ustawka ARCHON, po aktywacji, przeteloportuje gracza na drugi koniec schodów (przez blokujące schody), z wyjątkiem schodów z klątwą.",
 	["archonevent"] = event .. "Losowe Wrota.",
 	["archonaltevent"] = event .. "Wrota Do Góry.",
@@ -620,14 +620,14 @@ module.spells.descriptions = {
 
 	--DRIFTER
 	["indrift"] = "To zaklęcie stworzy tymczasową deskę surfingową, która przeniesie Cię na platformę w wybranym kierunku. Przedział musi być wolny od klątw.",
-	["updrift"] = "To zaklęcie zamieni platformę w windę do powyższej platformy. Obie platformy zostną zregenerowane po pewnym czasie. Uzyskaj rangę VAGABOND aby przyspieszyć windę. Ranga TRAVELLER pozwoli na dopalenie windy do kolejnego poziomu. Ranga STRIDER pozwoli na kolejne dopalenie windy.",
+	["updrift"] = "To zaklęcie zamieni platformę w windę do powyższej platformy. Obie platformy zostaną zregenerowane po pewnym czasie. Uzyskaj rangę VAGABOND aby przyspieszyć windę. Ranga TRAVELLER pozwoli na dopalenie windy do kolejnego poziomu. Ranga STRIDER pozwoli na kolejne dopalenie windy.",
 	["diagdrift"] = "To zaklęcie zamieni platformę w windę poruszającą się poziomo po skosie w wybranym kierunku, lub naokoło wieży, jeśli w wybranym kierunku nie ma platformy.",
 	["spin"] = "To zaklęcie obróci schody o 180 stopni. Uzyskaj rangę NOMAD, aby móc obracać dowolne, nieprzeklęte schody.",
 	["outdrift"] = "To zaklęcie zdryfuje schody w losowym kierunku i w losowej orientacji. Uzyskaj rangę NOMAD aby móc zdryfować już zdryfowane schody.",
-	["driftabove"] = "To zaklęcie zdryfuje powyższe schody, w taki sposób abyś mógł/mogła przejść pod nimi i się po nich wspiąć w razie potrzeby.",
+	["driftabove"] = "To zaklęcie zdryfuje powyższe schody w taki sposób, abyś mógł/mogła przejść pod nimi i wspiąć się po nich w razie potrzeby.",
 	
-	["riser"] = timed .. "Pozwala na użycie zaklęcia Winda nieograniczoną ilość razy przez minutę. Możesz również dopalać windy tym zaklęciem, jeśli masz odpowiednią rangę." .. string.format(timedExtra,RankData.DRIFTER[7].name,"Drifters",RankData.DRIFTER[3].name), 
-	["drifterrigevent"] = rig .. "DRIFTER. Ustawka DRIFTER, po aktywacji, obróci schody o 180 stopni. Uzyskaj rangę VOYAGER, aby mieć możliwość uniknania aktywacji.",
+	["riser"] = timed .. "Pozwala na użycie zaklęcia Winda nieograniczoną ilość razy przez minutę. Możesz również dopalać windy tym zaklęciem, jeśli masz odpowiednią rangę." .. string.format(timedExtra,RankData.DRIFTER[7].name,"graczy DRIFTER",RankData.DRIFTER[3].name), 
+	["drifterrigevent"] = rig .. "DRIFTER. Ustawka DRIFTER, po aktywacji, obróci schody o 180 stopni. Uzyskaj rangę VOYAGER, aby mieć możliwość uniknięcia aktywacji.",
 	["drifterevent"] = event .. "Losowy Dryf.",
 	["drifteraltevent"] = event .. "Podnieś Schody.",
 	["driftermode"] = string.format(mode,"DRIFTER","Ustawka DRIFTER","Losowy Dryf"),
@@ -636,14 +636,14 @@ module.spells.descriptions = {
 
 	
 	--HERETIC
-	["createcursed"] = "To zaklęcie stworzy przeklęte schody w wybranym kierunku. Przeciwległe schody (jeśli istnieją), zostaną zniszczone. Uzyskaj rangę BANISHED, aby móc również demolować przeciwległe przeklęte schody.",
+	["createcursed"] = "To zaklęcie stworzy przeklęte schody w wybranym kierunku. Przeciwległe schody, jeśli istnieją, zostaną zniszczone. Uzyskaj rangę BANISHED, aby móc również demolować przeciwległe przeklęte schody.",
 	["curse"] = "To zaklęcie przeklnie lub usunie przeklnięcie, w zależności od tego czy schody są już przeklęte.",
-	["curseabove"] = "To zaklęcie przeklnie lub usunie przeklęcie z powyższych schodów, w zależności od tego czy schody są już przeklęte. Schody na chwilę się uniosą, pozwalając Ci przejść.",
-	["curseinter"] = "Dzięki temu zaklęciu przeskoczysz do platformy w wybranym kierunku, pod warunkiem że nie ma schodów w drodze. W przedziale powstanie klątwa, więc kolejni gracze nie będą w stanie go użyć. Uzyskaj rangę INFIDEL, aby móc przeskoczyć przez przeklęty przedział, usuwając jednocześnie klątwę.",
-	["autodown"] = "Użyj tego zaklęcia aby utworzyć i podnieść specjalną, lustrzaną sekcję dolnej części schodów. Tylko gracze HERETIC i gracze w trybie Unii z Duchem mogą chodzić po takiej sekcji.",
-	["autoup"] = "Użyj tego zaklęcia aby utworzyć specjalną, lustrzaną sekcję górnej części przeciwległych schodów, która opadnie i da Ci do nich dostęp. Tylko gracze HERETIC i gracze w trybie Unii z Duchem mogą chodzić po takiej sekcji. Możesz również użyć tego zaklęcia na schodach w celach sabotażowych.",
+	["curseabove"] = "To zaklęcie przeklnie lub usunie przekleństwo z powyższych schodów, w zależności od tego czy schody są już przeklęte. Schody na chwilę się uniosą, pozwalając Ci przejść.",
+	["curseinter"] = "Dzięki temu zaklęciu przeskoczysz do platformy w wybranym kierunku, pod warunkiem, że nie ma schodów w drodze. W przedziale powstanie klątwa, więc kolejni gracze nie będą w stanie go użyć. Uzyskaj rangę INFIDEL, aby móc przeskoczyć przez przeklęty przedział, usuwając jednocześnie klątwę.",
+	["autodown"] = "Użyj tego zaklęcia, aby utworzyć i podnieść specjalną, lustrzaną sekcję dolnej części schodów. Tylko gracze HERETIC i gracze w trybie Unii z Duchem mogą chodzić po takiej sekcji.",
+	["autoup"] = "Użyj tego zaklęcia, aby utworzyć specjalną, lustrzaną sekcję górnej części przeciwległych schodów, która opadnie i da Ci do nich dostęp. Tylko gracze HERETIC i gracze w trybie Unii z Duchem mogą chodzić po takiej sekcji. Możesz również użyć tego zaklęcia na schodach w celach sabotażowych.",
 	
-	["malediction"] = timed .. "Pozwala na użycie zaklęcia Wywołaj nieograniczoną ilość razy przez minutę. Uzyskaj rangę BANISHED, aby móc również demolować przeciwległe przeklęte schody." .. string.format(timedExtra,RankData.HERETIC[7].name,"Heretics",RankData.HERETIC[3].name), 
+	["malediction"] = timed .. "Pozwala na użycie zaklęcia Wywołaj nieograniczoną ilość razy przez minutę. Uzyskaj rangę BANISHED, aby móc również demolować przeciwległe przeklęte schody." .. string.format(timedExtra,RankData.HERETIC[7].name,"graczy HERETIC",RankData.HERETIC[3].name), 
 	["hereticrigevent"] = rig .. "HERETIC. Ustawka HERETIC, po aktywacji, opęta gracza. Opętany gracz nie może skakać i używać zaklęć do czasu odnalezienia Many. Uzyskaj rangę UNBELIEVER, aby uodpornić się na tą ustawkę. Uzyskaj rangę EXILED, aby uzyskać 1 Mana, za każdym razem gdy ktoś zostanie opętany.",
 	["hereticevent"] = event .. "Losowa Schizma.",
 	["hereticaltevent"] = event .. "Przeklnięcie.",
@@ -652,101 +652,100 @@ module.spells.descriptions = {
 	["hereticunion"] =  union,
 
 	--SPLICER
-	["twistside"] = "This spell will twist stairs in right or left direction, connecting them to the neighbouring staircase. If there are no stairs in the chosen destination, they will be created. Rank up to TRANSFORMER to use this spell on already twisted stairs.",
-	["twistrotate"] = "This spell will twist stairs in the rotated horizontal direction, connecting them to the neighbouring staircase. If there are no stairs in the chosen destination, they will be created. Rank up to TRANSFORMER to use this spell on already twisted stairs.",
-	["twistup"] = "This spell will twist stairs in the upward direction, connecting them to the above staircase. If there are no stairs above, they will be created. Rank up to TRANSFORMER to use this spell on already twisted stairs.",
-	["canceltwist"] = "This spell will restore any twisted stairs. Rank up to COMBINER to cast this spell from platform on disconnected twisted stairs. Rank up to MIXER to cast this spell for free. Rank up to OPTIMUS to gain 1 Mana every time You restore twisted stairs.",
-	["split2"] = "This spell splits stairs into two opposing staircases, allowing you to access all four platforms.",
-	["splitalt"] = "This spell splits stairs into two separated staircases, allowing you to bypass above stairs - even when they are cursed.",
+	["twistside"] = "To zaklęcie zakręci schodami i połączy je z sąsiadującymi schodami po lewej lub po prawej. Jeśli nie ma schodów w wybranym kierunku, zostaną one stworzone. Uzyskaj rangę TRANSFORMER, aby używać tego zaklęcia na już zakręconych schodach.",
+	["twistrotate"] = "To zaklęcie zakręci schodami i połączy je z sąsiadującymi schodami po przekątnej. Jeśli nie ma schodów w wybranym kierunku, zostaną one stworzone. Uzyskaj rangę TRANSFORMER, aby używać tego zaklęcia na już zakręconych schodach.",
+	["twistup"] = "To zaklęcie zakręci schodami i połączy je z sąsiadującymi schodami u góry.  Jeśli nie ma schodów w wybranym kierunku, zostaną one stworzone. Uzyskaj rangę TRANSFORMER, aby używać tego zaklęcia na już zakręconych schodach.",
+	["canceltwist"] = "To zaklęcie wyprostuje zakręcone schody. Uzyskaj rangę COMBINER, aby używać tego zaklęcia z dala od zakręconych schodów. Uzyskaj rangę MIXER, aby używać tego zaklęcia za darmo. Uzyskaj rangę OPTIMUS, aby odzyskać 1 Mana za każde udane wyprostowanie.",
+	["split2"] = "To zaklęcie podzieli schody na dwa przeciwne kierunki. Dzięki temu dostępne będą wszystkie 4 platformy.",
+	["splitalt"] = "To zaklęcie podzieli schody na dwie równoległe części, pozwalając Ci ominąć blokujące schody.",
 
-	["twister"] = timed .. "It allows you to cast as many Split Stairs Spells as you like for one minute. Split spell variety will be chosen automatically for Your benefit." .. string.format(timedExtra,RankData.SPLICER[7].name,"Splicers",RankData.SPLICER[3].name), 
-	["splicerrigevent"] = rig .. "the Splicer Rig. Stairs, once triggered, will splice in a random direction. Rank up to ASSEMBLER to have the option to avoid Splicer Rigs.",
-	["splicerevent"] = event .. "the Random Splice spell.",
-	["spliceraltevent"] = event .. "the Split Stairs Forward spell.",
-	["splicermode"] = string.format(mode,"Splicer","Splicer Rig","Random Splice spell"),
+	["twister"] = timed .. "Pozwala na użycie zaklęcia Podziel lub Podziel do Przodu nieograniczoną ilość razy przez minutę. Odpowiednie zaklęcie zostanie użyte w zależności od sytuacji." .. string.format(timedExtra,RankData.SPLICER[7].name,"graczy SPLICER",RankData.SPLICER[3].name), 
+	["splicerrigevent"] = rig .. "SPLICER. Ustawka SPLICER, po aktywacji, zakręci schodami w losowym kierunku. Uzyskaj rangę ASSEMBLER, aby mieć możliwość uniknięcia aktywacji.",
+	["splicerevent"] = event .. "Losowe Połączenie.",
+	["spliceraltevent"] = event .. "Podziel do Przodu.",
+	["splicermode"] = string.format(mode,"SPLICER","Ustawka SPLICER","Losowe Połączenie"),
 	["splicerrefill"] = overload,
 	["splicerunion"] = union,
 
 	--NECROMANCER
-	["createdual"] = "This spell will Create Stairs for both you and Your ghost, so that players near the ghost can use them. Rank up to SKELETON for ghost to ignore cursed stairs and intersections. Rank up to LICH to demolish crossing cursed stairs with this spell.",
-	["copyplatform"] = "This spell will copy any stairs from ghost platform to yours and vice-versa. Stairs will be copied in mirrored fashion. Copied stairs will always be normal. Rank up to REVENANT for this spell to remove curses if it needs to.",
-	["soulbridge"] = "This spell will create a rotating link between Yours and any diagonal platform of Your choice. Your ghost will also create a link in the opposite direction. Necromancer links will spin when a player jumps on them.",
-	["undeadabove"] = "This spell will remove soul from above stairs and stairs above your ghost. If there are no stairs above your ghost, they will be created. Such stairs can be walked through and walked on, but will fade away after two minutes.",
-	["revival"] = "Use this spell to create a 'revival' point where your ghost is. If you ever fall below such point, you will be teleported there. Revival point will be removed after use, completed climb or when you cast another one. Chameleon morph will also remove the point. Rank up to ACOLYTE to bring the Orb to this point, if you cast it on the top level.",
-	["regen"] = "Use this spell to regenerate Mana once per climb. You will get 6 Mana points upon use. Players near Your ghost will get 3 Mana too. Rank up to DEATHBRINGER to regenerate 10 Mana and 5 Mana for players near Your ghost.", 
+	["createdual"] = "To zaklęcie stworzy Podwójne schody dla Ciebie i Twojego ducha, także gracze w jego pobliżu mogą również ich użyć. Uzyskaj rangę SKELETON, aby schody tworzone przez Ducha ignorowały przeklęte schody i przedziały na drodze. Uzyskaj rangę LICH, aby niszczyć przeciwległe przeklęte schody tym zaklęciem.",
+	["copyplatform"] = "To zaklęcie skopiuje schody z platformy Ducha do Twojej platformy i vice versa. Platformy będą swoim lustrzanym odbiciem. Skopiowane schody zawsze będą normalne. Uzyskaj rangę REVENANT, aby to zaklęcie usuwało klątwy w razie potrzeby.",
+	["soulbridge"] = "To zaklęcie utworzy most po przekątnej między platformami, który pozostanie w grze przez minutę. Twój Duch również stworzy most w przeciwnym kierunku, z wyjątkiem środka planszy. Mosty obrócą się o 90 stopni, gdy jakiś gracz na nich podskoczy.",
+	["undeadabove"] = "To zaklęcie usunie duszę ze schodów nad graczem oraz nad duchem. Jeśli nie ma schodów nad duchem, zostaną one stworzone. Po bezdusznych schodach można chodzić i można przez nie przenikać, ale niestety znikną z gry po dwóch minutach.",
+	["revival"] = "Użyj tego zaklęcia, aby utworzyć Punkt Przywracania, tam gdzie aktualnie znajduje się Twój Duch. Jeśli podczas wspinaczki spadniesz, lub znajdziesz się poniżej tego punktu, zostaniesz tam automatycznie teleportowany(a). Punkt znika po użyciu, stworzeniu nowego, dokończeniu wspinaczki czy zmianie klasy. Uzyskaj rangę ACOLYTE, aby przywołać Kulę Końcową do tego punktu, jeśli akutalnie znajdujesz się na najwyżym poziomie.",
+	["regen"] = "Użyj tego zaklęcia, aby odzyskać 6 punktów Many raz na wspinaczkę. Gracze w pobliżu Twojego ducha dostaną po 3 punkty Many. Uzyskaj rangę DEATHBRINGER aby odzyskać 10 punktów i po 5 punktów dla graczy w pobliżu Ducha.", 
 
-	["duality"] = timed .. "It allows you to cast at many Dual Stairs as you like for one minute. Rank up to LICH to demolish crossing cursed stairs with this spell." .. string.format(timedExtra,RankData.NECROMANCER[7].name,"Necromancers",RankData.NECROMANCER[3].name), 
-	["necromancerrigevent"] = rig .. "the Necromancer Rig. Stairs, once triggered, will have their soul removed and will fade away.",
-	["necromancerevent"] = fill ..  "Created stairs will be soulless and will fade away after two minutes.",
-	["necromanceraltevent"] = event .. "the Remove Soul spell. Such stairs will fade away after two minutes.",
-	["necromancermode"] = string.format(mode,"Necromancer","Necromancer Rig","Remove Soul spell"),
+	["duality"] = timed .. "Pozwala na użycie zaklęcia Stwórz Podwójne nieograniczoną ilość razy przez minutę. Uzyskaj rangę LICH, aby demolować przeklęte schody na Twej drodze." .. string.format(timedExtra,RankData.NECROMANCER[7].name,"graczy NECROMANCER",RankData.NECROMANCER[3].name), 
+	["necromancerrigevent"] = rig .. "NECROMANCER. Ustawka NECROMACER, po aktywacji, usunie ze schodów duszę i spowoduje ich zanikanie.",
+	["necromancerevent"] = fill ..  "Stworzone schody będą bezduszne i zanikną po dwóch minutach.",
+	["necromanceraltevent"] = event .. "Usuń Duszę. Schody zanikną po dwóch minutach.",
+	["necromancermode"] = string.format(mode,"NECROMANCER","Ustawka NECROMANCER","Usuń Duszę"),
 	["necromancerrefill"] = overload,
 	["necromancerunion"] = union,
 
 	--REAVER
-	["createmirrored"] = "This spell will Create Stairs with a mirror in the middle. Once you walk through the mirror, you will merge with Your ghost. Walk through the mirror again and you will separate from Your ghost. While merged with ghost, you can use floor mirrors but your ghost will not collect Mana for you.",
-	["bigmirror"] = "This spell will create a giant mirror on the whole level for 10 seconds. Only players merged with their ghost can walk on the mirror. Giant mirrors will remove any small mirrors on the level. Rank up to PRESENCE to extend mirror lifetime to 15 seconds.",
-	["smallmirror"] = "This spell will create a small mirror in the chosen direction for 6 seconds. Only players merged with their ghost can walk on the mirror. Rank up to PRESENCE to extend mirror lifetime to 9 seconds.",
-	["outermirror"] = "This spell will create a mirror in the outer direction and twin mirror on the other side of the map. It can only be used in outer platforms. Players who walk through such mirror will merge with their ghost and teleport to the connected mirror on the other side of the tower. Mirror will disappear after 60 seconds. While merged with ghost, you can use floor mirrors but your ghost will not collect Mana for you.",
-	["merge"] = "Use this spell to manually merge with Your ghost. Rank up to REPLICA to use this spell to unmerge from Your ghost. Rank up to POLTERGEIST to merge/unmerge nearby players. While merged with ghost, you can use floor mirrors but your ghost will not collect Mana for you.",
-	["oneway"] = "This spell will turn above stairs into Glass Stairs, allowing you to walk through them. Only players merged with ghost can walk on Glass Stairs.",
+	["createmirrored"] = "To zaklęcie utworzy schody ze zwierciadłem pośrodku. Każdy gracz, który przejdzie przez zwierciadło, połączy się z Duchem. Ponowne przejście rozdzieli takie połączenie. Będąc połączonym(ą) z Duchem, możesz chodzić po Lustrach, ale Duch nie będzie zbierał dla Ciebie Many.",
+	["bigmirror"] = "To zaklęcie stworzy Wielkie Lustro na aktualnym Poziome na 10 sekund. Tylko gracze połączeni z Duchem, lub w Unii z Duchem, mogą stąpać po lustrach. Wielkie Lustro usunie wszystkie Małe Lustra z tego poziomu. Uzyskaj rangę PRESENCE, aby wydłużyć żywotność Lustra do 15 sekund.",
+	["smallmirror"] = "To zaklęcie stworzy Małe Lustro w wybranym kierunku na 6 sekund. Tylko gracze połączeni z Duchem, lub w Unii z Duchem, mogą stąpać po lustrach. Uzyskaj rangą PRESENCE, aby wydłużyć żywotność Lustra do 9 sekund.",
+	["outermirror"] = "To zaklęcie stworzy Zwierciadło na Obrzeżu wieży i siostrzane Zwierciadło po drugiej stronie mapy. Gracze przechodzący przez to Zwierciadło połączą się lub rozdzielą się z Duchem i zostaną przeteleportowani na drugą stronę mapy. Zwierciadło zniknie po minucie. Będąc połączonym(ą) z Duchem możesz chodzić po Lustrach, ale Duch nie będzie zbierał dla Ciebie Many.",
+	["merge"] = "Użyj tego zaklęcia aby ręcznie połączyć się z Duchem, bez użycia zwierciadła. Uzyskaj rangę REPLICA, aby móc używać tego zaklęcia również do rozłączenia się z Duchem. Uzyskaj rangę POLTERGEIST, aby łączyć i rozdzielać z Duchem pobliskich graczy. Będąc połączonym(ą) z Duchem możesz chodzić po Lustrach, ale Duch nie będzie zbierał dla Ciebie Many.",
+	["oneway"] = "To zaklęcie zamieni powyższe schody w schody lustrzane, pozwalając graczom na przenikanie przez nie. Tylko gracze połączeni z Duchem, lub w Unii z Duchem, mogą stąpać po lustrzanych schodach.",
 
-	["reflection"] = timed .. "It allows you to cast as many Giant Mirrors as you like for one minute. You will be merged with your ghost automatically." .. string.format(timedExtra,RankData.REAVER[7].name,"Reavers",RankData.REAVER[3].name), 
-	["reaverrigevent"] = rig .. "the Reaver Rig. Stairs, once triggered, will Reflect the triggering player. They would have to find Mana to break free. Reflected players must control their characters from their ghost perspective. Reflected players are unaffected by Reaver mirrors. Rank up to WIGHT to get Reaver Rig immunity.",
-	["reaverevent"] = event .. "the Random One-Way Stairs spell. One-Way stairs work like Mirrored Stairs, but can be only used in one direction. Reavers can go both ways.",
-	["reaveraltevent"] = event .. "the Glass Stairs spell.",
-	["reavermode"] = string.format(mode,"Reaver","Reaver Rig","Random One-Way Stairs spell."),
+	["reflection"] = timed .. "Pozwala na użycie zaklęcia Wielkie Lustro nieograniczoną ilość razy przez minutę. Łączenie z Duchem będzie następowało automatycznie." .. string.format(timedExtra,RankData.REAVER[7].name,"graczy REAVER",RankData.REAVER[3].name), 
+	["reaverrigevent"] = rig .. "REAVER. Ustawka REAVER, po aktywacji, odbije perspektywę gracza i będzie on musiał kontrolować swojego awatara z perspektywy Ducha, dopóki nie znajdzie Many. Odbici gracze nie mogą używać Zwierciadeł. Uzyskaj rangę WIGHT, aby uodpornić się na tę ustawkę.",
+	["reaverevent"] = event .. "Losowe Schody Jednokierunkowe. Jednokierunkowe Schody działają jak Schody Zwierciadlane, ale można przez nie przejść tylko w jednym kierunku. Gracze REAVER, mogą przejść w obu kierunkach.",
+	["reaveraltevent"] = event .. "Lustrzane Schody.",
+	["reavermode"] = string.format(mode,"REAVER","Ustawka REAVER","Losowe Schody Jednokierunkowe"),
 	["reaverrefill"] = overload,
 	["reaverunion"] = union,
 
 	--GREMLIN
-	["tram"] = "This spell will create Tram Stairs in the chosen direction. Tram stairs have only half the length of the normal stairs, and once created will automatically travel to the target platform. To make stairs travel back, jump on them without a spell equipped. Rank up to FIEND to remotely bring back away Trams from any platform.",
-	["screwdown"] = "This spell will turn below stairs into Crazy Stairs. Crazy Stairs will swing around 6 platforms 3 times, and you can choose thie initial rotation. Rank up to DAEMON to remotely bring back Crazy Stairs back to an adjacent platform.",
-	["screwup"] = "This spell will turn above stairs into Crazy Stairs. Crazy Stairs will swing around 6 platforms 3 times. The initial rotation will be random. Rank up to DAEMON to remotely bring back Crazy Stairs back to an adjacent platform.",
-	["revolve"] = "This spell will turn below stairs into revolving propeller on a Z axis. You can choose direction of the rotation. Stairs will stop briefly after each 180 turn.",
-	["trapstairs"] = "This spell will turn below stairs into a trap door. Stairs, once triggered, will revolve on X axis, dropping careless players below. Rank up to GOBLIN to detect Gremlin Traps. Rank up to DIABLO to be immune to Gremlin traps.",
-	["spinplatform"] = "This spell will revolve the whole platform with any adjacent stairs (including cursed ones), in the direction of your choice. Platform will pause briefly after each 90 degree turn. Once full 360 spin is achieved, platform will turn back to normal.",
+	["tram"] = "To zaklęcie stworzy Schody Tramwajowe w wybranym kierunku. Schody tramwajowe mają tylko połowę normalnej długości, ale za to przemieszczą się do celu po utworzeniu. Aby schody wróciły na miejsce, należy na nich podskoczyć bez aktywnego zaklęcia. Uzyskaj rangę FIEND, aby przywałać pobliskie Schody Tramwajowe do platformy.",
+	["screwdown"] = "To zaklęcie zamieni schody w Szalone Schody. Szalone Schody będą wirować pomiędzy sześcioma platformami, wykonując pełną drogę trzy razy. Możesz wybrać początkowy kierunek wirowania. Uzyskaj rangę DAEMON, aby przywołać Szalone Schody do platformy.",
+	["screwup"] = "To zaklęcie zamieni powyższe schody w Szalone Schody. Szalone Schody będą wirować pomiędzy sześcioma platformami, wykonując pełną drogę trzy razy. Początkowy kierunek będzie losowy. Uzyskaj rangę DAEMON, aby przywołać Szalone Schody do platformy.",
+	["revolve"] = "To zaklęcie zamieni schody w wirujące śmigło. Możesz wybrać kierunek rotacji. Schody się na chwilę zatrzymają, po każdym półobrocie.",
+	["trapstairs"] = "To zaklęcie zamieni schody w pułapkę. Po aktywacji pułapki, schody zawirują, upuszczając nieostrożnych graczy. Uzyskaj rangę GOBLIN, aby móc wykrywać takie pułapki. Uzyskaj rangę DIABLO, aby uodpornić się na Schody-Pułapki.",
+	["spinplatform"] = "To zaklęcie zakręci platformą i wszystkimi przylegającymi schodami (również przeklętymi!), w wybranym kierunku. Wszystkie schody będą podczas działania tego efektu, odporne na zaklęcia. Po każdym ćwierćobrocie platforma na chwilę się zatrzyma. Po pełnym obrocie, wszystko wróci do normy.",
 
-	["tramway"] = timed .. "It allows you to cast as many Tram Stairs as you like for one minute." .. string.format(timedExtra,RankData.GREMLIN[7].name,"Gremlins",RankData.GREMLIN[3].name), 
-	["gremlinrigevent"] = rig .. "the Gremlin Rig. Stairs, once triggered, will hypnotise the triggering player. They will have to find Mana to be released. Hypnotised players have their controls reversed. Rank up to HOBGOBLIN to be immune to Gremlin Rigs.",
-	["gremlinevent"] = event .. "the Random Revolve Stairs spell.", 
-	["gremlinaltevent"] = fill .. "Created stairs will be of Tram variety.",
-	["gremlinmode"] = string.format(mode,"Gremlin","Gremlin Rig","Random Revolve Stairs spell"),
+	["tramway"] = timed .. "Pozwala na użycie zaklęcia Stwórz Tramwajowe nieograniczoną ilość razy przez minutę." .. string.format(timedExtra,RankData.GREMLIN[7].name,"graczy GREMLIN",RankData.GREMLIN[3].name), 
+	["gremlinrigevent"] = rig .. "GREMLIN. Ustawka GREMLIN, po aktywacji, zahipnotyzuje gracza do czasu odnalezienia Many. Zahipnotyzowani gracze będą mieć odwrócone sterowanie. Uzyskaj rangę HOBGOBLIN, aby uodpornić się na tę ustawkę.",
+	["gremlinevent"] = event .. "Losowe Zakręcone Schody.", 
+	["gremlinaltevent"] = fill .. "Stworzone Schody będą Tramwajowe.",
+	["gremlinmode"] = string.format(mode,"GREMLIN","Ustawka GREMLIN","Losowe Zakręcone Schody"),
 	["gremlinrefill"] = overload,
 	["gremlinunion"] = union,
 
 
 	--CHAMELEON
-	["chamdown"] = "This used to be a Keeper spell, before it got rejected. It will move any normal or rigged stairs down. If you have ranked Keeper to Captain, you may also move any un-cursed stairs.",
-	["chamdraw"] = "This used to be a Heretic spell, before it got rejected. It will turn stairs into drawbridge, making descent impossible unless other player activates bridge from below.",
-	["oneways"] = "This used to be a Reaver spell, before it got rejected. This spell will turn below stairs into one-way passage, while merging players with their ghost, if they walk in proper direction. You can choose which direction to block. Reavers can go both ways. While merged with ghost, you can use floor mirrors but your ghost will not collect Mana for you.",
-	["cork"] = "This used to be a Gremlin spell, before it got rejected. It will turn stairs into a corkscrew staircase. You can choose the direction of spin, when casting this spell. Old Daemon perk is no longer active.",
-	["chamdrawabove"] = "This used to be a Heretic spell, before it got rejected. It will turn above stairs into drawbridge, allowing you to pass. Ascend is impossible unless other player activates bridge from above. Old Unbeliever rank is no longer active and auto draw from below is no longer possible.",
-	["warp"] = "This used to be a wicked spell, before it got rejected. It will warp stairs back to the platform.",
-
-	["chameleonrigevent"] = rig .. "the Chameleon Rig. Stairs once triggered, will execute random effect from all other rigs.",
-	["chameleonmode"] =  string.format(mode,"Chameleon","Chameleon Rig","random spell from all other modes"),
+	["chamdown"] = "To było zaklęcie klasy KEEPER, zanim zostało odrzucone. Przesunie schody w dół, jeśli jest to możliwe. Jeśli Twoja klasa KEEPER jest ulepszona do co najmniej rangi CAPTAIN, możesz również przesunąć dowolne nieprzeklęte schody.",
+	["chamdraw"] = "To było zaklęcie klasy HERETIC, zanim zostało odrzucone. Zamieni schody w most zwodzony. Uczyni to zejście niemożliwe, chyba że ktoś aktywuje most od dołu.",
+	["oneways"] = "To było zaklęcie klasy REAVER, zanim zostało odrzucone. Zamieni ono schody w Jednokierunkowe Schody w wybranym kierunku. Jednokierunkowe Schody działają jak Schody Zwierciadlane, ale można przez nie przejść tylko w jednym kierunku. Gracze REAVER, mogą przejść w obu kierunkach.",
+	["cork"] = "To było zaklęcie klasy GREMLIN, zanim zostało odrzucone. Zamieni ono schody w korkociąg. Możesz wybrać kierunek obrotu, podczas użycia tego zaklęcia. Stara ranga DEAMON, pozwalająca zatrzymać korkociąg, nie jest już aktywna.",
+	["chamdrawabove"] = "To było zaklęcie klasy HERETIC, zanim zostało odrzucone. Zamieni powyższe schody w most zwodzony, pozwalając Ci przejść. Wejście jest niemożliwe, chyba że ktoś aktywuje most z góry. Stara ranga UNBELIEVER nie jest już aktywna i nie jest możliwe otwarcie mostu z dołu.",
+	["warp"] = "To było zaklęcie klasy WICKED, zanim zostało odrzucone. Zagnie schody spowrotem do platformy.",
+	
+	["chameleonrigevent"] = rig .. "CHAMELEON. Ustawka CHAMELEON, po aktywacji, wybierze losowy efekt ze wszystkich innych ustawek.",
+	["chameleonmode"] =  string.format(mode,"CHAMELEON","Ustawka CHAMELEON","losowe zaklęcie z innych trybów"),
 	["chameleonrefill"] = overload,
 	["chameleonunion"] = union,
 
-	--NEW
-	["share"] = "With this spell you can share Your own Mana with a nearby player. You can only share one Mana at a time, and you must have two Mana minimum to do this.",
+	["share"] = "Używając tego zaklęcia, możesz podzielić się Maną z innym graczem. Mana jest przekazywana po jednym punkcie na raz i musisz mieć minimum 2 Many aby to uczynić.",
 
 	--ARCHITECT
-	["archpatron"] = "This spell used on platform's arrows, will create normal stairs. When used on normal or rigged stairs, it will shrink them.",
-	["archarchon"] = "This spell when used on platform's arrows, will create a gate between platforms. When used on stairs, it will gate them in the direction of Your choice.",
-	["archthief"] = "This spell when used on platform's arrows, will place normal stairs. When used on normal or rigged stairs it will steal them.",
-	["archnecro"] = "This spell when used on platform's arrows, will create Dual stairs. When used on normal or rigged stairs, it will turn them into Undead Stairs.",
-	["archhacker"] = "This spell when used on platform's arrows, will hack-in any crossing stairs. When used on normal or rigged stairs, it will turn them into an Escalator of your choice.",
-	["archkeeper"] = "This spell when used on platform's arrows, will restore adjacent stairs. When used on normal or rigged stairs, it will move them in the direction of Your choice.",
-	["archsplicer"] = "This spell when used on platform's arrows, will split crossing stairs. When used on normal or rigged stairs, it will twist them in the direction of Your choice.",
-	["archwicked"] = "This spell when used on platform's arrows, will create a wicked's wall without the link. When used on any uncursed stairs, it will destroy them.",
-	["archgremlin"] = "This spell when used on platform, will revolve the platform in the direction of Your choice. When used on normal or rigged stairs, it will revolve them in the direction of Your choice.",
-	["archjoker"] = "This spell when used on platform's arrows, will create fake stairs. When used on normal, flipped or rigged stairs, it flip or un-flip them.",
-	["archdrifter"] = "This spell when used on platform, will turn it into an elevator. When used on normal or rigged stairs, it will drift them into a random intersection.",
-	["archspectre"] = "This spell when used on platform's arrows, will create Phantom stairs. When used on normal, ghosted or rigged stairs, it will Ghost or un-Ghost them.",
-	["archreaver"] = "This spell when used on platform's arrows, will create Mirrored stairs. When used on normal or rigged stairs, it turn them into One-Way stairs of Your choice.",
-	["archheretic"] = "This spell when used on platform's arrows, will curse an empty intersection without flickering anyone. When used on normal, cursed or rigged stairs, it curse or un-curse them.",
+	["archpatron"] = "To zaklęcie, jeśli użyte na platformie, stworzy normalne schody. Użyte na schodach, skurczy je.",
+	["archarchon"] = "To zaklęcie, jeśli użyte na platformie, stworzy Wrota między platformami. Użyte na schodach, stworzy Wrota między schodami, w wybranym kierunku.",
+	["archthief"] = "To zaklęcie, jeśli użyte na platformie, umiejscowi schody. Użyte na schodach, ukradnie je.",
+	["archnecro"] = "To zaklęcie, jeśli użyte na platformie, stworzy Podwójne Schody. Użyte na schodach, usunie z nich duszę.",
+	["archhacker"] = "To zaklęcie, jeśli użyte na platformie, przywoła przeciwległe schody. Użyte na schodach, zamieni je w Ruchome Schody w wybranym kierunku.",
+	["archkeeper"] = "To zaklęcie, jeśli użyte na platformie, naprawi wybrane schody. Użyte na schodach, przesunie lub przekręci je w wybranym kierunku.",
+	["archsplicer"] = "To zaklęcie, jeśli użyte na platformie, podzieli przeciwległe schody. Użyte na schodach, połączy je z sąsiadującymi schodami w wybranym kierunku.",
+	["archwicked"] = "To zaklęcie, jeśli użyte na platformie, stworzy Energetyczną Ścianę bez mostu. Użyte na schodach, zniszczy je.",
+	["archgremlin"] = "To zaklęcie, jeśli użyte na platformie, Zakręci nią w wybranym kierunku. Użyte na schodach również nimi zakręci w wybranym kierunku.",
+	["archjoker"] = "To zaklęcie, jeśli użyte na platformie, stworzy Oszukane Schody. Użyte na schodach, wywróci je.",
+	["archdrifter"] = "To zaklęcie, jeśli użyte na platformie, zamieni je w Windę. Użyte na schodach zdryfuje je w losowym kierunku.",
+	["archspectre"] = "To zaklęcie, jeśli użyte na platformie, stworzy Tymczasowe Schody. Użyte na schodach, zamieni je w formę duchową lub vice versa.",
+	["archreaver"] = "To zaklęcie, jeśli użyte na platformie, stworzy Schody Zwierciadlane. Użyte na schodach, zamieni je w Schody Jednokierunkowe w wybranym kierunku.",
+	["archheretic"] = "To zaklęcie, jeśli użyte na platformie, przeklnie przediał bez teleportacji gracza lub usunie klątwę. Użyte na schodach, przeklnie je albo usunie klątwę.",
 
 }
 local CommonPerksInsertALignment = {
