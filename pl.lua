@@ -67,7 +67,7 @@ module.gui.serversettings = {
 	["InfReduction"] = "Redukcja czasu rundy nieskończonej wieży (każda runda jest krótsza o) (sekundy)",
 	["InfMin"] = "Minimalny czas rundy nieskończonej wieży (sekundy)",
 	["CooldownTime"] = "Czas pauzy na wydarzenia (sekundy)",
-	
+
 }
 
 
@@ -86,12 +86,12 @@ module.gui.shop = {
 	["3TOKENS"] = "3 Multi Żetony (R$%d)",
 	["30TOKENS"] = "30 Multi Żetonów (R$%d)",
 	["300TOKENS"] = "300 Multi Żetonów (R$%d)",
-	
+
 	["ARCHITECT"] = "Przepustka Architect (R$%d)",
 	["SPECTRE"] = "Przepustka Spectre (R$%d)",
 	["MANA"] = "Przepustka podwójny zasobnik many (R$%d)",
 	["CHAMELEON"] = "Przepustka Chameleon (R$%d)",
-	
+
 }
 
 
@@ -158,7 +158,7 @@ module.gui.stats = {
 
 
 module.gui.questions = {
-	
+
 	["cancel"] = "Czy chcesz anulować to czasowe zaklęcie? Nie odzyskasz żetonów.",
 	["tutorial"]= "Czy chcesz zagrać w samouczek?",
 	["skip"] = "Czy chcesz pominąć samouczek?",
@@ -203,7 +203,7 @@ module.gui.codes = {
 
 
 module.gui.jukebox = {
-	
+
 	["title"] = "POZYTYWKA",
 
 	["master"] = "GŁÓWNA GŁOŚNOŚĆ",
@@ -237,7 +237,7 @@ module.gui.results = {
 	[10] = "Dziesiąte",
 	[11] = "Jedenaste",
 	[12] = "Dwunaste",
-	
+
 }
 
 
@@ -285,8 +285,8 @@ module.spells.names = {
 	["summoner"] = "Tworzyciel",
 	["patronevent"] = "Wypełnienie",
 	["patronaltevent"] = "Skurczanie",
-	
-	
+
+
 	--JOKER 
 	["flip"] = "Wywróć",
 	["flipabove"] = "Wywróć Powyższe",
@@ -298,7 +298,7 @@ module.spells.names = {
 	["flipper"] = "Wywracacz",
 	["jokerevent"] = "Zanikanie",
 	["jokeraltevent"] = "Wywracanie",
-	
+
 	--WICKED
 	["destroy"] = "Zniszcz",
 	["destroyabove"] = "Zniszcz Powyższe",
@@ -322,7 +322,7 @@ module.spells.names = {
 	["ascension"] = "Wzniesienie",
 	["keeperevent"] = "Przetasowanie",
 	["keeperaltevent"] = "Naprawa",
-	
+
 	--SPECTRE
 	["phantom"] = "Stwórz Tymczasowe",
 	["ghost"] = "Sublimacja Powyżej",
@@ -334,7 +334,7 @@ module.spells.names = {
 	["traveller"] = "Lśnienie",
 	["spectreevent"] = "Duchowe Przetasowanie",
 	["spectrealtevent"] = "Sublimowanie",
-	
+
 	--HACKER
 	["dash"] = "Przeskocz",
 	["blink"] = "Przeniknij",
@@ -346,7 +346,7 @@ module.spells.names = {
 	["hack"] = "Przyspieszacz",
 	["hackerevent"] = "Eskalacja",
 	["hackeraltevent"] = "Włamanie",
-	
+
 	--THIEF
 	["steal"] = "Ukradnij",
 	["stealabove"] = "Ukradnij Powyżej",
@@ -370,7 +370,7 @@ module.spells.names = {
 	["splitter"] = "Mania Wrót",
 	["archonevent"] = "Połączenie poziome",
 	["archonaltevent"] = "Połączenie pionowe",
-	
+
 	--DRIFTER
 	["indrift"] = "Serfuj",
 	["updrift"] = "Winda",
@@ -394,7 +394,7 @@ module.spells.names = {
 	["malediction"] = "Wywoływacz",
 	["hereticevent"] = "Wielka Schizma",
 	["hereticaltevent"] = "Zaklinanie",
-	
+
 
 	--SPLICER
 	["twistup"] = "Połącz do Góry",
@@ -451,7 +451,7 @@ module.spells.names = {
 	["chamdraw"] = "Zwodzone",
 	["chamdrawabove"] = "Zwodzone Powyżej",
 	["oneways"] = "Jednokierunkowe",
-	
+
 	--NEW
 
 	["mugglereg"] = "Schody się odnawiają",
@@ -497,7 +497,7 @@ module.spells.descriptions = {
 	["shrinkabove"] = "To zaklęcie skurczy powyższe schody, pozwalając Ci przejść naokoło.",
 	["link"] = "To zaklęcie stworzy most energetyczny pomiędzy platformami na 60 sekund. Mosty nie blokują graczy pod nimi. Uzyskaj rangę CREATOR, aby użyć tego zaklęcia w dowolnym nieprzeklętym kierunku.",
 	["portal"] = "To zaklęcie stworzy portal, który przeniesie wszystkich graczy o jedną platformę wyżej. Portal będzie aktywny przez 60 sekund.",
-	
+
 	["summoner"] = timed ..  "Możesz stworzyć dowolną ilość schodów przez minutę. Skacz po strzałkach, aby tworzyć kolejne schody." .. string.format(timedExtra,RankData.PATRON[7].name,"graczy PATRON",RankData.PATRON[3].name),
 	["patronrigevent"] = rig .."PATRON. Ustawka PATRON, po aktywacji, podaruje 1 Mana aktywującemu graczowi. Jeśli gracz ma już maksimum Many, schody się nie aktywują. Po aktywacji schody zamienią się w normalne.",
 	["patronevent"] = fill ..  "Stworzone schody będą normalne.",
@@ -545,7 +545,7 @@ module.spells.descriptions = {
 	["movedown"] = "To zaklęcie naprawi schody. Jeśli schody są już normalne, zaklęcie nie zadziała. Uzyskaj rangę CAPTAIN, aby rzucać to zaklęcie za darmo. Ranga ADMIRAL pozwoli na naprawianie przeklętych schodów i usuwanie klątw.",
 	["moverandom"] = "To zaklęcie przesunie bądź obróci powyższe schody w losowym kierunku, niscząc schody (jeśli istnieją) w docelowym przedziale. Uzyskaj rangę OPERATOR, aby uniknąć szansy na przesunięcie schodów w dół. Ranga CONTROLLER pozwoli na przesuwanie dowolnych nieprzeklętych schodów.",
 	["rig"] = "To zaklęcie przesunie bądź obróci schody w losowym kierunku, niszcząc schody (jeśli istnieją) w docelowym przedziale. Uzyskaj rangę OPERATOR, aby uniknąć szansy na przesunięcie schodów w dół. Ranga CONTROLLER pozwoli na przesuwanie dowolnych nieprzeklętych schodów.",
-	
+
 	["ascension"] = timed .. "Pozwala na przesunięcie dowolnej ilości schodów w górę, przez minutę."  .. string.format(timedExtra,RankData.KEEPER[7].name,"graczy KEEPER",RankData.KEEPER[3].name),
 	["keeperrigevent"] = rig .. "KEEPER. Ustawka KEEPER, po aktywacji, przesunie lub obróci schody w losowym kierunku. Uzyskaj rangę OPERATOR, aby uniknąć szansy na przesunięcie schodów w dół. Uzyskaj rangę SENTINEL, aby mieć możliwość uniknięcia aktywacji.",
 	["keeperevent"] = event .. "Losowe Przesunięcie. Przed wykonaniem, trzeba wybrać tryb miękki bądź siłowy. Wszystkie normalne schody zostaną przesunięte bądź obrócone w losowy sposób. Tryb miękki przetasuje schody, unikając kolizji. Tryb siłowy spowoduje duże zniszczenia.",
@@ -561,7 +561,7 @@ module.spells.descriptions = {
 	["horizontal"] = "To zaklęcie przeteleportuje Cię w wybranym kierunku. Możesz się przeteleportować przez dowolne nieprzeklęte schody, które są na drodze.",
 	["random"] = "To zaklęcie przeteleportuje Cię na losową platformę, na tym samym poziomie.",
 	["vertical"] = "To zaklęcie przeteleportuje Cię do góry, na platformę powyżej.",
-	
+
 	["traveller"] = timed ..  "Pozwala na użycie zaklęcia Poziomy Teleport nieograniczoną liczbę razy przez minutę."  .. string.format(timedExtra,RankData.SPECTRE[7].name,"graczy SPECTRES",RankData.SPECTRE[3].name),
 	["spectrerigevent"] = rig .. "SPECTRE. Ustawka SPECTRE, po aktywacji, sublimuje schody w 50% przypadków. Uzyskaj rangę VISION, aby mieć możliwość uniknięcia aktywacji.",
 	["spectreevent"] = event .. "Losowe Duchowe Przesunięcie. Podczas ruchu schody będą w trybie duchowym. Przed wykonaniem, trzeba wybrać tryb miękki bądź siłowy. Wszystkie normalne schody zostaną przesunięte bądź obrócone w losowy sposób. Tryb miękki przetasuje schody, unikając kolizji. Tryb siłowy spowoduje duże zniszczenia.",
@@ -593,7 +593,7 @@ module.spells.descriptions = {
 	["uppass"] = "To zaklęcie umiejscowi schody w formie spiralnej. Można je używać tylko na zewnętrznych platformach i pozostaną w grze przez minutę.",
 	["sidepass"] = "To zaklęcie umiejscowi schody w formie obejścia w wybranym, nieprzeklętym kierunku. Obejście pozostanie w grze przez minutę.",
 	["drop"] = "To zaklęcie pozbędzie się skradzionych schodów za darmo. Musisz jednak znaleźć wolny, nieprzeklęty przedział. Porzucone schody będą płaskie.",
-	
+
 	["heist"] = timed .. "Pozwala na użycie zaklęcia Umiejscowij Schody nieograniczoną liczbę razy przez minutę. W przeciwieństwie do zwykłego zaklęcia, uprzednia kradzież nie jest wymagana." .. string.format(timedExtra,RankData.THIEF[7].name,"graczy THIEF",RankData.THIEF[3].name),
 	["thiefrigevent"] = rig .. "THIEF. Ustawka THIEF, po aktywacji, ukradnie 1 Mana aktywującemu graczowi i doda tę Manę do twojego zasobnika. Nie dostaniesz Many jak już masz maksimum Many, albo jak zmieniłeś(aś) klasę.",
 	["thiefevent"] = event .. "Płaskie Schody.",
@@ -609,7 +609,7 @@ module.spells.descriptions = {
 	["cancelsplit"] = "To zaklęcie usunie wrota ze schodów. Uzyskaj rangę DISCIPLE aby móc również usuwać wrota platform. Ranga SCHOLAR pozwoli na używanie tego zaklęcia za darmo.",
 	["splitrandom"] = "To zaklęcie połączy wrotami schody z innymi schodami w losowym przedziale, na tym samym poziomie. Jeśli nie ma tam schodów, zostaną one stworzone. Uzyskaj rangę PRODIGY aby nadpisywać istniejące połączenia. Ranga ILLUMINATI pozwoli na ignorowanie poziomych połączeń.",
 	["splitforward"] = "To zaklęcie połączy wrotami platformę z inną platformą w wybranym kierunku. Uzyskaj rangę DISCIPLE aby móc usuwać połączenia platform. Nieprzeklęte Schody na drodze nie zablokują zaklęcia. Uzyskaj rangę ILLUMINATI, aby móc ignorować wrota platform.",
-	
+
 	["splitter"] = timed .. "Pozwala na użycie zaklęcia Wrota Platform nieograniczoną ilość razy przez minutę." .. string.format(timedExtra,RankData.ARCHON[7].name,"graczy ARCHON",RankData.ARCHON[3].name), 
 	["archonrigevent"] = rig .. "ARCHON. Ustawka ARCHON, po aktywacji, przeteloportuje gracza na drugi koniec schodów (przez blokujące schody), z wyjątkiem schodów z klątwą.",
 	["archonevent"] = event .. "Losowe Wrota.",
@@ -625,7 +625,7 @@ module.spells.descriptions = {
 	["spin"] = "To zaklęcie obróci schody o 180 stopni. Uzyskaj rangę NOMAD, aby móc obracać dowolne, nieprzeklęte schody.",
 	["outdrift"] = "To zaklęcie zdryfuje schody w losowym kierunku i w losowej orientacji. Uzyskaj rangę NOMAD aby móc zdryfować już zdryfowane schody.",
 	["driftabove"] = "To zaklęcie zdryfuje powyższe schody w taki sposób, abyś mógł/mogła przejść pod nimi i wspiąć się po nich w razie potrzeby.",
-	
+
 	["riser"] = timed .. "Pozwala na użycie zaklęcia Winda nieograniczoną ilość razy przez minutę. Możesz również dopalać windy tym zaklęciem, jeśli masz odpowiednią rangę." .. string.format(timedExtra,RankData.DRIFTER[7].name,"graczy DRIFTER",RankData.DRIFTER[3].name), 
 	["drifterrigevent"] = rig .. "DRIFTER. Ustawka DRIFTER, po aktywacji, obróci schody o 180 stopni. Uzyskaj rangę VOYAGER, aby mieć możliwość uniknięcia aktywacji.",
 	["drifterevent"] = event .. "Losowy Dryf.",
@@ -634,7 +634,7 @@ module.spells.descriptions = {
 	["drifterrefill"] = overload,
 	["drifterunion"] = union,
 
-	
+
 	--HERETIC
 	["createcursed"] = "To zaklęcie stworzy przeklęte schody w wybranym kierunku. Przeciwległe schody, jeśli istnieją, zostaną zniszczone. Uzyskaj rangę BANISHED, aby móc również demolować przeciwległe przeklęte schody.",
 	["curse"] = "To zaklęcie przeklnie lub usunie przeklnięcie, w zależności od tego czy schody są już przeklęte.",
@@ -642,7 +642,7 @@ module.spells.descriptions = {
 	["curseinter"] = "Dzięki temu zaklęciu przeskoczysz do platformy w wybranym kierunku, pod warunkiem, że nie ma schodów w drodze. W przedziale powstanie klątwa, więc kolejni gracze nie będą w stanie go użyć. Uzyskaj rangę INFIDEL, aby móc przeskoczyć przez przeklęty przedział, usuwając jednocześnie klątwę.",
 	["autodown"] = "Użyj tego zaklęcia, aby utworzyć i podnieść specjalną, lustrzaną sekcję dolnej części schodów. Tylko gracze HERETIC i gracze w trybie Unii z Duchem mogą chodzić po takiej sekcji.",
 	["autoup"] = "Użyj tego zaklęcia, aby utworzyć specjalną, lustrzaną sekcję górnej części przeciwległych schodów, która opadnie i da Ci do nich dostęp. Tylko gracze HERETIC i gracze w trybie Unii z Duchem mogą chodzić po takiej sekcji. Możesz również użyć tego zaklęcia na schodach w celach sabotażowych.",
-	
+
 	["malediction"] = timed .. "Pozwala na użycie zaklęcia Wywołaj nieograniczoną ilość razy przez minutę. Uzyskaj rangę BANISHED, aby móc również demolować przeciwległe przeklęte schody." .. string.format(timedExtra,RankData.HERETIC[7].name,"graczy HERETIC",RankData.HERETIC[3].name), 
 	["hereticrigevent"] = rig .. "HERETIC. Ustawka HERETIC, po aktywacji, opęta gracza. Opętany gracz nie może skakać i używać zaklęć do czasu odnalezienia Many. Uzyskaj rangę UNBELIEVER, aby uodpornić się na tą ustawkę. Uzyskaj rangę EXILED, aby uzyskać 1 Mana, za każdym razem gdy ktoś zostanie opętany.",
 	["hereticevent"] = event .. "Losowa Schizma.",
@@ -723,7 +723,7 @@ module.spells.descriptions = {
 	["cork"] = "To było zaklęcie klasy GREMLIN, zanim zostało odrzucone. Zamieni ono schody w korkociąg. Możesz wybrać kierunek obrotu, podczas użycia tego zaklęcia. Stara ranga DEAMON, pozwalająca zatrzymać korkociąg, nie jest już aktywna.",
 	["chamdrawabove"] = "To było zaklęcie klasy HERETIC, zanim zostało odrzucone. Zamieni powyższe schody w most zwodzony, pozwalając Ci przejść. Wejście jest niemożliwe, chyba że ktoś aktywuje most z góry. Stara ranga UNBELIEVER nie jest już aktywna i nie jest możliwe otwarcie mostu z dołu.",
 	["warp"] = "To było zaklęcie klasy WICKED, zanim zostało odrzucone. Zagnie schody spowrotem do platformy.",
-	
+
 	["chameleonrigevent"] = rig .. "CHAMELEON. Ustawka CHAMELEON, po aktywacji, wybierze losowy efekt ze wszystkich innych ustawek.",
 	["chameleonmode"] =  string.format(mode,"CHAMELEON","Ustawka CHAMELEON","losowe zaklęcie z innych trybów"),
 	["chameleonrefill"] = overload,
@@ -749,187 +749,180 @@ module.spells.descriptions = {
 
 }
 local CommonPerksInsertALignment = {
-	[1] = "This is Your starter %s rank.",
-	[2] = "You will get bonus Mana when drones are in %s mode.",
+	[1] = "To jest podstawowa ranga %s.",
+	[2] = "Będziesz dostawać ekstra Mana, gdy Drony są w trybie %s.",
 }
 local CommonPerksInsertTimedSpell = {
-	[3] = "If someone casts a %s spell, your Mana will be refilled.",
-	[7] = "Your %s spell will last 50%% longer (90s).",
+	[3] = "Jeśli ktoś rzuci zaklęcie %s, twoja Mana zostanie zregenerowana.",
+	[7] = "Twoje zaklęcie %s, będzie trwać 50%% dłużej (90 sekund).",
 }
-
-
 
 module.gui.ranks = {
 
-	["title"] = "YOUR RANK",
+	["title"] = "TWOJA RANGA",
 
 	--none
 
-	["none_1"] = "You have not chosen an alignment!",
-	["none_2"] = "To cast spells, you MUST pick an alignment!",
+	["none_1"] = "Nie wybrałeś klasy!",
+	["none_2"] = "Aby rzucać zaklęcia, musisz wybrać klasę!",
 
 	--NEW
-	["possessed_1"] = "You have been Possessed!",
-	["possessed_3"] = "As Possessed, you cannot use spells, your rank perks are inactive and you cannot jump.",
+	["possessed_1"] = "Zostałeś(aś) zaczarowany(a) Opętaniem!",
+	["possessed_3"] = "Opętanie powoduje, że nie możesz rzucać zaklęć ani skakać, a Twoje umiejętności są nieaktywne.",
 
-	["hypnotised_1"] = "You have been Hypnotised!",
-	["hypnotised_3"] = "As Hypnotised, your controls are reversed!",
+	["hypnotised_1"] = "Zostałeś(aś) zaczarowany(a) Hipnozą!",
+	["hypnotised_3"] = "Hipnoza powoduje, że Twoje sterowanie jest odwrócone!",
 
-	["reflected_1"] = "You have been Reflected!",
-	["reflected_3"] = "As Reflected, you control yourself from your ghost perspective!",
+	["reflected_1"] = "Zostałeś(aś) zaczarowany(a) Odbiciem!",
+	["reflected_3"] = "Odbicie powoduje, że musisz kontrolować Swoją postać z perspektywy Ducha!",
 
-	["findmana"] = "Find Mana or Patron Rig to break free.",
-	["permanent"] = "Permanent mode - Complete climb or visit sanctuary to de-morph.",
+	["findmana"] = "Znajdź Mana, albo Ustawkę Patron, aby się wyzwolić z zaczarowania.",
+	["permanent"] = "Tryb Trwały - Ukończ wspinaczkę, albo odwieź sanktuarium aby się wyzwolić z zaczarowania.",
 
-	["architect_1"] = "You are now an Architect!",
-	["architect_2"] = "Architects cannot acquire any ranks.",
-	["architect_3"] = "Roam the tower to wreak havoc!",
-
-	["tutorial_1"] = "You are in the tutorial!",
-	["tutorial_2"] = "Collect Mana and use spells to climb the tower.",
-	["tutorial_3"] = "Make sure to catch the White Orb at the top!",
-	--END NEW
+	["architect_1"] = "Teraz jesteś Architektem!",
+	["architect_2"] = "Architekci nie mogą zdobywać rang.",
+	["architect_3"] = "Krąż wokół wieży, aby powodować chaos!",
 
 	--shared
-	["higher"] = "HIGHER RANK ACQUIRED",
-	["current"] = "YOUR CURRENT RANK",
-	["lower"] = "RANK NOT ACQUIRED",
+	["higher"] = "WYŻSZA RANGA ZDOBTA",
+	["current"] = "TWOJA AKTUALNA RANGA",
+	["lower"] = "RANGA JESCZE NIE ZDOBYTA",
 
-	["more"] = "You need %d more climbs as %s to obtain this rank.",
-	["done"] = "You already own a higher rank. All lower rank effects add up to the current rank.",
-	["max"] = "This is the maximum rank. You have made %d climbs as %s.",
-	["next"] = "Click on the right arrow to check requirements for the next rank.",
+	["more"] = "Potrzebujesz jeszcze %d wejść jako %s, aby zdobyć tę rangę.",
+	["done"] = "Masz już wyższą rangę. Efekty niższych rang pozostają aktywne.",
+	["max"] = "To jest ostatnia ranga. Zdobyłeś(aś) %d wejść jako %s.",
+	["next"] = "Kliknij na strzałkę po prawej stronie, aby sprawdzić wymagania dla następnej rangi.",
 
 	["PATRON"] = {
-		[4] = "You can now create links in any uncursed direction.",
-		[5] = "You can now rebuild any uncursed stairs.",
-		[6] = "The cost of the Call the Orb spell is reduced to 2 Mana.",
-		[8] = "If you are out of Mana, jump on a platform to be blessed with 1 Mana.",
-		[9] = "Called Orb will travel twice as fast.",
+		[4] = "Możesz teraz tworzyć mosty w dowolnym kierunku.",
+		[5] = "Możesz teraz odbudować dowolne nieprzeklęte schody.",
+		[6] = "Koszt zaklęcia Przywołanie Kuli wynosi teraz 2 Mana.",
+		[8] = "Jeśli skończyła Ci się Mana, możesz teraz podskoczyć na platformie, aby uzyskać 1 Mana.",
+		[9] = "Przywołana Kula, będzie się zbliżać dwa razy szybciej.",
 	}, 
 	["JOKER"] = { 
-		[4] = "Disco stairs have no effect on you.",
-		[5] = "You can now see all invisible stairs. You have the option to not reveal them.",
-		[6] = "You can now detect platform traps and fake stairs.",
-		[8] = "You can now walk on fake stairs and traps.", 
-		[9] = "You will get bonus Mana when someone triggers any prank. (1 mana per player pranked)",
+		[4] = "Schody dyskotekowe nie będą mieć na Ciebie efektu.",
+		[5] = "Jesteś w stanie zobaczyć wszystkie niewidzialne schody. Masz również opcję, aby ich nie przywracać.",
+		[6] = "Jesteś w stanie rozpoznać pułapki i oszukane schody.",
+		[8] = "Możesz teraz spacerować po oszukanych schodach.", 
+		[9] = "Dostaniesz 1 Mana za każdym razem, gdy ktoś wpadnie w pułapkę lub wejdzie na oszukane schody.",
 	},
 	["WICKED"] = {
-		[4] = "You can now walk on obbies as if they were normal stairs.",
-		[5] = "The Destroy Below spell is now free.",
-		[6] = "You will get 1 bonus Mana from destroying any special stairs.",
-		[8] = "You have the option to avoid triggering any Wicked Rigs.",
-		[9] = "You can now destroy cursed stairs.",
+		[4] = "Możesz chodzić po schodach obby, jakby były normalne.",
+		[5] = "Zaklęcie Zniszcz Schody jest teraz darmowe.",
+		[6] = "Dostaniesz 1 Mana za każdym razem gdy zniszczysz specjalne schody.",
+		[8] = "Masz teraz opcję aby unikać aktywacji schodów typu Ustawka WICKED.",
+		[9] = "Możesz teraz niszczyć przeklęte schody.",
 	},
 	["SPECTRE"] = { 
-		[4] = "You will get an extra 1 Mana when you collect crystals with Your Ghost.", 
-		[5] = "Your GHOSTIFY spell is now free.",
-		[6] = "You can now touch the orb at the top with your ghost to finish a climb.",
-		[8] = "You have the option to avoid triggering any Spectre Rigs.", 
-		[9] = "You can now walk on ghosted stairs.",
+		[4] = "Dostaniesz 1 Mana extra, gdy zbierzesz Mana za pomocą Ducha.", 
+		[5] = "Zaklęcie Sublimacja jest teraz darmowe.",
+		[6] = "Możesz ukończyć wspinaczkę dotykając Kuli Końcowej za pomocą Ducha.",
+		[8] = "Masz teraz opcję aby unikać aktywacji schodów typu Ustawka SPECTRE.", 
+		[9] = "Możesz teraz chodzić po Duchowych Schodach.",
 	},
 	["KEEPER"] = {
-		[4] = "The Move Random spell and Keeper Rigs that you trigger will never cause the stairs to go down.",
-		[5] = "You can now move any un-cursed stairs.",
-		[6] = "Your Restore spell is now free.", 
-		[8] = "You have the option to avoid triggering any Keeper Rigs.",
-		[9] = "You can now restore cursed stairs and cursed intersections.",
+		[4] = "Losowe zaklęcia KEEPER i Ustawki KEEPER, które sam aktywujesz, nigdy nie spowodują ruchu w dół.",
+		[5] = "Możesz teraz przesuwać dowolne nieprzeklęte schody.",
+		[6] = "Zaklęcie Napraw jest teraz darmowe.", 
+		[8] = "Masz teraz opcję, aby unikać aktywacji schodów typu Ustawka KEEPER.",
+		[9] = "Możesz teraz naprawiać przeklęte schody i usuwać klątwy z przedziałów.",
 	},
 	["HACKER"] = { 
-		[4] = "You have the option to be immune to Escalators.",
-		[5] = "Your Dash spell is now 50% faster.",
-		[6] = "Your Blink spell is now 50% faster.", 
-		[8] = "You have the option to avoid triggering any Hacker Rigs. (merges with Escalator switch)",
-		[9] = "If there is at least one free intersection, casting Glitch on the top level will create stairs leading to the orb.", 
+		[4] = "Masz teraz opcję, aby uodpornić się na Ruchome Schody.",
+		[5] = "Zaklęcie Przeskocz będzie o 50% szybsze.",
+		[6] = "Zaklęcie Przeniknij będzie o 50% szybsze.", 
+		[8] = "Masz opcję, aby unikać aktywacji schodów typu Ustawka HACKER. (przełącznik wspólny z odpornością na Ruchome Schody)",
+		[9] = "Jeśli w pobliżu Kuli Końcowej są wolne przedziały, zaklęcie Usterka zmaterializuje schody w jednym z nich.", 
 	},
 	["THIEF"] = {
-		[4] = "You can now cast Place Stairs on any normal or rigged stairs as well as platforms.",
-		[5] = "You can now keep 2 stolen stairs at the same time.",
-		[6] = "You can now steal any un-cursed stairs.",
-		[8] = "If you are out of Mana, jump on a platform to get 1 Mana from your stash.", 
-		[9] = "You can now keep 3 stolen stairs at the same time.",
+		[4] = "Możesz teraz używać zaklęcia Umiejscowij na schodach.",
+		[5] = "Możesz teraz skraść dwa zestawy schodów jednocześnie.",
+		[6] = "Możesz teraz skraść dowolne nieprzeklęte schody.",
+		[8] = "Jeśli skończyła Ci się Mana, możesz teraz podskoczyć na platformie, aby uzyskać 1 Mana.", 
+		[9] = "Możesz teraz skraść trzy zestawy schodów jednocześnie.",
 	},
 	["ARCHON"] = {
-		[4] = "You can now cast the Destroy Gate spell on platforms, to remove Platform Gates.",
-		[5] = "Your Destroy Gate spell is now free.",
-		[6] = "Gates will never teleport you down.",
-		[8] = "You can now cast Gate spells on stairs with Gates already on them.",
-		[9] = "You can choose to avoid teleportation on all but upward Gates.",
+		[4] = "Możesz teraz użyć zaklęcia Usuń Wrota na platformach.",
+		[5] = "Zaklęcie Usuń Wrota jest teraz darmowe.",
+		[6] = "Wrota nigdy nie przeniosą Cię w dół.",
+		[8] = "Możesz teraz tworzyć Wrota na już połączonych schodach.",
+		[9] = "Masz teraz opcję, aby uniknać przeniesień w innych kierunkach niż góra.",
 	},
 	["DRIFTER"] = {
-		[4] = "Your upward platform drifts will appear and move 50% faster.",
-		[5] = "You can now spin any uncursed stairs and drift already drifted stairs.",
-		[6] = "You can now boost Elevators with both Riser and Elevator spells. Vagabond perk does not apply to boosted Elevators.",
-		[8] = "You have the option to avoid triggering any Drifter Rigs.",
-		[9] = "You can now boost Elevators twice, with both Riser and Elevator spells. Vagabond perk does not apply to boosted Elevators.",
+		[4] = "Tworzenie i poruszanie się Wind, będzie szybsze o 50%.",
+		[5] = "Możesz teraz obracać dowolnymi nieprzeklętymi schodami i dryfować już zdryfowanymi schodami.",
+		[6] = "Możesz teraz dopalić Windy zaklęciami 'Winda' i 'Uniesienie'. Ranka VAGABOND nie dotyczy dopalonych Wind.",
+		[8] = "Masz teraz opcję, aby unikać aktywacji schodów typu Ustawka DRIFTER.",
+		[9] = "Możesz teraz dwukrotnie dopalić Windy zaklęciami 'Winda' i 'Uniesienie'. Ranka VAGABOND nie dotyczy dopalonych Wind.",
 	},
 	["HERETIC"] = {
-		[4] = "When out of Mana, you can touch cursed stairs to uncurse them and get one Mana.",
-		[5] = "You are now immune to being possessed.",
-		[6] = "You can now cast the Flicker spell on a cursed intersection.",
-		[8] = "Your Create Cursed Stairs and Malediction spells can now destroy blocking cursed stairs.",
-		[9] = "You will get 1 extra Mana everytime someone is possessed.",
+		[4] = "Jeśli skończyła Ci się Mana, dotknij przeklęte schody aby je odczarować i odzyskać 1 Mana.",
+		[5] = "Jesteś teraz niewrażliwy na schody typu Ustawka HERETIC.",
+		[6] = "Możesz teraz użyć zaklęcia 'Mroczny Skok' na przeklętych przedziałach.",
+		[8] = "Zaklęcie Wywołaj i Wywoływacz są teraz w stanie usunąć przeciwległe przeklęte schody.",
+		[9] = "Dostaniesz 1 Mana za każdym razem, gdy ktoś zostanie opętany.",
 	},
 	["SPLICER"] = {
-		[4] = "You can now restore disconnected stairs from platform.",
-		[5] = "Your Restore Twist spell is now free.",
-		[6] = "You have the option to avoid below Splicer Rigs.",
-		[8] = "You can now splice already spliced stairs.",
-		[9] = "You will get 1 Mana everytime you restore a Splice.",
+		[4] = "Możesz teraz wyprostowywać schody niepołączone z platformą.",
+		[5] = "Możesz teraz prostować schody za darmo.",
+		[6] = "Masz teraz opcję, aby unikać aktywacji schodów typu Ustawka SPLICER.",
+		[8] = "Możesz teraz łączyć już połączone schody.",
+		[9] = "Odzyskasz teraz 1 Mana za każdym razem jak wyprostujesz schody.",
 	},
 	["REAVER"] = {
-		[4] = "You can now use your Merge spell to unmerge.",
-		[5] = "Your floor mirrors will last 50% longer. (15s big, 9s small)",
-		[6] = "You are now immune to Reaver Rigs.",
-		[8] = "Using merge spell will also affect nearby players.",
-		[9] = "You get a speed boost (25%) when walking on floor mirrors.",
+		[4] = "Możesz teraz użyć zaklęcia Połącz z Duchem w odwrotnym celu.",
+		[5] = "Twoje Poziome Lustra będą trwać 50% dłużej. (15 sekund wielkie, 9 sekund małe)",
+		[6] = "Jesteś teraz niewrażliwy na schody typu Ustawka REAVER.",
+		[8] = "Użycie zaklęcia Połącz z Duchem wywoła ten sam efekt u pobliskich graczy.",
+		[9] = "Dostaniesz bonus prędkości (25%), poruszając się po poziomych lustrach.",
 	},
 	["NECROMANCER"] = {
-		[4] = "Create Dual Stairs will ignore cursed intersections and stairs on ghost's platform.",
-		[5] = "If you use a Revival Point on the top floor, it will bring the orb to where the point is placed.",
-		[6] = "Copy Platform spell will remove curses if it needs to.",
-		[8] = "You can demolish crossing cursed stairs, while casting Dual Stairs.",
-		[9] = "Regenerate restores 10 mana instead of 6, and will restore 5 mana to those nearby your ghost.",
+		[4] = "Zaklęcia Stwórz Podwójne i Dwoistość ignorują klątwy na drodze Twojego Ducha.",
+		[5] = "Jeśli użyjesz zaklęcia Punkt Przywracania na ostatnim poziomie, Kula Końcowa zostanie przywołana do tego punktu.",
+		[6] = "Zaklęcie Skopiowania Platformy Ducha usunie klątwy, jeśli będzie musiało.",
+		[8] = "Używając zaklęcia Stwórz Podwójne i Dwoistość, możesz unicestwić przeciwległe przeklęte schody.",
+		[9] = "Zaklęcie Odzyskaj Manę, przywróci Ci 10 punktów zamiast 6 i 5 punktów zamaist 3 dla graczy blisko Twojego Ducha.",
 	},
 	["GREMLIN"] = {
-		[4] = "You can now see all Gremlin Traps.",
-		[5] = "You can now jump on platform to call all adjacent Trams.",
-		[6] = "You are now immune to Gremlin Rigs.",
-		[8] = "You are now immune to Gremlin Traps.",
-		[9] = "You can now jump on platforms to call and restore all adjacent Crazy Stairs.",
+		[4] = "Możesz teraz wykryć wszystkie Schody-Pułapki.",
+		[5] = "Podskocz na platformie, aby przywołać pobliskie Schody Tramwajowe.",
+		[6] = "Jesteś teraz niewrażliwy na schody typu Ustawka GREMLIN.",
+		[8] = "Jesteś teraz niewrażliwy na Schody-Pułapki.",
+		[9] = "Podskocz na platformie, aby przywołać i naprawić pobliskie Szalone Schody.",
 	},
 	["MUGGLE"] = { 
-		[2] = "Your jump cooldown is reduced by 0.125s.",
-		[3] = "Your jump cooldown is reduced by 0.25s.",
-		[4] = "Your jump cooldown is reduced by 0.375s.",
-		[5] = "Your jump cooldown is reduced by 0.5s.",
-		[6] = "Your walkspeed is increased by 10%.",
-		[7] = "Your walkspeed is increased by 20%.",
-		[8] = "Your walkspeed is increased by 30%.",
-		[9] = "Your jump power is increased by 20%.",
+		[2] = "Twoja pauza na skoki jest teraz krótsza o 0.125sek.",
+		[3] = "Twoja pauza na skoki jest teraz krótsza o 0.25sek.",
+		[4] = "Twoja pauza na skoki jest teraz krótsza o 0.375sek.",
+		[5] = "Twoja pauza na skoki jest teraz krótsza o 0.5sek.",
+		[6] = "Twója prędkość poruszania się jest teraz szybsza o 10%.",
+		[7] = "Twója prędkość poruszania się jest teraz szybsza o 20%.",
+		[8] = "Twója prędkość poruszania się jest teraz szybsza o 30%.",
+		[9] = "Twoja wysokość podskoku jest teraz zwiększona o 20%.",
 	},
 	["NONE"] = {
-		[1] = "None cannot acquire any ranks. Jump on a morph in the middle of the map to change your alignment.",
-		[2] = "I am serious, NONE does not have any rank perks.",
-		[3] = "You are just wasting your time, you could at least rank up MUGGLE instead.",
-		[4] = "MUGGLE gets walkspeed boosts, you know? None does not get anything.",
-		[5] = "If you think there is a secret rank perk at the end, you must really underestimate my laziness.",
-		[6] = "Maybe you just like to torture yourself?",
-		[7] = "People at discord are lying, there is no secret perk at 50 climbs.",
-		[8] = "This is your final warning, stop before a total disappointment.",
-		[9] = "Your persistence is admirable. You get a total toggleable immunity to special stairs and an ability to pass through blocking stairs.",
+		[1] = "NONE nie może zdobywać rang. Podskocz na kolorowych polach transformacji pośrodku mapy, aby zmienić klasę.",
+		[2] = "Mówię poważnie, NONE nie ma żadnych bonusów rang.",
+		[3] = "Tracisz tylko Swój czas. Mógłbyś(aś) przynajmniej ulepszyć MUGGLE.",
+		[4] = "MUGGLE ma bonusy skoku i prędkości, wiesz? NONE nie ma niczego.",
+		[5] = "Jeśli naprawdę myślisz, że jest jakiś bonus na końcu, to strasznie nie doceniasz mojego lenistwa.",
+		[6] = "A może po prostu lubisz się torturować?",
+		[7] = "Gracze na serwerze Discorda kłamią. Nie ma żadnego specjalnego ulepszenia po 50 wejściach.",
+		[8] = "Ostatnie ostrzeżenie! Odpuść przed bardzo poważnym zawodem.",
+		[9] = "Twój upór jest godny podziwu. Masz teraz opcję całkowitej ochrony przed efektami schodów i możliwość przenikania przez nie.",
 	},
 
 	["CHAMELEON"] = { 
-		[1] = "This is your starter CHAMELEON rank. Other alignment rank bonuses still apply.",
-		[2] = "EXCEPTION! You will ONLY get bonus Mana when drones are in CHAMELEON mode.",
-		[3] = "Alignment change animation is much faster now.",
-		[4] = "Your hands will now glow pink when casting, disguising your motives.",
-		[5] = "Fake Stairs and Create Stairs spells will both have a purple glow.",
-		[6] = "You can now cast 4 spells which were rejected during development.",
-		[7] = "You can now cast 2 more spells which were rejected during development.",
-		[8] = "Changing alignments doesn't have a morph animation anymore, making switching alignments seamless and private. Can be turned off in options.",
-		[9] = "You can now cast the Mystery Rig spell with multi-tokens.",
+		[1] = "To jest Twoja podstawowa ranga CHAMELEON. Bonusy wybranej klasy są nadal aktywne.",
+		[2] = "WYJĄTEK! Będziesz dostawać ekstra Mana, TYLKO wtedy gdy drony będą w trybie CHAMELEON.",
+		[3] = "Zmiana klasy jest teraz dużo szybsza.",
+		[4] = "Twoje dłonie zabłysną na purpurowo podczas rzucania zaklęć, ukrywając Twoje motywy.",
+		[5] = "Zaklęcia Stwórz i Stwórz Oszukane będą miały taki sam purpurowy efekt.",
+		[6] = "Masz teraz dostęp do 4 zaklęć, odrzuconych podczas tworzenia gry.",
+		[7] = "Masz teraz dostęp do kolejnych 2 zaklęć odrzuconych podczas tworzenia gry.",
+		[8] = "Zmiana klasy jest teraz natychmiastowa. Możesz też całkiem wyłączyć animację w opcjach, ukrywając zmiany klasy przed innymi graczami.",
+		[9] = "Możesz teraz rzucać zaklęcie Ustawka CHAMELEON. (Wymaga Multi Żetonów)",
 	},
 
 
@@ -938,16 +931,16 @@ module.gui.ranks = {
 
 module.gui.multitokens = {
 
-	["info"] = "You need 3 tokens to unlock a spell.",
+	["info"] = "Potrzebujesz 3 żetony, aby odblokować zaklęcie.",
 
 }
 
 module.gui.feedback = {
 
-	["title"] = "SEND FEEDBACK",
-	["prompt"] = "Click here to send a message to the developers! (minimum of 20 characters. We know who you are so please - no spam.)",
-	["send"] = "SEND",
-	["locked"] = "LOCKED",
+	["title"] = "WYŚlIJ OPINIE",
+	["prompt"] = "Kliknij tutaj aby wysłać opinię dla twórców gry! (minimum 20 liter, barczo prosimy — bez spamu)",
+	["send"] = "WYŚLIJ",
+	["locked"] = "BLOKADA",
 
 }
 
@@ -955,29 +948,27 @@ module.gui.settings = {
 
 	--NEW
 
-	["Gameplay"] = "GAMEPLAY SETTINGS",
-	["Interface"] = "INTERFACE SETTINGS",
+	["Gameplay"] = "USTAWIENIA GRY",
+	["Interface"] = "USTAWIENIA INTERFEJSU",
 
-	["Billboard"] = "Show Your own avatar billboard",
-	["Rank"] = "Show Your Overall Rank in the avatar billboard",
-	["Morph"] = "Show the morph animation when using Chameleon ranked up to Deceiver or higher",
-	["ManaLimit"] = "Reduce Your own Mana capacity for an extra challenge",
+	["Billboard"] = "Pokazuj własny bilbord",
+	["Rank"] = "Pokazuj ogólną rangę na bilbordzie",
+	["Morph"] = "Pokazuj animację zmiany dla klas DECEIVER i USURPER",
+	["ManaLimit"] = "Zmiejsz wielkość zasobnika Many, dla dodatkowej przeszkody",
 
-	["KChoices"] = "Show direction selection for Keeper, when using move spells",
-	["HChoices"] = "Show direction selection for Hacker, when using the escalator spell",
-	["AChoices"] = "Show direction selection for Archon, when using gate spells",
-	["SChoices"] = "Show direction selection for Splicer, when using splice spells",
-	["GChoices"] = "Show direction selection for Gremlin, when using the revolve platform spell and the crazy stairs spell",
-	--new
-	["CChoices"] = "Show direction selection for Chameleon, when using the One-Way Stairs spell and the corkscrew stairs spell",
-	--endnew
+	["KChoices"] = "Pokazuj okno wyboru kierunku zaklęć dla klasy KEEPER",
+	["HChoices"] = "Pokazuj okno wyboru kierunku zaklęć dla klasy HACKER",
+	["AChoices"] = "Pokazuj okno wyboru kierunku zaklęć dla klasy ARCHON",
+	["SChoices"] = "Pokazuj okno wyboru kierunku zaklęć dla klasy SPLICER",
+	["GChoices"] = "Pokazuj okno wyboru kierunku zaklęć dla klasy GREMLIN",
+	["CChoices"] = "Pokazuj okno wyboru kierunku zaklęć dla klasy CHAMELEON",
 
 
-	["List"] = "Show animated playerlist rather than standard Roblox Leaderboard",
-	["SwitchBack"] = "Auto switch back to basic spells after an executed ultimate spell",
-	["SafeCancel"] = "Show confirmation window when cancelling a timed ultimate spell",
-	["Multi"] = "Show Multi Token window selection after the climb, when you still have unspent MultiTokens",
-	["UISize"] = "Adjust the maximum width of the User Interface (%)"
+	["List"] = "Pokaż animowaną listę graczy, zamiast tradycjnej listy Roblox",
+	["SwitchBack"] = "Automatyczna zmiana na bazowe zaklęcia, po ukończonym specjalnym zaklęciu",
+	["SafeCancel"] = "Pokazuj okno potwierdzające anulowanie czasowego zaklęcia",
+	["Multi"] = "Pokazuj okno multi żetonów po zakończonej wspinaczce, jeśli takie posiadasz",
+	["UISize"] = "Zmień wielkość interfejsu użytkownika (w procentach - %)"
 	--END NEW
 
 }
@@ -986,151 +977,151 @@ module.gui.gameover = {}
 
 module.gui.gameover.results = {
 
-	["time"] = "TIME",
-	["cTime"] = "%s RECORD", --%s will be replaced by the used class
-	["cClimbs"]	= "%s CLIMBS", --%s will be replaced by the used class
-	["tokens"] = "%s TOKENS", --%s will be replaced by the used class
-	["multitokens"] = "MULTI TOKENS",
-	["rank"] = "CURRENT RANK",
-	["role"] = "OVERALL RANK",
+	["time"] = "CZAS WSPINACZKI",
+	["cTime"] = "REKORD %s", --%s will be replaced by the used class
+	["cClimbs"]	= "WEJŚCIA %s", --%s will be replaced by the used class
+	["tokens"] = "ŻETONY %s", --%s will be replaced by the used class
+	["multitokens"] = "MULTI ŻETONY",
+	["rank"] = "AKTUALNA RANGA",
+	["role"] = "OGÓLNA RANGA",
 }
 
 module.gui.gameover.messages = {
 
 	["PATRON"] = {
-		"HELP, PROTECT and CREATE",
-		"Those noobs need our help",
-		"There would be no hope without us Patrons",
-		"11 out of 10, on the scale of niceness",
-		"Sharing is caring",
-		"You can never have too many stairs",
-		"There is no I in Team, but there is definitely a Patron",
-		"You cannot have a staircase without stairs",
-		"Another job well done",
+		"POMAGAJ, CHROŃ i TWÓRZ",
+		"Trzeba pomóc nowym graczom",
+		"Bez nas patronów, nie ma nadziei",
+		"11 z 10 na skali przydatności",
+		"Dzieląc się dbasz o innych",
+		"Nigdy nie można mieć za dużo schodów",
+		"Nie ma 'JA' w drużynie, ale na pewno jest PATRON",
+		"Nie da się zrobić wieży bez schodów",
+		"Kolejna robobta dobrze wykonana",
 	},
 	["JOKER"] = {
-		"DECEIVE, CONFUSE and LAUGH",
-		"This staircase is a joke",
-		"Why so serious?",
+		"OSZUKUJ, GMATWAJ i ŚMIEJ SIĘ",
+		"Ta wieża to jakiś dowcip",
+		"Skąd ta powaga?",
 		"HA! HA! HA!",
-		"Relax and watch them fall",
-		"You mad bro?",
+		"Zrelaksuj się i patrz jak spadają",
+		"Co się dąsasz?",
 		"You know the rules and so do I",
-		"It would be boring without me",
-		"Fake stairs are real",
+		"Beze mnie było by nudno",
+		"Oszukane schody są prawdziwe",
 	},
 	["WICKED"] = {
-		"PREVENT, BLOCK and DESTROY",
-		"I'm not evil, there are just too many stairs",
-		"Those stairs got to go",
-		"Watch the world burn",
-		"This staircase looks better without stairs",
-		"I will destroy your mind, soul and body (and stairs)",
-		"1)Make an obby 2)Watch noobs struggle 3)Enjoy",
-		"All things die eventually",
-		"Clear your mind - but first clear the staircase",
+		"ZAPOBIEGAJ, BLOKUJ i NISZCZ",
+		"Nie jestem zły, tu jest po prostu za dużo schodów",
+		"Te schody muszą być usunięte",
+		"Patrz jak świat płonie",
+		"Ta wieża wygląda lepiej bez schodów",
+		"Zniszczę Twój umysł, duszę i ciało (no i schody)",
+		"1)Zrób obby 2)Patrz jak nooby się męczą 3)Delektuj się",
+		"Wszystko kiedyś zostanie unicestwione",
+		"Oczyść Swój umysł - ale najpierw oczyść schody",
 	},
 	["SPECTRE"] = {
-		"DISAPPEAR, HIDE and TELEPORT",
-		"Of course teleporting is safe",
-		"You can't catch me",
-		"The beauty of ghosted stairs is unparalleled",
-		"People falling? Why should I care?",
-		"You can solve all your problems with teleporting",
-		"Once you start teleporting, you will not be able to stop",
-		"At least I'm not teleporting stairs",
-		"Keep up you noobs!",
+		"ZNIKINIJ, UKRYJ SIĘ i TELEPORTUJ",
+		"Oczywiście że teleportacja jest bezpieczna",
+		"Nie zniewolisz mnie",
+		"Piękno sublimowanych schodów jest niedoceniane",
+		"Ludzie spadają? To nie mój problem.",
+		"W zasadzie wszystkie problemy można rozwiązać teleportacją",
+		"Jak raz zaczniesz się teleportować, to już nie przestaniesz",
+		"Przynajmniej nie teleportuję schodów",
+		"Nie ociągać się nooby!",
 	},
 	["MUGGLE"] = {
-		"WALK, JUMP and FALL",
-		"We did not have those fancy spells in alpha stage",
-		"I swear those Drones are rigged",
-		"There is always a path",
-		"Stairjumping is a talent",
-		"My secret? Stop and think",
-		"I don't believe in magic",
-		"Sometimes you need to wait for a drone - Like in real life",
-		"People use spells? Noobs!",
+		"WSPINAJ SIĘ, SKACZ i SPADAJ",
+		"Nie mieliśmy tych przereklamowanych zaklęć w wersji alfa",
+		"Przysięgam że drony robią sobie z nas żarty",
+		"Zawsze jest jakaś droga",
+		"Skoki dookoła schodów to sztuka",
+		"Mój sekret? Używam głowy",
+		"Nie wierzę w magię",
+		"Czasami trzeba poczekać na drona, jak w prawdziwym życiu",
+		"Ludzie używają zaklęć? Nooby!",
 	},
 	["CHAMELEON"] = {
-		"COPY, IMITATE and SURPRISE",
-		"I am too lazy to come up with my own spells",
-		"More variety = more fun",
-		"Teaming is slow - Morphing is fast",
-		"Ability to adjust is the basis of survival",
-		"I AM decisive, I just like to change my mind",
-		"You mastered a class? I mastered all the classes",
-		"One alignment only? Boring!",
-		"I like chaos",
+		"KOPIUJ, IMITUJ i ZASKAKUJ",
+		"Nie chce mi się wymyślać zaklęć",
+		"Więcej różnorodności - więcej zabawy",
+		"Praca zespołowa to przeżytek - zrób wszystko sam",
+		"Umiejętność dopasowania się to podstawa ewolucji",
+		"Oczywiście że jestem decyzyjny, po prostu lubię zmieniać zdanie",
+		"Opanowałeś klasę? Ja opanowałem wszystkie klasy",
+		"Tylko jedna klasa? Nudy!",
+		"Lubię chaos",
 	},
 	["KEEPER"] = {
-		"MOVE, ROTATE and CONTROL",
-		"Stop messing up my staircase!",
-		"Another mighty success for the Keepers",
-		"Mission complete!",
-		"I like order",
-		"Chaos tamed",
-		"I am the only true alignment",
-		"One day I will sort out this tower",
-		"Fixed stairs = happy stairs",
+		"PRZESUŃ, NAPRAW i KONTROLUJ",
+		"Przestańcie psuć moją wieżę!",
+		"Kolejny sukces dla frakcji KEEPER",
+		"Misja udana!",
+		"Lubię porządek",
+		"Chaos opanowany",
+		"Jestem jedyną słuszną klasą",
+		"Któregoś dnia ogarnę tę wieżę",
+		"Naprawione schody = szczęśliwe schody",
 	},
 	["THIEF"] = {
-		"\"BORROW\", USE and RETURN",
-		"It's called borrowing actually",
-		"Flat land is so beautiful",
-		"At least I do not steal platforms",
-		"Just do not walk on steal rigs, smh",
-		"Like did you see me steal anything?",
-		"I am like Robin Hood - Steal from the rich and give to myself",
-		"It's not like anyone would notice one staircase missing",
-		"Stairs redistribution prevents anarchy",
+		"POŻYCZ, UŻYJ i ZWRÓĆ",
+		"Tak naprawdę to ja tylko pożyczam",
+		"Płaska kraina jest przepiękna",
+		"Przynajmniej nie kradnę platform",
+		"Po prostu nie wchodźcie na Ustawkę THIEF, jaki problem?",
+		"A czy widzieliście że coś kradnę?",
+		"Jestem jak Janosik - kradnę bogatym i daję sobie",
+		"Chyba nikt nie zauważy, że jednych schodów brakuje",
+		"Redystrybucja schodów sposobem na anarchię",
 	},
 	["HACKER"] = {
-		"EXPLOIT, GLITCH and BREAK",
-		"Fair play? There's no such thing",
-		"Wait! This staircase is not real... Are we living in a simulated Roblox experience?",
-		"01000011 01010010 01000001 01011010 01011001 00100000 01010011 01010100 01000001 01001001 01010010 01010011",
-		"Have you seen any rules posted anywhere here?",
-		"I'm cheating? Everybody here is",
-		"I mean few tweaks here and there - Hardly an exploit",
-		"Speed is all that matters",
-		"Escalators for life",
+		"DESZYFRUJ, USZKADZAJ I ŁAM",
+		"Uczciwa rozgrywka? Coś takiego nie istnieje.",
+		"Chwila! Ta wieża nie jest prawdziwa! Czy my żyjemy w symulowanej grze Roblox?",
+		"01010111 01001001 01010111 01000001 01010100 00100000 01010000 01001111 01001100 01010011 01001011 01000001",
+		"A widzieliście tutaj jakieś reguły?",
+		"Ja oszukuję? Wszyscy oszukują",
+		"W sumie to tylko małe zmiany i ulepszenia - ciężko to nazywać hakiem",
+		"Liczy się tylko prędkość",
+		"Ruchome schody na całe życie",
 	},
 	["HERETIC"] = {
-		"YOU SHALL NOT PASS",
-		"Banning black magic is like banning fun",
-		"Possess people. Keep the Overmind satiated",
-		"Death and decay",
-		"Dark ritual complete",
-		"We should not restrict ourselves",
-		"Get possessed",
-		"Choose the dark side - It's easier than Illumination",
-		"Why would I care if people get stranded?",
+		"NIE POZWOLĘ CI PRZEJŚĆ",
+		"Zabronić czarnej magii to jak zabronić zabawy",
+		"Opętuj ludzi. Overmind musi się pożywiać",
+		"Śmierć i rozkład",
+		"Mroczny rytuał ukończony",
+		"Nie powinniśmy się ograniczać",
+		"Bądź opętany",
+		"Przejdź na ciemną stronę - jest łatwiejsza",
+		"To nie mój problem że droga się blokuje.",
 	},
 	["ARCHON"] = {
-		"OPEN PORTAL, ???, PROFIT",
-		"I used to rule this staircase",
-		"Plan ahead to succeed",
-		"Study hard and you will succeed",
-		"Ability to gate stairs is an Art form",
-		"I can't using my Archon potar",
-		"The cake is a lie",
-		"There is a gate for every problem",
-		"Confused everyone!",
+		"OTWÓRZ PORTAL, ???, ZYSK",
+		"Kiedyś rządziliśmy tą wieżą",
+		"Planuj naprzód aby zwyciężyć",
+		"Ucz się pilne aby odnieść sukces",
+		"Umiejętność łączenia schodów jest sztuką",
+		"Daj się ponieść schodom",
+		"Tort to kłamstwo",
+		"Na każdy problem jest połączenie",
+		"Udało się wszystko pogmatwać",
 	},
 	["DRIFTER"] = {
-		"SURF, RIDE, and GLIDE",
-		"Who needs stairs anyway? We're in space!",
-		"Fly you fools!",
-		"Surf the Solar Wind",
-		"There is no down in space - Jump without worry",
-		"Drift everything - Jump to victory",
-		"Don't stop - Keep drifting",
-		"I love to ride platforms",
-		"Keep surfing",
+		"SERFUJ, OKIEŁZNUJ i SZYBUJ",
+		"Po co komu schody? Jesteśmy w kosmosie!",
+		"Lećcie głupcy!",
+		"Serfuj na słonecznym wietrze",
+		"Nie ma czegoś takiego jak dół w kosmosie",
+		"Zdryfuj wszystko i zacznij skakać",
+		"Nie zatrzymuj się - dryfuj",
+		"Kocham ruchome platformy",
+		"Nie przestawaj serfować",
 	},
 	["SPLICER"] = {
-		"TWIST, SPLICE and CONNECT",
+		"SKRĘĆ, SPLĄTAJ i POŁĄCZ",
 		"Never go in a straight line for too long",
 		"Splice up your life",
 		"Other people's mess is Splicer's order",
@@ -2233,7 +2224,7 @@ for class,_ in pairs(TowerData.RANKED_ALIGNMENTS) do
 
 		end
 		module.gui.ranks[class][rank] = string.format(desc,module.spells.names[spell])
-		
+
 
 	end
 
