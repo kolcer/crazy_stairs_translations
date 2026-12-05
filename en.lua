@@ -796,11 +796,6 @@ module.gui.ranks = {
 	["architect_2"] = "Architects cannot acquire any ranks.",
 	["architect_3"] = "Roam the tower to wreak havoc!",
 
-	["tutorial_1"] = "You are in the tutorial!",
-	["tutorial_2"] = "Collect Mana and use spells to climb the tower.",
-	["tutorial_3"] = "Make sure to catch the White Orb at the top!",
-	--END NEW
-
 	--shared
 	["higher"] = "HIGHER RANK ACQUIRED",
 	["current"] = "YOUR CURRENT RANK",
