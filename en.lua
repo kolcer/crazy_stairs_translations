@@ -170,6 +170,7 @@ module.gui.stats = {
 
 
 module.gui.questions = {
+	
 	["cancel"] = "Do you want to cancel this timed spell? Tokens will not be refunded.",
 	["tutorial"]= "Would you like to play the tutorial?",
 	["skip"] = "Would you like to skip the tutorial?",
@@ -183,8 +184,12 @@ module.gui.questions = {
 	["choose"] = "Choose a player to receive %s Game Pass", 
 	["confirm"] = "Do you want to gift %s Game Pass to %s?", --second %s is the chosen player
 	["received"] = "You have received %s Game Pass, courtesy of %s!",
-	
+	['gotit'] = "You have received %s game pass, courtesy of %s",
+	['given'] = "%s has received %s game pass!",
+
 	["notenough"] = "You need to complete at least %d climbs to be able to teleport to other towers.",
+	["failedjoin"] = "Failed to join the race.",
+	["noobteleport"] = "Complete the tutorial to be able to switch towers!",
 
 	["architect"] = "Architect",
 	["mana"] = "+10 Mana Storage",
@@ -1273,7 +1278,7 @@ module.static = {
 	["cla_10"] = "In the Normal Tower players are allowed to cast Ultimate Events and Rigs.",
 	["cla_11"] = "Unlike Basic Tower, all your Ultimate spells are unlocked. You may cast Events that affect the whole staicase, or Rigs that will enchant all stairs with your chosen alignment spell.",
 	["cla_12"] = "",
-	
+
 	["pro_1"] = "PRO TOWER",
 	["pro_2"] = "Even levels restrictions...",
 	["pro_3"] = "In the Pro Tower some platform spells cannot be cast on the even levels. Trap, Create Portal, Vertical Teleport, Spiral Staicase and Random Teleport can only be executed on odd levels.",
@@ -1411,7 +1416,7 @@ module.static = {
 	["studio_2"] = "OUR MOTTO:\nDESIGN\nIMPLEMENT\nAND\nTEST",
 	["studio_3"] = "PROS:\nAbility to Fly\nDoes not use Mana\nCONS:\nCost Robux\nCannot acquire climbs",
 	["studio_4"] = "'Now I rule this staircase!'\nour founder's quote",
-	
+
 	["not_available"] = "NOT AVAILABLE IN THE BASIC TOWER",
 	--END NEW
 
@@ -1696,115 +1701,160 @@ module.spells.tokencosts = {
 }
 
 module.serverfeedback = {
-
-	--failed spell (local)
+	
+	--failed spell selection (after click)
+	--client errors
+	["lockedspell"] = "This spell is locked!",
 	["nomana"] = "Not enough Mana!",
-	["notokens"] = "Not enough tokens!",
-	["coolwait"] = "You can't cast rigs and events now, please wait.",
+	["notokens"] = "Not enough Tokens!",
+	["notinbasic"] = "Events cannot be cast in the Basic Tower.",
+	["coolwait"] = "You can't cast rigs and events now, please wait.", --ultimate cooldown
 	["nomirror"] = "You need to be joined with ghost to walk on mirrors.",
-	--new
 	["noreflected"] = "This spell cannot be used when you are Reflected.",
+	["stashfull"] = "Your stairs stash is full.",
+	["stashempty"] = "You have to steal stairs before casting this spell.",
+	["regenused"] = "Regen already used during this climb.",
+	["notdefault"] = "Drones need to be back in default mode first. Please wait.",
+	["ultwait"] = "Another ultimate spell is in progress. Please wait.",
+	["oneoverload"] = "You can't have multiple Mana Overloads active.",
+	["nounion"] = "You can't use Ghost Union right now.", --when possessed, reflected or hypnotised
+	
+	--spell switcher fails
+	["nomuggle"] = "You thought there were secret ultimate spells for Muggle but there weren't.",
+	["nonone"] = "You thought there were secret ultimate spells for None but there weren't.",
+	["nounlocks"] = "Unlock all basic spells to access ultimate spells!",
+	
+	--trigger switch fails
 	["noflyarch"] = "You cannot fly as Architect when Possessed, Hypnotized or Reflected.",
 	["noflyarchperm"] = "You cannot fly as Architect when Possessed, Hypnotized or Reflected.",
 	["noblackhole"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
 	["noblackholeperm"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
-	--end new
-	["regenused"] = "Regen already used during this climb.",
 
-	--failed spell (server)
-	["unknown"] = "Unknown issue.", --this should not show for normal players, only exploiters
-	["lockedspell"] = "This spell is locked!",
+	--server errors (unlikely to show)
 	["possessed"] = "You can't use spells while possessed.",
-	["spelllock"] = "You cannot cast spells now",
-	["nothere"] = "You can't use this spell in the tutorial.",
 	["onlyracers"] = "Only racing players can cast spells.",
-	["cancelfirst"] = "You need to cancel current spell first...",
-	["stashfull"] = "Your stairs stash is full.",
-	["stashempty"] = "You have to steal stairs before casting this spell.",
-	["ultwait"] = "Another ultimate spell is in progress. Please wait.",
-	["notdefault"] = "Drones need to be back in default mode first. Please wait.",
-	["noreshuffle"] = "Choose reshuffle mode first!",
-	["oneoverload"] = "You can't have multiple Mana Overloads active.",
+	["spelllock"] = "You cannot cast spells now", --spell lock is active during custom grid changes
+	["nothere"] = "You can't use this spell in the tutorial.",
+	["cancelfirst"] = "You need to cancel current spell first...", --cant start tutorial with spell active
+	["unknown"] = "Unknown issue.", --this should not show for normal players, only exploiters
+	
+	--failed spell exectution (after jump) -- shared for all alignments
+	["normalrig"] = "This spell works only on normal or rigged stairs.",
 	["cursed"] = "These stairs are cursed!",
 	["cursed2"] = "Cursed stairs are in the way!",
 	["blocked"] = "This intersection is cursed.",
 	["locked"] = "These stairs are locked.",
 	["platformlocked"] = "Target platform is locked.",
-	["normalrig"] = "This spell works only on normal or rigged stairs.",
 	["noway"] = "Stairs are in the way. (might be invisible)",
 	["noway2"] = "Crossing stairs are in the way. (might be invisible)",
-	["noplatform"] = "No platform found in that direction.",
-	--NEW
-	["nopass"] = "This spell can only be cast on the edge of the staircase.",
-	--END NEW
-	["pass"] = "Pass is already here.",
-	["link"] = "Link is already here.",
-	["noblink"] = "You can only blink through blocking stairs.",
-	["noblink2"] = "You cannot blink on stairs disconnected from the above stairs.",
-	["noflip"] = "Only normal, flipped or rigged stairs can be flipped.",
-	["nothingtocopy"] = "No staircases are available to copy for you nor your ghost.",
 	["wrongdirection"] = "You cannot cast this spell in that direction.",
-	["notfound"] = "Stairs not found.",
-	["nocursedblink"] = "You can't blink around cursed stairs.",
-	["nostairs"] = "There are no stairs here.",
+	["nostairs"] = "There are no stairs here.", 
 	["noground"] = "This spell cannot be cast on the ground level.",
-	["oddonly"] = "This spell cannot be cast on this level.",
+	["oddonly"] = "This spell cannot be cast on this level.", --pro tower
 	["noabove"] = "No stairs found directly above.",
-	["lock"] = "You cannot cast spells now",
-	--["outdrift"] = "Outside drift can only be created on the outer platforms.", --removed
-	["cantgate"] = "This direction is blocked.",
+
+	--alignment specific failed spell exectution (after jump)
+	--patron fails
+	["link"] = "Link is already here.",
+	["toponly"] = "The 'Call the Orb' spell can only be cast on the top level.",
+	["creator"] = "Rank up to Creator to cast links in any direction.",
+	["protector"] = "Rank up to Protector to rebuild any uncursed stairs.",
+	
+	--joker fails
+	["noflip"] = "Only normal, flipped or rigged stairs can be flipped.",
+	
+	--wicked fails
 	["wall"] = "Wall is already here.",
-	["nocurse"] = "Only normal, cursed or rigged stairs can be cursed/uncursed.",
-	["nogate"] = "These stairs are not gated.",
-	--NEW
+	["annihilator"] = "Rank up to Annihilator to destroy Cursed Stairs.",
+	
+	--spectre fails
 	["noghost"] = "This spell only works on normal, rigged and ghosted stairs.",
-	["wrongplace"] = "Other stairs must be in the game area.",
-	["archrace"] = "Architects cannot race!",
-	["toolate"] = "A race is already in progress, try again later.",
-	["blockedplit"] = "Target intersection is cursed.",
-	--END NEW
-	["cursedtarget"] = "There are Cursed Stairs in that destination.",
-	["lockedother"] = "Cannot create stairs yet, other stairs are locked.",
-	["failedgate"] = "Split creation has failed.",
-	["notwist"] = "Those stairs are not twisted.",
-	["wrongmove"] = "Stairs cannot be moved out of game area.",
+	
+	--keeper fails
+	["normal"] = "These stairs are normal.", --keeper restore fail
+	["norestore"] = "Thief bypasses and spirals cannot be restored.",
+	["controller"] = "Rank up to Controller, to move any uncursed stairs.",
+	["admiral2"] = "Rank up to Admiral to uncurse Stairs.",
+	["admiral"] = "Rank up to Admiral to uncurse intersections.",
 	["wrongspiralmove"] = "Spiral stairs cannot be moved into the game area.",
 	["blockedmove"] = "Can't move stairs, target intersection is cursed.",
 	["lockedmove"] = "Cannot move stairs yet, blocking stairs are locked.",
-	["normal"] = "These stairs are normal.",
-	["lockedinter"] = "This intersection is locked.",
-	["toponly"] = "The 'Call the Orb' spell can only be cast on the top level.",
-	["duplicatemirror"] = "There is already a mirror on this level.",
-	["norestore"] = "Thief bypasses and spirals cannot be restored.",
-
-	--higher rank required
-	["admiral2"] = "Rank up to Admiral to uncurse Stairs.",
-	["admiral"] = "Rank up to Admiral to uncurse intersections.",
-	["infidel"] = "Rank up to Infidel to flicker on cursed intersection.",
-	["banished"] = "Rank up to Banished, to destroy crossing Cursed Stairs.",
-	["annihilator"] = "Rank up to Annihilator to destroy Cursed Stairs.",
-	["disciple"] = "Rank up to Disciple to destroy Platform Splits.",
+	["wrongmove"] = "Stairs cannot be moved out of game area.",
 	
-	--NEW
+	--thief fails
+	["robber"] = "Rank up to Robber to cast this spell on stairs.",
+	["hijacker"] = "Rank up to Hijacker to steal any uncursed stairs.",
+	["pass"] = "Pass is already here.",
+	
+	--hacker fails
+	["noblink"] = "You can only blink through blocking stairs.",
+	["noblink2"] = "You cannot blink on stairs disconnected from the above stairs.",
+	
+	--archon fails
+	["disciple"] = "Rank up to Disciple to destroy Platform Gates.",
+	["prodigy"] = "Rank up to Prodigy, to override Gates.",
+	["cantgate"] = "This direction is blocked.", --for archon gates
+	["failedgate"] = "Gate creation has failed.",
+	["nogate"] = "These stairs are not gated.",
+	
+	--drifter fails
 	["nomad1"] = "Rank up to Nomad to spin any uncursed stairs.",
 	["nomad2"] = "Rank up to Nomad to drift already drifted stairs.",
-	--END NEW
-	["prodigy"] = "Rank up to Prodigy, to override Gates.",
 	["traveller"] = "Rank up to Traveller to boost Elevators.",
-	["controller"] = "Rank up to Controller, to move any uncursed stairs.",--*
-	["replica"] = "Rank up to Replica, to use this spell to unmerge.",--*
-	--NEW
-	["skeleton"] = "Rank up to Skeleton to remove curses while using this spell.",
-	--END NEW
-	["hijacker"] = "Rank up to Hijacker to steal any uncursed stairs.",
+	["strider"] = "Rank up to Strider to double boost Elevators.",
+	["noboost"] = "The Lift is already at maximum boost.",
+	["noupplatform"] = "Cannot boost, no more platforms above.",
+	
+	--heretic fails
+	["infidel"] = "Rank up to Infidel to flicker on cursed intersection.",
+	["banished"] = "Rank up to Banished, to destroy crossing Cursed Stairs.",
+	["nocurse"] = "Only normal, cursed or rigged stairs can be cursed/uncursed.",
+	["lockedinter"] = "This intersection is locked.", --failed flicker attempt (ie.2 heretics at the same time)
+	
+	--splicer fails
 	["transformer"] = "Rank up to Transformer to splice already spliced stairs.",
-	["strider"] = "Rank up to Strider to double boost UP DRIFTS.",
+	["notwist"] = "Those stairs are not twisted.", --splicer restore fail
+	["failedtwist"] = "Splice creation has failed.",
+	
+	--reaver fails
+	["replica"] = "Rank up to Replica, to use this spell to unmerge.",--*
+	["duplicatemirror"] = "There is already a mirror on this level.",
+	
+	--necromancer fails
+	["skeleton"] = "Rank up to Skeleton to remove curses while using this spell.",
 	["lich"] = "Rank up to Lich to demolish crossing cursed stairs.",
-	--new for 4.4
-	["creator"] = "Rank up to Creator to cast links in any direction.",
-	["protector"] = "Rank up to Protector to rebuild any uncursed stairs.",
-	["robber"] = "Rank up to Robber to cast this spell on stairs.",
+	["nothingtocopy"] = "No staircases are available to copy for you nor your ghost.",
+	
+	--gremlin fails
+	
+	--chameleon fails
+	
+	--architect fails
+	
+	--keeper and spectre shared
+	["noreshuffle"] = "Choose reshuffle mode first!",
+	--thief and reaver shared
+	["nopass"] = "This spell can only be cast on the edge of the staircase.", 
+	--necromancer and reaver shared (bridges and small mirrors)
+	["noplatform"] = "No platform found in that direction.",
+	--archon and splicer shared
+	["blockedplit"] = "Target intersection is cursed.",
+	["cursedtarget"] = "There are Cursed Stairs in the target intersection.",
+	["wrongplace"] = "Other stairs must be in the game area.", 
 
+	--spell executed successfuly
+	["boosted"] = "Drift boosted!",
+	["overstarted"] = "You have activated Mana Overload!",
+	["overended"] = "Mana Overload ended.",
+	["unlocked"] = "Spell unlocked!",
+
+	--morph fails 	
+	["noobchameleon"] = "Complete the tutorial to be able to use Chameleon!",
+	["chamtutorial"] = "You can't use CHAMELEON in the tutorial!",
+	["champossessed"] = "You can't use chameleon while possessed.",
+	["chamhypnotised"] = "You can't use chameleon while hypnotised.",
+	["chamreflected"] = "You can't use chameleon while reflected.",
+	["bannedclass"] = "%s cannot be used in the Basic Tower.",
 
 	--rig activation
 	["keeperrig"] = "Stairs are moving!",
@@ -1826,16 +1876,7 @@ module.serverfeedback = {
 	["reaverrig"] = "You have been reflected!",
 	["gremlinrig"] = "You have been hypnotised!",
 	["reveal"] = "You have revealed invisible stairs!",
-
-	--drifer lifts
-	["boosted"] = "Drift boosted!",
-	["noboost"] = "Cannot boost, no more platforms above.",
-	["noupplatform"] = "Cannot boost, no more platforms above.",
-
-	--mana overload
-	["overstarted"] = "You have activated Mana Overload!",
-	["overended"] = "Mana Overload ended.",
-
+	
 	--mana share
 	["2minshare"] = "At least 2 mana required...",
 	["noshare"] = "No nearby players to receive mana...",
@@ -1843,62 +1884,59 @@ module.serverfeedback = {
 	["toomuch"] = "%s has maximum Mana!",
 	["shared"] = "Mana shared with %s!",
 	["received"] = "%s has shared some Mana with you!",
+	
+	--mana purchase
+	["maxmana"] = "Your mana is already at maximum!",
+	["nopurchase"] = "You do not need to purchase mana in the tutorial!",
+	["limitset"] = "You have a mana limiter active - purchase prevented.", --for refill mana
+
+	--race
+	["race"] = "Jump here to intiate a new race.",
+	["archrace"] = "Architects cannot race!",
+	["toolate"] = "A race is already in progress, try again later.",
+	
+	--music jukebox
+	["music"] = "Music changed successfully.",
+	["nomusic"] = "Music failed to load.",
 
 	--prompts
-	--["scancel"] = "Cancel your spell to change alignments.", --removed
 	["morph"] = "Jump here to become %s!",
-	["race"] = "Jump here to intiate a new race.",
-	["norace"] = "Race is automatic in the infinite mode.",
 
 	--misc
 	["secret"] = "Secret found!",
-	["unlocked"] = "Spell unlocked!",
+	["noteleport"] = "Teleport failed!", 
 
-	--chameleon exceptions	
-	["chamtutorial"] = "You can't use CHAMELEON in the tutorial!",
-	["champossessed"] = "You can't use chameleon while possessed.",
-	["chamhypnotised"] = "You can't use chameleon while hypnotised.",
-	["chamreflected"] = "You can't use chameleon while reflected.",
-	--["chamspell"] = "Please execute or cancel current spell first.", --removed
-	["bannedclass"] = "%s cannot be used in the Basic Tower.",
-
+	--codes
 	["nocode"] = "Please enter the code first.",
 	["invalid"] = "This code is invalid.",
 	["old"] = "This code is no longer active.",
 	["basic_arch"] = "You cannot claim free Architect demo in the Basic Tower.",
 	["accepted"] = "Code accepted.",
-
+	["used"] = "Code has been used already.",
+	
 	--free demos
 	["tryspectre"] = "Spectre unlocked for 10 minutes! Do not leave server.",
 	["endspectre"] = "Spectre demo will end in 1 minute!",
 	["trycham"] = "Chameleon unlocked for 10 minutes! Do not leave server.",
-	["new20pass"] = "Mana limit increased!",
-	["newchampass"] = "You can now change alignment during climb!",
-	--NEW
-	["newarchpass"] = "You can now become an ARCHITECT!",
-	["tryarch"] = "Non-VR Architect unlocked for 10 minutes! Do not leave server.",
-	["endarch"] = "Non-VR Architect demo will end in 1 minute!",
-	--END NEW
-	["newspectrepass"] = "You can now become a SPECTRE!",
 	["endcham"] = "Chameleon demo will end in 1 minute!",
 	["trymana"] = "Bigger storage unlocked for 10 minutes! Do not leave server.",
 	["endmana"] = "Bigger storage demo will end in 1 minute!",
-
-
-	["used"] = "Code has been used already.",
+	["tryarch"] = "Non-VR Architect unlocked for 10 minutes! Do not leave server.",
+	["endarch"] = "Non-VR Architect demo will end in 1 minute!",
+	
+	--postbox
 	["tooshort"] = "Your message was too short and not sent.",
 	["sent"] = "Your message was sent successfully, thank you.",
 
-	--NEW 
-	["noobteleport"] = "Complete the tutorial to be able to switch towers!",
-	["noobchameleon"] = "Complete the tutorial to be able to use Chameleon!",
-
-	--GIFTING
+	--game pass purchased
+	["new20pass"] = "Mana limit increased!",
+	["newchampass"] = "You can now change alignment during climb!",
+	["newarchpass"] = "You can now become an ARCHITECT!",
+	["newspectrepass"] = "You can now become a SPECTRE!",
+	
+	--game pass gifting
 	['notingame'] = "Player has left the game, you cannot give the game pass!",
 	['alreadyowns'] = "Player already owns this game pass.",
-	['gotit'] = "You have received %s game pass, courtesy of %s",
-	['given'] = "%s has received %s game pass!",
-	--END NEW
 
 	--custom tower feedbacks
 	["notinrace"] = "You cannot switch to infinite mode during a race!",
@@ -1945,11 +1983,10 @@ module.serverfeedback = {
 	["curse"] = "Drone curse stairs chance changed",
 	["block"] = "Drone curse intersection chance changed",
 
-
-
 }
 
 module.serverbroadcast = {
+	
 	["pranked"] = "%s pranked %s!",
 	["found"] = "%s has found %s's invisible stairs!",
 	["disco"] = "%s is enjoying %s's disco music.",
@@ -1961,63 +1998,19 @@ module.serverbroadcast = {
 	["union"] = "%s has merged with their ghost!",
 	["eliminated"] = "%s has been eliminated.",
 	["won"] = "%s has won the race!",
-	--["falsestart"] = "False Start", --removed
-	--["countdown"] = "Race in %d seconds!", --removed
-	--["noplayers"] = "No racing players, infinite mode will not start!", --removed
 	["nojoin"] = "Race is now closed - no new players can join.",
-	--["allfalse"] = "All players have False Started!", --removed
 	["safety"] = "Tower levels have changed, this race will not start.",
 	["leader"] = "%s has taken the lead!",
 	["toolate"] = "Nobody has reached the top in time!",
-	--["go"] = "GO!", --removed
 	["over"] = "Race over!",
-
-	--NEW
 	["newrace"] = "%s initiated a race - join them!",
 	["joined"] = "%s has joined the	race!",
 	["2min"] = "Nobody has challenged %s!",
 	["infstart"] = "Infinite race started!",
 
-	--END NEW
-
-}
-
-module.localfeedback = {
-
-	--["cancel"] = "Cancel other spell first!", --removed
-	["nomana"] = "Not enough Mana!",
-	["notokens"] = "Not enough Tokens!",
-	["unlocked"] = "Spell unlocked!",
-	["maxmana"] = "Your mana is already at maximum!",
-	["nopurchase"] = "You do not need to purchase mana in the tutorial!",
-	["notinbasic"] = "Events cannot be cast in the Basic Tower.",
-	--this is for chamelon clicking on the basic tower banned class
-	--NEW
-	["limitset"] = "You have a mana limiter active - purchase prevented.", --for refill mana
-	["hasarchitect"] = "You already have the Architect Pass!",
-	--END NEW
-	["haschameleon"] = "You already have the Chameleon Pass!",
-	["hasspectre"] = "You already have the Spectre Pass!",
-	["hasmana"] = "You already have the Bigger Storage Pass!",
-	["nomuggle"] = "You thought there were secret ultimate spells for Muggle but there weren't.",
-	["nonone"] = "You thought there were secret ultimate spells for None but there weren't.",
-	["nounlocks"] = "Unlock all basic spells to access ultimate spells!",
-	["onetoken"] = "You have been awarded one %s Spell Token!",
-	["moretokens"] = "You have been awarded some %s Spell Tokens!",
-	["music"] = "Music changed successfully.",
-	["nomusic"] = "Music failed to load.",
-	["noteleport"] = "Teleport failed!", 
-	["norefresh"] = "You cannot refresh yet.",
-	["nounion"] = "You can't use Ghost Union right now.",
-
-	--NEW
-	["failedjoin"] = "Failed to join the race.",
-	--END NEW
-
 }
 
 
---NEW (redone)
 module.switchon = {
 
 	["JOKER1"] = "You will no longer reveal invisible stairs.",
@@ -2029,8 +2022,6 @@ module.switchon = {
 	["ARCHON1"] = "Only upward gates will teleport you.",
 	["DRIFTER1"] = "You will no longer trigger below Drifter Rigs.",
 	["SPLICER1"] = "You will no longer trigger below Splicer Rigs.",
-	--["REAVER1"] = "You will no longer trigger below Reaver Rigs.", --removed
-	--["GREMLIN1"] = "Nearby Corkscrews locked.", --removed
 	["NONE"] = "All special effects immunity on.",
 
 }
@@ -2046,8 +2037,6 @@ module.switchoff = {
 	["ARCHON1"] = "All except down gates will teleport you.",
 	["DRIFTER1"] = "You will now trigger below Drifter Rigs.",
 	["SPLICER1"] = "You will now trigger below Splicer Rigs.",
-	--["REAVER1"] = "You will now trigger below Reaver Rigs.", --removed
-	--["GREMLIN1"] = "Nearby Corkscrews unlocked.", --removed
 	["NONE"] = "All special effects immunity off.",
 }
 --END NEW
@@ -2160,7 +2149,6 @@ module.gui.mana = {
 	["ritual"] = "RITUAL",
 	["purge"] = "PURGE",
 	["blessing"] = "BLESSING",
-	--["hack"] = "HACK", --removed
 	["stash"] = "STASH",
 	["backdoor"] = "BACKDOOR",
 	["chamber"] = "CHAMBER",
@@ -2186,12 +2174,9 @@ module.gui.mana = {
 
 module.gui.gameover.extras = {
 
-	--["noobs"] = "Tutorials are for noobs!", --removed
 	["possessed"] = "Those annoying Heretics!",
 	["hypnotised"] = "Where am I?",
-	--NEW
 	["reflected"] = "Let me out!",
-	--END NEW
 	["new"] = "New rank acquired - %s",
 	["record"] = "NEW RECORD!",
 }
