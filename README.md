@@ -68,14 +68,13 @@ STEP-BY-STEP GUIDE:
 23. `module.spells.tokencosts` - Token costs.
 24. `module.serverfeedback` - Red messages appearing on the bottom of the screen. Some may be unused.
 25. `module.serverbroadcast` - Extra server-wide chat messages. %s is replaced with player`s name. %d is a number. Keep the %s order (%s pranked %s), so that pranker is not swapped with victim.
-26. `module.localfeedback` - Some extra red messages.
-27. `module.switchon` and module.switchoff` - Extra red messages appearing after toggling the "Z" button.
-28. local timedSpell = "%s just cast the %s spell!" - Timed spell chat message. First %s will be replaced with the player name, second with the spell name from `module.spells.names`.
-29. `module.eventspells` - Event spells chat messages - those may be scrapped in 4.1.
-30. `module.spells.extras` - Extra texts for spell screens. %s will be replaced with the relevant description.
-31. `module.gui.mana` - extra texts appearing in the middle of the screen, when getting (or losing) mana any other way than collecting it with the avatar.
-32. `module.gui.gameover.extras` - Extra texts for the endgame screen.
-33. `module.gui.gameover.raceplacements` - Extra texts appearing on the endgame screen after a race.
+26. `module.switchon` and module.switchoff` - Extra red messages appearing after toggling the "Z" button.
+27. local timedSpell = "%s just cast the %s spell!" - Timed spell chat message. First %s will be replaced with the player name, second with the spell name from `module.spells.names`.
+28. `module.eventspells` - Event spells chat messages - those may be scrapped in 4.1.
+29. `module.spells.extras` - Extra texts for spell screens. %s will be replaced with the relevant description.
+30. `module.gui.mana` - extra texts appearing in the middle of the screen, when getting (or losing) mana any other way than collecting it with the avatar.
+31. `module.gui.gameover.extras` - Extra texts for the endgame screen.
+32. `module.gui.gameover.raceplacements` - Extra texts appearing on the endgame screen after a race.
 
 Please ignore everything under --PREPARATION--
 
