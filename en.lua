@@ -1804,7 +1804,7 @@ module.serverfeedback = {
 	["strider"] = "Rank up to Strider to double boost Elevators.",
 	["noboost"] = "The Lift is already at maximum boost.",
 	["noupplatform"] = "Cannot boost, no more platforms above.",
-	["nospin"] = "You can't spin thief spirals and bypasses",
+	["nospin"] = "You can't spin Thief spirals and bypasses.",
 	
 	--heretic fails
 	["infidel"] = "Rank up to Infidel to flicker on cursed intersection.",
