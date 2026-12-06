@@ -444,7 +444,6 @@ module.spells.names = {
 	["warp"] = "Lépcső Görbítése",
 	["chamdown"] = "Lépcső Lefelé Mozgatása",
 	["chamdraw"] = "Lenti Felvonóhíd",
-	--["chamswap"] = "Szellemed Másolása (vizuális)",
 	["chamdrawabove"] = "Fenti Felvonóhíd",
 	["oneways"] = "Egyirányú Lépcső",
 
@@ -662,7 +661,7 @@ module.spells.descriptions = {
 	--NECROMANCER
 	["createdual"] = "Ez a varázslat létrehoz egy lépcsőt nálad és a szellemednél. Ha rendelkezel SKELETON ranggal, akkor a szellemed figyelmen kívül hadja az átkozott lépcsőket és kereszteződéseket. Ha rendelkezel LICH ranggal, akkor elpusztíthatsz útban álló átkozott lépcsőket.",
 	["copyplatform"] = "Ez a varázslat rámásolja a szellemed felületéről a lépcsőket a tiédre és fordítva. A lépcsők tükrözve lesznek másolva és normálisak. Ha rendelkezel REVENANT ranggal, akkor ez a varázslat eltávolíthat átkokat.",
-	["soulbridge"] = "Ez a varázslat létrehoz egy kapcsot az alattad lévő felület és az általad választott átlósan szomszédos felület között. A szellemed is létrehoz egy kapcsot az ellentétes irányban. Ha ráugrasz a kapocsra, akkor a kapocs elkezd forogni.",
+	["soulbridge"] = "Ez a varázslat létrehoz egy 1 percig tartó hidat az alattad lévő felület és az általad választott átlósan szomszédos felület között. A szellemed is létrehoz egy hidat az ellentétes irányban, kivéve ha a torony közepén. Ha ráugrasz a hídra, akkor a híd tesz egy fordulatot.",
 	["undeadabove"] = "Ez a varázslat elveszi a feletted lévő és a szellemed felett lévő lépcsőknek a lelkét. Ha a szellemed felett nincs lépcső, akkor létrejön egy. Ezeken a lépcsőkön keresztül lehet menni és utána fel lehet menni rajtuk, de elhalványulnak és eltűnnek két perc után.",
 	["revival"] = "Ez a varázslat létrehoz egy újraéledési pontot ahol a szellemed van. Ha a pont alá esnél, akkor a ponthoz fogsz teleportálódni. Ez a pont eltűnik, ha elhasználod, befejezel egy mászást, leraksz egy másik pontot vagy ha osztályt váltasz Chameleonként. Ha rendelkezel ACOLYTE ranggal, akkor ha a legfelső szinten leraksz egy pontot, akkor a gömb ahhoz a ponthoz fog menni.",
 	["regen"] = "Ez a varázslat ad neked 6 Manát egy mászásban egyszer. A szellemedhez közel álló játékosok is kapnak 3 Manát. Ha rendelkezel DEATHBRINGER ranggal, akkor te 10 Manát kapsz és a szellemedhez közel álló játékosok pedig 5 Manát kapnak.", 
