@@ -172,21 +172,23 @@ module.gui.questions = {
 	["choose"] = "Wybierz gracza, który otrzyma przepustkę %s.", 
 	["confirm"] = "Czy chcesz podarować przepuskę %s dla %s?", --second %s is the chosen player
 	["received"] = "Otrzymałeś(aś) przepustkę %s, od gracza %s!",
+	['gotit'] = "You have received %s game pass, courtesy of %s",
+	['given'] = "%s has received %s game pass!",
 
 	["notenough"] = "Musisz ukończyć przynajmniej %d wejść, aby móc się przenosić do innych wież.",
+	["failedjoin"] = "Failed to join the race.",
+	["noobteleport"] = "Complete the tutorial to be able to switch towers!",
 
 	["architect"] = "Architect",
 	["mana"] = "+10 Zasobnika Many",
 	["spectre"] = "Spectre",
 	["chameleon"] = "Chameleon",
 
-	--end new
-	--new
 	["race"] = "Dołączyć do wyścigu?",
 	["racein"] = "Wyścig za:",
 	["go"] = "RUSZAJCIE!",
 	["raceoff"] = "Wyścig anulowany",
-	--end new
+
 }
 --END NEW
 
@@ -1311,170 +1313,168 @@ module.static = {
 	["vr_11"] = "Wykonaj zaklęcie poprzez naciśnięcie przycisku 'spust', ciągle trzymając przycisk 'złap'. Każda klasa ma 2 zaklęcia, jedno dla schodów i jedno dla platform. Celując w konkretny obiekt, odpowiednie zaklęcie zostanie wybrane automatycznie.",
 	["vr_12"] = "Aby zmienić klasę w trybie wirtualnej rzeczywistości, wciśnij i przytrzymaj 'spust' bez wcześniejszego wciskania przycisku 'złap'. Będziesz mógł wtedy zmienić klasę, używając danej ręki drążka.",
 
-	["home_1"] = "MUGGLE'S HOME",
-	["home_2"] = "OUR MOTTO:\nWALK\nJUMP\nAND\nFALL",
-	["home_3"] = "PROS:\nWalkspeed and jump power bonus at higher ranks\nBragging rights\nCONS:\nNo spells\nGets stuck easily",
-	["home_4"] = "'We did not have those fancy spells in alpha stage!'\nour founder's quote",
+	["home_1"] = "DOM MUGGLE",
+	["home_2"] = "NASZE HASŁO:\nWSPINAJ SIĘ\nSKACZ\nI\nSPADAJ",
+	["home_3"] = "ZALETY:\nBonusy prędkości i skoku na wyższych rangach\nPrawo do nadymania\nWADY:\nBrak zaklęć\nŁatwo utknąć",
+	["home_4"] = "'Nie mieliśmy tych przereklamowanych zaklęć w wersji alfa'\ncytat założyciela",
 
-	["oasis_1"] = "CHAMELEON'S OASIS",
-	["oasis_2"] = "OUR MOTTO:\nCOPY\nIMITATE\nAND\nSURPRISE",
-	["oasis_3"] = "PROS:\nCan change alignments anywhere, anytime\nCONS:\nCosts Robux\nRanking up all classes takes time",
-	["oasis_4"] = "'I am too lazy to come up with my own spells.'\nour founder's quote",
+	["oasis_1"] = "OAZA CHAMELEON",
+	["oasis_2"] = "NASZE HASŁO:\nKOPIUJ\nIMITUJ\nI\nZASKAKUJ",
+	["oasis_3"] = "ZALETY:\nZmienia klasy kiedy chce\nWADY:\nKosztuje Robux\nWymaga dużo czasu aby ulepszyć wszystkie klasy",
+	["oasis_4"] = "'Nie chce mi się wymyślać zaklęć'\ncytat założyciela",
 
-	["nexus_1"] = "HERETIC'S NEXUS",
-	["nexus_2"] = "OUR MOTTO:\nYOU\nSHALL\nNOT\nPASS",
-	["nexus_3"] = "PROS:\nBest in pro tower\nCannot be stopped\nCONS:\nTeaming is tricky\nMana hungry",
-	["nexus_4"] = "'Banning black magic is like banning fun.'\nour founder's quote",
+	["nexus_1"] = "BANICJA HERETIC",
+	["nexus_2"] = "NASZE HASŁO:\nNIE\nPOZWOLĘ\nCI\nPRZEJŚĆ",
+	["nexus_3"] = "ZALETY:\nNajlepszy w wieży profesjonalnej\nNie można go zatrzymać\nWADY:\nNiezbyt drużynowy\nZużywa dużo Mana",
+	["nexus_4"] = "'Zabronić czarnej magii to jak zabronić zabawy'\ncytat założyciela",
 
-	["guild_1"] = "THIEF'S GUILD",
-	["guild_2"] = "OUR MOTTO:\nBORROW\nUSE\nAND\nRETURN",
-	["guild_3"] = "PROS:\nMana efficient\nVersatile\nCONS:\nNeeds to steal stairs\nCannot destroy crossing stairs",
-	["guild_4"] = "'It's called borrowing actually.'\nour founder's quote",
+	["guild_1"] = "GILDIA THIEF",
+	["guild_2"] = "NASZE HASŁO:\nPOŻYCZ\nUŻYJ\nI\nZWRÓĆ",
+	["guild_3"] = "ZALETY:\nOszczędny w Mana\nWszechstronny\nWADY:\nMusi kraść schody\nNie może usunąć przeciwnych schodów",
+	["guild_4"] = "'Tak naprawdę to ja tylko pożyczam'\ncytat założyciela",
 
-	["nether_1"] = "SPECTRE'S NETHER",
-	["nether_2"] = "OUR MOTTO:\nDISAPPEAR\nHIDE\nAND\nTELEPORT",
-	["nether_3"] = "PROS:\nFast spells\nPerfect for solo play\nCONS:\nCosts Robux\nNot recommended for teams",
-	["nether_4"] = "'Of course teleporting is safe.'\nour founder's quote (MIA)",
+	["nether_1"] = "MGŁA SPECTRE",
+	["nether_2"] = "NASZE HASŁO:\nZNIKNIJ\nUKRYJ SIĘ\nI\nTELEPORTUJ",
+	["nether_3"] = "ZALETY:\nSzybkie zaklęcia\nPerfeckcyjny solowo\nWADY:\nKosztuje Robux\nNie polecany do drużyn",
+	["nether_4"] = "'Oczywiście że teleportacja jest bezpieczna'\ncytat założyciela (zaginiony w akcji)",
 
-	["study_1"] = "ARCHON'S STUDY",
-	["study_2"] = "OUR MOTTO:\nOPEN\nPORTAL\n???\nPROFIT",
-	["study_3"] = "PROS:\nUseful Rig\nConfuses opponents\nCONS:\nHardest to learn\nRequires planning",
-	["study_4"] = "'I used to rule this staircase.'\nour founder's quote",
+	["study_1"] = "PRACOWNIA ARCHON",
+	["study_2"] = "NASZE HASŁO:\nOTWÓRZ\nPORTAL\n???\nZYSK",
+	["study_3"] = "ZALETY:\nUżyteczny Rig\nMyli przeciwników\nWADY:\nTrudny do nauki\nWymaga planowania",
+	["study_4"] = "'Kiedyś rządziliśmy tą wieżą'\ncytat założyciela",
 
-	["haven_1"] = "PATRON'S HAVEN",
-	["haven_2"] = "OUR MOTTO:\nHELP\nPROTECT\nAND\nCREATE",
-	["haven_3"] = "PROS:\nEasiest to learn\nTeam player\nCONS:\nUses a lot of Mana\nMay attract leechers",
-	["haven_4"] = "'Those noobs need our help!'\nour founder's quote",
+	["haven_1"] = "PRZYSTAŃ PATRON",
+	["haven_2"] = "NASZE HASŁO:\nPOMAGAJ\nCHROŃ\nI\nTWÓRZ",
+	["haven_3"] = "ZALETY:\nŁatwy do nauki\nDrużynowy\nWADY:\nUżywa dużo Mana\nMoże przyciągać pijawki",
+	["haven_4"] = "'Trzeba pomóc nowym graczom'\ncytat założyciela",
 
-	["shelter_1"] = "DRIFTER'S SHELTER",
-	["shelter_2"] = "OUR MOTTO:\nSURF\nRIDE\nAND\nGLIDE",
-	["shelter_3"] = "PROS:\nVersatile\nTeam player\nCONS:\nRequires some parkour skills\nTricky in pro towers",
-	["shelter_4"] = "'Who needs stairs anyway? We're in space!'\nour founder's quote",
+	["shelter_1"] = "SCHRON DRIFTER",
+	["shelter_2"] = "NASZE HASŁO:\nSERFUJ\nOKIEŁZNUJ\nI\nSZYBUJ",
+	["shelter_3"] = "ZALETY:\nWszechstronny\nDrużynowy\nWADY:\nWymaga umiejętności akrobacyjnych\nTrudny w wieży profesjonalnej",
+	["shelter_4"] = "'Po co komu schody? Jesteśmy w kosmosie!'\ncytat założyciela",
 
-	["circus_1"] = "JOKER'S CIRCUS",
-	["circus_2"] = "OUR MOTTO:\nDECEIVE\nCONFUSE\nAND\nLAUGH",
-	["circus_3"] = "PROS:\nMade for trolling\nFlips are very useful\nCONS:\nExpensive spells\nYou may ruin friendships",
-	["circus_4"] = "'This staircase is a joke.'\nour founder's quote",
+	["circus_1"] = "CYRK JOKER",
+	["circus_2"] = "NASZE HASŁO:\nOSZUKUJ\nGMATWAJ\nI\nSMIEJ SIĘ",
+	["circus_3"] = "ZALETY:\nStworzony to trolowania\nWyrócenia są bardzo użyteczne\nWADY:\nDrogie zaklęcia\nRujnuje przyjaźnie",
+	["circus_4"] = "'Ta wieża to jakiś dowcip'\ncytat założyciela",
 
-	["base_1"] = "KEEPER'S BASE",
-	["base_2"] = "OUR MOTTO:\nMOVE\nROTATE\nAND\nCONTROL",
-	["base_3"] = "PROS:\nCan restore stairs\nCan reuse stairs\nCONS:\nRequires parkour to use correctly\nUseless without stairs",
-	["base_4"] = "'Stop messing up my staircase!'\nour founder's quote",
+	["base_1"] = "KOSZARY KEEPER",
+	["base_2"] = "NASZE HASŁO:\nPRZESUŃ\nNAPRAW\nI\nKONTROLUJ",
+	["base_3"] = "ZALETY:\nMoże naprawiać schody\nMoże ponownie ich użyć\nWADY:\nWymaga akrobacji do pełnego wykorzystania\nBezużyteczny bez schodów",
+	["base_4"] = "'Przestańcie psuć moją wieżę!'\ncytat założyciela",
 
-	["chamber_1"] = "WICKED'S CHAMBER",
-	["chamber_2"] = "OUR MOTTO:\nPREVENT\nBLOCK\nAND\nDESTROY",
-	["chamber_3"] = "PROS:\nCan destroy any stairs\nCan purge whole staircase\nCONS:\nOver-reliant on stairs",
-	["chamber_4"] = "'I'm not evil, there are just too many stairs.'\nour founder's quote",
+	["chamber_1"] = "KOMNATA WICKED",
+	["chamber_2"] = "NASZE HASŁO:\nZAPOBIEGAJ\nBLOKUJ\nI\nNISZCZ",
+	["chamber_3"] = "ZALETY:\nMoże niszczyć schody\nMoże zniszczyć całą wieżę\nWADY:\nZbytino polega na schodach",
+	["chamber_4"] = "'Nie jestem zły, tu jest po prostu za dużo schodów'\ncytat założyciela",
 
-	["backdoor_1"] = "HACKER'S BACKDOOR",
-	["backdoor_2"] = "OUR MOTTO:\nEXPLOIT\nGLITCH\nAND\nBREAK",
-	["backdoor_3"] = "PROS:\nFastest alignment\nHard to follow\nCONS:\nOver-reliant on stairs\nUseless in teams",
-	["backdoor_4"] = "'Fair play? There's no such thing.'\nour founder's quote",
+	["backdoor_1"] = "FURTKA HACKER",
+	["backdoor_2"] = "NASZE HASŁO:\nDESZYFRUJ\nUSZKADZAJ\nI\nŁAM",
+	["backdoor_3"] = "ZALETY:\nNajszybsza klasa\nTrudny do śledzenia\nWADY:\nZbytnio polega na schodach\nBezużyteczny w drużynie",
+	["backdoor_4"] = "'Uczciwa rozgrywka? Coś takiego nie istnieje'\ncytat założyciela",
 
-	["hub_1"] = "SPLICER'S HUB",
-	["hub_2"] = "OUR MOTTO:\nTWIST\nSPLICE\nAND\nCONNECT",
-	["hub_3"] = "PROS:\nVersatile\nGood in teams\nCONS:\nBit confusing.\nTakes time to learn",
-	["hub_4"] = "'Never go in a straight line for too long.'\nour founder's quote",
+	["hub_1"] = "CENTRUM SPLICER",
+	["hub_2"] = "NASZE HASŁO:\nSKRĘĆ\nSPLĄTAJ\nI\nPOŁĄCZ",
+	["hub_3"] = "PROS:\nWszechstronny\nDobry w drużynach\nWADY:\nTrochę skomplikowany.\nWymaga czasu do opanowania",
+	["hub_4"] = "'Nigdy nie podążaj prostą drogą zbyt długo'\ncytat założyciela",
 
-	["shack_1"] = "GREMLIN'S SHACK",
-	["shack_2"] = "OUR MOTTO:\nROTATE\nREVOLVE\nAND\nHYPNOTISE",
-	["shack_3"] = "PROS:\nNo pros\nSeriously, don't use\nCONS:\nEveryone will hate you.\nEVERYONE",
-	["shack_4"] = "'Come play with me.'\nour founder's quote",
+	["shack_1"] = "CHAŁUPA GREMLIN",
+	["shack_2"] = "NASZE HASŁO:\nOBRÓĆ\nZAKRĘĆ\nI\nZAHIPNOTYZUJ",
+	["shack_3"] = "ZALETY:\nBrak zalet\nPoważnie, nie używać!\nWADY:\nKażdy Cię znienawidzi.\nKAŻDY!",
+	["shack_4"] = "'Pobaw się ze mną!'\ncytat założyciela",
 
-	["mirror_1"] = "REAVER'S MIRROR",
-	["mirror_2"] = "OUR MOTTO:\nREFLECT\nREPLACE\nAND\nMERGE",
-	["mirror_3"] = "PROS:\nMirrors can be used by other players\nCONS:\nMerge and unmerge mechanic may be confusing.",
-	["mirror_4"] = "'Mirrors are just doorways.'\nour founder's quote",
+	["mirror_1"] = "LUSTRO REAVER",
+	["mirror_2"] = "NASZE HASŁO:\nODBIJ\nWYMIEŃ\nI\nZŁĄCZ",
+	["mirror_3"] = "ZALETY:\nLustra mogą być używane przez innych graczy\nWADY:\nMechanika połączeń może być myląca na początku.",
+	["mirror_4"] = "'Zwierciadła to bramy do innych wymiarów'\ncytat założyciela",
 
-	["grave_1"] = "NECROMANCER'S GRAVE",
-	["grave_2"] = "OUR MOTTO:\nFOLLOW\nREVIVE\nAND\nBENEFIT",
-	["grave_3"] = "PROS:\nWorks well if other players follow your ghost.\nSpells help you and others as well.\nCONS:\nHeaviest alignment on mana.\nDifficult to get used to watching your ghost.",
-	["grave_4"] = "'We aren't actually haunting you, we just wanna be friends.'\nour founder's quote",
+	["grave_1"] = "GRÓB NECROMANCER",
+	["grave_2"] = "NASZE HASŁO:\nPODĄŻAJ\nODNAWIAJ\nI\nKORZYSTAJ",
+	["grave_3"] = "ZALETY:\nDziała świetnie jeśli inni gracze podążają za Twoim Duchem.\nWADY:\nZużywa najwięcej Many\nTrudno się przyzwyczaić do obserwacji Ducha.",
+	["grave_4"] = "'My Cię nie nawiedzamy, my chcemy być przyjaciółmi!'\ncytat założyciela",
 
-	--NEW (architect)
-	["studio_1"] = "ARCHITECT'S STUDIO",
-	["studio_2"] = "OUR MOTTO:\nDESIGN\nIMPLEMENT\nAND\nTEST",
-	["studio_3"] = "PROS:\nAbility to Fly\nDoes not use Mana\nCONS:\nCost Robux\nCannot acquire climbs",
-	["studio_4"] = "'Now I rule this staircase!'\nour founder's quote",
+	["studio_1"] = "STUDIO ARCHITECT",
+	["studio_2"] = "NASZE HASŁO:\nPROJEKTUJ\nWDRĄŻAJ\nI\nTESTUJ",
+	["studio_3"] = "ZALETY:\nMoże latać\nNie używa Mana\nWADY:\nKosztuje Robux\nNie zdobywa wejść i etonów",
+	["studio_4"] = "'Teraz ja rządzę tą wieżą!'\ncytat założyciela",
 
-	["not_available"] = "NOT AVAILABLE IN THE BASIC TOWER",
-	--END NEW
+	["not_available"] = "KLASA NIEDOSTĘPNA W PODSTAWOWEJ WIEŻY",
 
 	--SHARED
-	["leader_pro"] = "Pro Tower counts as 2 climbs",	
-	["leader_update"] = "Update in: ",	
-	["leader_updating"] = "Updating...",	
-	["leader_rank"] = "RANK",
-	["leader_req"] = "CLIMBS REQ",
-	["leader_off"] = "Custom tower does not support leaderboards.",
+	["leader_pro"] = "Wieża Zaawansowana liczy się podwójnie", 
+	["leader_update"] = "Aktualizacja za: ", 
+	["leader_updating"] = "Aktualizuję...", 
+	["leader_rank"] = "RANGA",
+	["leader_req"] = "WYMAGANE WEJŚCIA",
+	["leader_off"] = "MODYFIKOWALNA WIEŻA NIE POSIADA RANKINGÓW.",
 
 	--OVERALL
-	["over_title"] = "OVERALL RANKS",
-	["over_desc"] = "Each acquired rank adds 1 point",
-	["over_rank"] = "RANK",
-	["over_req"] = "POINTS REQ",
-	["emperor_req"] = "* Requires Chameleon OR Spectre",
-	["overmind_req"] = "** Requires Chameleon AND Spectre",
-	["over_prefix"] = "PREFIX",
-	["over_passes"] = "GAME PASSES\nREQUIRED",
-	["over_notgroup"] = "OLIVE COLOR - not in group",
-	["over_group"] = "TEAL COLOR - in the group",
-	["over_mod"] = "MODERATOR - player is a moderator",
-	["over_admin"] = "ADMIN - player is an admin", -- pwease sleazel uwu
-	["over_owner"] = "PRANK ME - Game creator (sleazel)",
+	["over_title"] = "GENERALNE RANGI",
+	["over_desc"] = "Każda zdobyta ranga dodaje 1 punkt",
+	["over_rank"] = "RANGA",
+	["over_req"] = "WYMAGANA ILOŚĆ PUNKTÓW",
+	["emperor_req"] = "* potrzeba Chameleon albo Spectre",
+	["overmind_req"] = "** potrzeba Chamelon i Spectre",
+	["over_prefix"] = "PREDIMEK",
+	["over_passes"] = "ILOŚĆ GAMEPASS\nWYMAGANA",
+	["over_notgroup"] = "KOLOR OLIWKOWY - nie jest w grupie",
+	["over_group"] = "KOLOR BŁĘKITNY - jest w groupie",
+	["over_mod"] = "MODERATOR - gracz jest moderatorem",
+	["over_admin"] = "ADMIN - gracz jest administratorem",
+	["over_owner"] = "PRANK ME - Twórca gry (sleazel)",
 
 	--OTHER
-	["muggle_lead"] = "HASTY MUGGLES",
-	["muggle_ranks"] = "MUGGLE RANKS",
+	["muggle_lead"] = "POCHOPNI MUGGLE",
+	["muggle_ranks"] = "RANGI MUGGLE",
 
-	["hacker_lead"] = "ENCRYPTED HACKERS",
-	["hacker_ranks"] = "HACKER RANKS",
+	["hacker_lead"] = "ZASZYFROWANI HACKER",
+	["hacker_ranks"] = "RANGI HACKER",
 
-	["wicked_lead"] = "VIOLENT WICKEDS",
-	["wicked_ranks"] = "WICKED RANKS",
+	["wicked_lead"] = "BRUTALNI WICKED",
+	["wicked_ranks"] = "RANGI WICKED",
 
-	["keeper_lead"] = "PREPARED KEEPERS",
-	["keeper_ranks"] = "KEEPER RANKS",
+	["keeper_lead"] = "PRZYGOTOWANI KEEPER",
+	["keeper_ranks"] = "RANGI KEEPER",
 
-	["joker_lead"] = "CRAZY JOKERS",
-	["joker_ranks"] = "JOKER RANKS",
+	["joker_lead"] = "SZALENI JOKER",
+	["joker_ranks"] = "RANGI JOKER",
 
-	["drifter_lead"] = "RAPID DRIFTERS",
-	["drifter_ranks"] = "DRIFTER RANKS",
+	["drifter_lead"] = "NAGLI DRIFTER",
+	["drifter_ranks"] = "RANGI DRIFTER",
 
-	["patron_lead"] = "NOBLE PATRONS",
-	["patron_ranks"] = "PATRON RANKS",
+	["patron_lead"] = "SZLACHETNI PATRON",
+	["patron_ranks"] = "RANGI PATRON",
 
-	["archon_lead"] = "AGILE ARCHONS",
-	["archon_ranks"] = "ARCHON RANKS",
+	["archon_lead"] = "ZRĘCZNI ARCHON",
+	["archon_ranks"] = "RANGI ARCHON",
 
-	["spectre_lead"] = "FLYING SPECTRES",
-	["spectre_ranks"] = "SPECTRE RANKS",
+	["spectre_lead"] = "LATAJĄCY SPECTRE",
+	["spectre_ranks"] = "RANGI SPECTRE",
 
-	["thief_lead"] = "STEALTHY THIEVES",
-	["thief_ranks"] = "THIEF RANKS",
+	["thief_lead"] = "POTAJEMNI THIEF",
+	["thief_ranks"] = "RANGI THIEF",
 
-	["heretic_lead"] = "RUTHLESS HERETICS",
-	["heretic_ranks"] = "HERETIC RANKS",
+	["heretic_lead"] = "BEZLITOŚNI HERETIC",
+	["heretic_ranks"] = "RANGI HERETIC",
 
-	["necromancer_lead"] = "UNDEAD NECROMANCERS",
-	["necromancer_ranks"] = "NECROMANCER RANKS",
+	["necromancer_lead"] = "NIEŻYWI NECROMANCER",
+	["necromancer_ranks"] = "RANGI NECROMANCER",
 
-	["splicer_lead"] = "TWISTED SPLICERS",
-	["splicer_ranks"] = "SPLICER RANKS",
+	["splicer_lead"] = "ZAKRĘCENI SPLICER",
+	["splicer_ranks"] = "RANGI SPLICER",
 
-	["reaver_lead"] = "REFLECTED REAVERS",
-	["reaver_ranks"] = "REAVER RANKS",
+	["reaver_lead"] = "ODBICI REAVER",
+	["reaver_ranks"] = "RANGI REAVER",
 
-	["gremlin_lead"] = "LUCKY GREMLINS",
+	["gremlin_lead"] = "PODSTĘPNI GREMLIN",
 	["gremlin_ranks"] = "GREMLIN RANKS",
 
-	["chameleon_lead"] = "SWIFT CHAMELEONS",
-	["chameleon_ranks"] = "CHAMELEON RANKS",
+	["chameleon_lead"] = "SZYBCY CHAMELEONS",
+	["chameleon_ranks"] = "RANGI CHAMELEON",
 
-	["dailies"] = "TODAY'S RECORDS",
-	["most_climbs"] = "MOST CLIMBS",
-	["most_wins"] = "MOST RACE WINS", 
+	["dailies"] = "DZISIEJSI REKORDZIŚCI",
+	["most_climbs"] = "NAJWIĘCEJ WEJŚĆ",
+	["most_wins"] = "NAJWIĘCEJ ZWYCIĘSTW", 
 
 }
 
@@ -1482,38 +1482,38 @@ module.static = {
 module.tutorial = {
 
 
-	["tut_big_1"] = "Welcome to Crazy Stairs!",
-	["tut_big_2"] = "First, learn how to morph. Jump on this pad to morph to Patron!",
-	["tut_big_3"] = "Patrons can create stairs, but you will need mana to cast spells. Here is some Mana for You.",
-	["tut_big_4"] = "You can create stairs with this spell. Click on the corresponding button on the bottom of your screen.",
-	["tut_big_5"] = "All spells need to be executed by jumping.",
-	["tut_big_6"] = "Cool huh? Now morph to Joker. Jokers can flip stairs.",
-	["tut_big_7"] = "Collect this Mana:",
-	["tut_big_8"] = "You can flip stairs with this spell.",
-	["tut_big_9"] = "Some spells need to be executed on stairs.",
-	["tut_big_10"] = "Now morph to Keeper. Keepers can move stairs around.",
-	["tut_big_11"] = "Collect this Mana:",
-	["tut_big_12"] = "You can move stairs with this spell.",
-	["tut_big_13"] = "Jump on the forward arrow to move stairs.",
-	["tut_big_14"] = "Now morph to Wicked. Wickeds can destroy stairs.",
-	["tut_big_15"] = "You will encounter many blocking stairs in this game.",
-	["tut_big_16"] = "Use this spell to destroy blocking stairs.",
-	["tut_big_17"] = "You can destroy above stairs, by jumping on below ones.",
-	["tut_big_18"] = "Now morph to Hacker. Hackers can teleport.",
-	["tut_big_19"] = "Collect this Mana:",
-	["tut_big_20"] = "Use this spell to teleport across platforms.",
-	["tut_big_21"] = "Jump on arrow to teleport.",
-	["tut_big_22"] = "You need to get to this orb at the top of the staircase to win. Good luck!",
+	["tut_big_1"] = "Witamy w Szalonych Schodach!",
+	["tut_big_2"] = "Najpierw naucz się zmieniać klasę. Podskocz na tym polu aby zamienć się w PATRON",
+	["tut_big_3"] = "PATRON może tworzyć schody, ale potrzebuje Mana aby móc to uczynić. Tu jest trochę Mana dla Ciebie!",
+	["tut_big_4"] = "Możesz tworzyć schody tym zaklęciem. Kliknij na odpowiedniej ikonie na spodzie Twojego ekranu.",
+	["tut_big_5"] = "Wszystkie zaklęcia należy wykonać za pomocą podskoku.",
+	["tut_big_6"] = "Czad, co nie? Teraz zmień się w JOKER. Joker może wywracać schody.",
+	["tut_big_7"] = "Zbierz tę Manę:",
+	["tut_big_8"] = "Użyj to zaklęcie aby wywrócić schody.",
+	["tut_big_9"] = "Niektóre zaklęcia trzeba wykonać na schodach.",
+	["tut_big_10"] = "Teraz zmień się w KEEPER. KEEPER może przesuwać schody.",
+	["tut_big_11"] = "Zbierz tę Manę:",
+	["tut_big_12"] = "Możesz przesunąć schody za pomocą tego zaklęcia.",
+	["tut_big_13"] = "Podskocz na właściwej strzałce, aby przesunąć schody do przodu.",
+	["tut_big_14"] = "Teraz zmień się w WICKED. WICKED może usuwać schody.",
+	["tut_big_15"] = "Napotkasz wiele blokujących schodów w tej grze.",
+	["tut_big_16"] = "Użyj to zaklęcie aby usunąć schody.",
+	["tut_big_17"] = "Możesz usunąć powyższe schody, podskakując na poniższych.",
+	["tut_big_18"] = "Teraz zmień się w HACKER. HACKER może się teleportować.",
+	["tut_big_19"] = "Zbierz tę Manę:",
+	["tut_big_20"] = "Użyj tego zaklęcia aby się teleportować między platformami.",
+	["tut_big_21"] = "Podskocz na strzałce w celu teleportacji.",
+	["tut_big_22"] = "Twój cel - Wejdź na sam szczyt i złap kulę końcową. Powodzenia!",
 
-	["tut_select"] = "Select this spell.",
+	["tut_select"] = "Kliknij w to zaklęcie.",
 
-	["tut_small_init"] = "Jump to spawn tutorial",
-	["tut_small_morph"] = "Jump to morph",
-	["tut_small_collect"] = "Collect Mana",
-	["tut_small_arrow"] = "Jump on arrow",
-	["tut_small_stairs"] = "Jump on stairs",
-	["tut_small_pellet"] = "Collect the Orb",
-	--end new
+	["tut_small_init"] = "Podskocz aby rozpocząć!",
+	["tut_small_morph"] = "Podskocz na polu.",
+	["tut_small_collect"] = "Zbierz Mana",
+	["tut_small_arrow"] = "Podskocz na strzałce.",
+	["tut_small_stairs"] = "Podskocz na schodach.",
+	["tut_small_pellet"] = "Złap Kulę Końcową!",
+
 
 }
 
@@ -1682,114 +1682,160 @@ module.spells.tokencosts = {
 
 module.serverfeedback = {
 
-	--failed spell (local)
+	--failed spell selection (after click)
+	--client errors
+	["lockedspell"] = "This spell is locked!",
 	["nomana"] = "Not enough Mana!",
-	["notokens"] = "Not enough tokens!",
-	["coolwait"] = "You can't cast rigs and events now, please wait.",
+	["notokens"] = "Not enough Tokens!",
+	["notinbasic"] = "Events cannot be cast in the Basic Tower.",
+	["coolwait"] = "You can't cast rigs and events now, please wait.", --ultimate cooldown
 	["nomirror"] = "You need to be joined with ghost to walk on mirrors.",
-	--new
 	["noreflected"] = "This spell cannot be used when you are Reflected.",
+	["stashfull"] = "Your stairs stash is full.",
+	["stashempty"] = "You have to steal stairs before casting this spell.",
+	["regenused"] = "Regen already used during this climb.",
+	["notdefault"] = "Drones need to be back in default mode first. Please wait.",
+	["ultwait"] = "Another ultimate spell is in progress. Please wait.",
+	["oneoverload"] = "You can't have multiple Mana Overloads active.",
+	["nounion"] = "You can't use Ghost Union right now.", --when possessed, reflected or hypnotised
+
+	--spell switcher fails
+	["nomuggle"] = "You thought there were secret ultimate spells for Muggle but there weren't.",
+	["nonone"] = "You thought there were secret ultimate spells for None but there weren't.",
+	["nounlocks"] = "Unlock all basic spells to access ultimate spells!",
+
+	--trigger switch fails
 	["noflyarch"] = "You cannot fly as Architect when Possessed, Hypnotized or Reflected.",
 	["noflyarchperm"] = "You cannot fly as Architect when Possessed, Hypnotized or Reflected.",
 	["noblackhole"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
 	["noblackholeperm"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
-	--end new
-	["regenused"] = "Regen already used during this climb.",
 
-	--failed spell (server)
-	["unknown"] = "Unknown issue.", --this should not show for normal players, only exploiters
-	["lockedspell"] = "This spell is locked!",
+	--server errors (unlikely to show)
 	["possessed"] = "You can't use spells while possessed.",
-	["spelllock"] = "You cannot cast spells now",
-	["nothere"] = "You can't use this spell in the tutorial.",
 	["onlyracers"] = "Only racing players can cast spells.",
-	["cancelfirst"] = "You need to cancel current spell first...",
-	["stashfull"] = "Your stairs stash is full.",
-	["stashempty"] = "You have to steal stairs before casting this spell.",
-	["ultwait"] = "Another ultimate spell is in progress. Please wait.",
-	["notdefault"] = "Drones need to be back in default mode first. Please wait.",
-	["noreshuffle"] = "Choose reshuffle mode first!",
-	["oneoverload"] = "You can't have multiple Mana Overloads active.",
+	["spelllock"] = "You cannot cast spells now", --spell lock is active during custom grid changes
+	["nothere"] = "You can't use this spell in the tutorial.",
+	["cancelfirst"] = "You need to cancel current spell first...", --cant start tutorial with spell active
+	["unknown"] = "Unknown issue.", --this should not show for normal players, only exploiters
+
+	--failed spell exectution (after jump) -- shared for all alignments
+	["normalrig"] = "This spell works only on normal or rigged stairs.",
 	["cursed"] = "These stairs are cursed!",
 	["cursed2"] = "Cursed stairs are in the way!",
 	["blocked"] = "This intersection is cursed.",
 	["locked"] = "These stairs are locked.",
 	["platformlocked"] = "Target platform is locked.",
-	["normalrig"] = "This spell works only on normal or rigged stairs.",
 	["noway"] = "Stairs are in the way. (might be invisible)",
 	["noway2"] = "Crossing stairs are in the way. (might be invisible)",
-	["noplatform"] = "No platform found in that direction.",
-	--NEW
-	["nopass"] = "This spell can only be cast on the edge of the staircase.",
-	--END NEW
-	["pass"] = "Pass is already here.",
-	["link"] = "Link is already here.",
-	["noblink"] = "You can only blink through blocking stairs.",
-	["noblink2"] = "You cannot blink on stairs disconnected from the above stairs.",
-	["noflip"] = "Only normal, flipped or rigged stairs can be flipped.",
-	["nothingtocopy"] = "No staircases are available to copy for you nor your ghost.",
 	["wrongdirection"] = "You cannot cast this spell in that direction.",
-	["notfound"] = "Stairs not found.",
-	["nocursedblink"] = "You can't blink around cursed stairs.",
-	["nostairs"] = "There are no stairs here.",
+	["nostairs"] = "There are no stairs here.", 
 	["noground"] = "This spell cannot be cast on the ground level.",
-	["oddonly"] = "This spell cannot be cast on this level.",
+	["oddonly"] = "This spell cannot be cast on this level.", --pro tower
 	["noabove"] = "No stairs found directly above.",
-	["lock"] = "You cannot cast spells now",
-	--["outdrift"] = "Outside drift can only be created on the outer platforms.", --removed
-	["cantgate"] = "This direction is blocked.",
+
+	--alignment specific failed spell exectution (after jump)
+	--patron fails
+	["link"] = "Link is already here.",
+	["toponly"] = "The 'Call the Orb' spell can only be cast on the top level.",
+	["creator"] = "Rank up to Creator to cast links in any direction.",
+	["protector"] = "Rank up to Protector to rebuild any uncursed stairs.",
+
+	--joker fails
+	["noflip"] = "Only normal, flipped or rigged stairs can be flipped.",
+
+	--wicked fails
 	["wall"] = "Wall is already here.",
-	["nocurse"] = "Only normal, cursed or rigged stairs can be cursed/uncursed.",
-	["nogate"] = "These stairs are not gated.",
-	--NEW
+	["annihilator"] = "Rank up to Annihilator to destroy Cursed Stairs.",
+
+	--spectre fails
 	["noghost"] = "This spell only works on normal, rigged and ghosted stairs.",
-	["wrongplace"] = "Other stairs must be in the game area.",
-	["archrace"] = "Architects cannot race!",
-	["toolate"] = "A race is already in progress, try again later.",
-	["blockedplit"] = "Target intersection is cursed.",
-	--END NEW
-	["cursedtarget"] = "There are Cursed Stairs in that destination.",
-	["lockedother"] = "Cannot create stairs yet, other stairs are locked.",
-	["failedgate"] = "Split creation has failed.",
-	["notwist"] = "Those stairs are not twisted.",
-	["wrongmove"] = "Stairs cannot be moved out of game area.",
+
+	--keeper fails
+	["normal"] = "These stairs are normal.", --keeper restore fail
+	["norestore"] = "Thief bypasses and spirals cannot be restored.",
+	["controller"] = "Rank up to Controller, to move any uncursed stairs.",
+	["admiral2"] = "Rank up to Admiral to uncurse Stairs.",
+	["admiral"] = "Rank up to Admiral to uncurse intersections.",
 	["wrongspiralmove"] = "Spiral stairs cannot be moved into the game area.",
 	["blockedmove"] = "Can't move stairs, target intersection is cursed.",
 	["lockedmove"] = "Cannot move stairs yet, blocking stairs are locked.",
-	["normal"] = "These stairs are normal.",
-	["lockedinter"] = "This intersection is locked.",
-	["toponly"] = "The 'Call the Orb' spell can only be cast on the top level.",
-	["duplicatemirror"] = "There is already a mirror on this level.",
-	["norestore"] = "Thief bypasses and spirals cannot be restored.",
+	["wrongmove"] = "Stairs cannot be moved out of game area.",
 
-	--higher rank required
-	["admiral2"] = "Rank up to Admiral to uncurse Stairs.",
-	["admiral"] = "Rank up to Admiral to uncurse intersections.",
-	["infidel"] = "Rank up to Infidel to flicker on cursed intersection.",
-	["banished"] = "Rank up to Banished, to destroy crossing Cursed Stairs.",
-	["annihilator"] = "Rank up to Annihilator to destroy Cursed Stairs.",
-	["disciple"] = "Rank up to Disciple to destroy Platform Splits.",
+	--thief fails
+	["robber"] = "Rank up to Robber to cast this spell on stairs.",
+	["hijacker"] = "Rank up to Hijacker to steal any uncursed stairs.",
+	["pass"] = "Pass is already here.",
 
-	--NEW
+	--hacker fails
+	["noblink"] = "You can only blink through blocking stairs.",
+	["noblink2"] = "You cannot blink on stairs disconnected from the above stairs.",
+
+	--archon fails
+	["disciple"] = "Rank up to Disciple to destroy Platform Gates.",
+	["prodigy"] = "Rank up to Prodigy, to override Gates.",
+	["cantgate"] = "This direction is blocked.", --for archon gates
+	["failedgate"] = "Gate creation has failed.",
+	["nogate"] = "These stairs are not gated.",
+
+	--drifter fails
 	["nomad1"] = "Rank up to Nomad to spin any uncursed stairs.",
 	["nomad2"] = "Rank up to Nomad to drift already drifted stairs.",
-	--END NEW
-	["prodigy"] = "Rank up to Prodigy, to override Gates.",
 	["traveller"] = "Rank up to Traveller to boost Elevators.",
-	["controller"] = "Rank up to Controller, to move any uncursed stairs.",--*
-	["replica"] = "Rank up to Replica, to use this spell to unmerge.",--*
-	--NEW
-	["skeleton"] = "Rank up to Skeleton to remove curses while using this spell.",
-	--END NEW
-	["hijacker"] = "Rank up to Hijacker to steal any uncursed stairs.",
-	["transformer"] = "Rank up to Transformer to splice already spliced stairs.",
-	["strider"] = "Rank up to Strider to double boost UP DRIFTS.",
-	["lich"] = "Rank up to Lich to demolish crossing cursed stairs.",
-	--new for 4.4
-	["creator"] = "Rank up to Creator to cast links in any direction.",
-	["protector"] = "Rank up to Protector to rebuild any uncursed stairs.",
-	["robber"] = "Rank up to Robber to cast this spell on stairs.",
+	["strider"] = "Rank up to Strider to double boost Elevators.",
+	["noboost"] = "The Lift is already at maximum boost.",
+	["noupplatform"] = "Cannot boost, no more platforms above.",
+	["nospin"] = "You can't spin thief's spirals and bypasses",
 
+	--heretic fails
+	["infidel"] = "Rank up to Infidel to flicker on cursed intersection.",
+	["banished"] = "Rank up to Banished, to destroy crossing Cursed Stairs.",
+	["nocurse"] = "Only normal, cursed or rigged stairs can be cursed/uncursed.",
+	["lockedinter"] = "This intersection is locked.", --failed flicker attempt (ie.2 heretics at the same time)
+
+	--splicer fails
+	["transformer"] = "Rank up to Transformer to splice already spliced stairs.",
+	["notwist"] = "Those stairs are not twisted.", --splicer restore fail
+	["failedtwist"] = "Splice creation has failed.",
+
+	--reaver fails
+	["replica"] = "Rank up to Replica, to use this spell to unmerge.",--*
+	["duplicatemirror"] = "There is already a mirror on this level.",
+
+	--necromancer fails
+	["skeleton"] = "Rank up to Skeleton to remove curses while using this spell.",
+	["lich"] = "Rank up to Lich to demolish crossing cursed stairs.",
+	["nothingtocopy"] = "No staircases are available to copy for you nor your ghost.",
+
+	--gremlin fails
+
+	--chameleon fails
+
+	--architect fails
+
+	--keeper and spectre shared
+	["noreshuffle"] = "Choose reshuffle mode first!",
+	--thief and reaver shared
+	["nopass"] = "This spell can only be cast on the edge of the staircase.", 
+	--necromancer and reaver shared (bridges and small mirrors)
+	["noplatform"] = "No platform found in that direction.",
+	--archon and splicer shared
+	["blockedplit"] = "Target intersection is cursed.",
+	["cursedtarget"] = "There are Cursed Stairs in the target intersection.",
+	["wrongplace"] = "Other stairs must be in the game area.", 
+
+	--spell executed successfuly
+	["boosted"] = "Drift boosted!",
+	["overstarted"] = "You have activated Mana Overload!",
+	["overended"] = "Mana Overload ended.",
+	["unlocked"] = "Spell unlocked!",
+
+	--morph fails 	
+	["noobchameleon"] = "Complete the tutorial to be able to use Chameleon!",
+	["chamtutorial"] = "You can't use CHAMELEON in the tutorial!",
+	["champossessed"] = "You can't use chameleon while possessed.",
+	["chamhypnotised"] = "You can't use chameleon while hypnotised.",
+	["chamreflected"] = "You can't use chameleon while reflected.",
+	["bannedclass"] = "%s cannot be used in the Basic Tower.",
 
 	--rig activation
 	["keeperrig"] = "Stairs are moving!",
@@ -1812,15 +1858,6 @@ module.serverfeedback = {
 	["gremlinrig"] = "You have been hypnotised!",
 	["reveal"] = "You have revealed invisible stairs!",
 
-	--drifer lifts
-	["boosted"] = "Drift boosted!",
-	["noboost"] = "Cannot boost, no more platforms above.",
-	["noupplatform"] = "Cannot boost, no more platforms above.",
-
-	--mana overload
-	["overstarted"] = "You have activated Mana Overload!",
-	["overended"] = "Mana Overload ended.",
-
 	--mana share
 	["2minshare"] = "At least 2 mana required...",
 	["noshare"] = "No nearby players to receive mana...",
@@ -1829,61 +1866,58 @@ module.serverfeedback = {
 	["shared"] = "Mana shared with %s!",
 	["received"] = "%s has shared some Mana with you!",
 
-	--prompts
-	--["scancel"] = "Cancel your spell to change alignments.", --removed
-	["morph"] = "Jump here to become %s!",
+	--mana purchase
+	["maxmana"] = "Your mana is already at maximum!",
+	["nopurchase"] = "You do not need to purchase mana in the tutorial!",
+	["limitset"] = "You have a mana limiter active - purchase prevented.", --for refill mana
+
+	--race
 	["race"] = "Jump here to intiate a new race.",
-	["norace"] = "Race is automatic in the infinite mode.",
+	["archrace"] = "Architects cannot race!",
+	["toolate"] = "A race is already in progress, try again later.",
+
+	--music jukebox
+	["music"] = "Music changed successfully.",
+	["nomusic"] = "Music failed to load.",
+
+	--prompts
+	["morph"] = "Jump here to become %s!",
 
 	--misc
 	["secret"] = "Secret found!",
-	["unlocked"] = "Spell unlocked!",
+	["noteleport"] = "Teleport failed!", 
 
-	--chameleon exceptions	
-	["chamtutorial"] = "You can't use CHAMELEON in the tutorial!",
-	["champossessed"] = "You can't use chameleon while possessed.",
-	["chamhypnotised"] = "You can't use chameleon while hypnotised.",
-	["chamreflected"] = "You can't use chameleon while reflected.",
-	--["chamspell"] = "Please execute or cancel current spell first.", --removed
-	["bannedclass"] = "%s cannot be used in the Basic Tower.",
-
+	--codes
 	["nocode"] = "Please enter the code first.",
 	["invalid"] = "This code is invalid.",
 	["old"] = "This code is no longer active.",
 	["basic_arch"] = "You cannot claim free Architect demo in the Basic Tower.",
 	["accepted"] = "Code accepted.",
+	["used"] = "Code has been used already.",
 
 	--free demos
 	["tryspectre"] = "Spectre unlocked for 10 minutes! Do not leave server.",
 	["endspectre"] = "Spectre demo will end in 1 minute!",
 	["trycham"] = "Chameleon unlocked for 10 minutes! Do not leave server.",
-	["new20pass"] = "Mana limit increased!",
-	["newchampass"] = "You can now change alignment during climb!",
-	--NEW
-	["newarchpass"] = "You can now become an ARCHITECT!",
-	["tryarch"] = "Non-VR Architect unlocked for 10 minutes! Do not leave server.",
-	["endarch"] = "Non-VR Architect demo will end in 1 minute!",
-	--END NEW
-	["newspectrepass"] = "You can now become a SPECTRE!",
 	["endcham"] = "Chameleon demo will end in 1 minute!",
 	["trymana"] = "Bigger storage unlocked for 10 minutes! Do not leave server.",
 	["endmana"] = "Bigger storage demo will end in 1 minute!",
+	["tryarch"] = "Non-VR Architect unlocked for 10 minutes! Do not leave server.",
+	["endarch"] = "Non-VR Architect demo will end in 1 minute!",
 
-
-	["used"] = "Code has been used already.",
+	--postbox
 	["tooshort"] = "Your message was too short and not sent.",
 	["sent"] = "Your message was sent successfully, thank you.",
 
-	--NEW 
-	["noobteleport"] = "Complete the tutorial to be able to switch towers!",
-	["noobchameleon"] = "Complete the tutorial to be able to use Chameleon!",
+	--game pass purchased
+	["new20pass"] = "Mana limit increased!",
+	["newchampass"] = "You can now change alignment during climb!",
+	["newarchpass"] = "You can now become an ARCHITECT!",
+	["newspectrepass"] = "You can now become a SPECTRE!",
 
-	--GIFTING
+	--game pass gifting
 	['notingame'] = "Player has left the game, you cannot give the game pass!",
 	['alreadyowns'] = "Player already owns this game pass.",
-	['gotit'] = "You have received %s game pass, courtesy of %s",
-	['given'] = "%s has received %s game pass!",
-	--END NEW
 
 	--custom tower feedbacks
 	["notinrace"] = "You cannot switch to infinite mode during a race!",
@@ -1930,8 +1964,6 @@ module.serverfeedback = {
 	["curse"] = "Drone curse stairs chance changed",
 	["block"] = "Drone curse intersection chance changed",
 
-
-
 }
 
 module.serverbroadcast = {
@@ -1966,41 +1998,6 @@ module.serverbroadcast = {
 	--END NEW
 
 }
-
-module.localfeedback = {
-
-	--["cancel"] = "Cancel other spell first!", --removed
-	["nomana"] = "Not enough Mana!",
-	["notokens"] = "Not enough Tokens!",
-	["unlocked"] = "Spell unlocked!",
-	["maxmana"] = "Your mana is already at maximum!",
-	["nopurchase"] = "You do not need to purchase mana in the tutorial!",
-	["notinbasic"] = "Events cannot be cast in the Basic Tower.",
-	--this is for chamelon clicking on the basic tower banned class
-	--NEW
-	["limitset"] = "You have a mana limiter active - purchase prevented.", --for refill mana
-	["hasarchitect"] = "You already have the Architect Pass!",
-	--END NEW
-	["haschameleon"] = "You already have the Chameleon Pass!",
-	["hasspectre"] = "You already have the Spectre Pass!",
-	["hasmana"] = "You already have the Bigger Storage Pass!",
-	["nomuggle"] = "You thought there were secret ultimate spells for Muggle but there weren't.",
-	["nonone"] = "You thought there were secret ultimate spells for None but there weren't.",
-	["nounlocks"] = "Unlock all basic spells to access ultimate spells!",
-	["onetoken"] = "You have been awarded one %s Spell Token!",
-	["moretokens"] = "You have been awarded some %s Spell Tokens!",
-	["music"] = "Music changed successfully.",
-	["nomusic"] = "Music failed to load.",
-	["noteleport"] = "Teleport failed!", 
-	["norefresh"] = "You cannot refresh yet.",
-	["nounion"] = "You can't use Ghost Union right now.",
-
-	--NEW
-	["failedjoin"] = "Failed to join the race.",
-	--END NEW
-
-}
-
 
 --NEW (redone)
 module.switchon = {
