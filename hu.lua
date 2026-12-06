@@ -163,6 +163,11 @@ module.gui.questions = {
 	["choose"] = "Válaszd meg, hogy ki kapja meg a(z) %s nevű terméket", 
 	["confirm"] = "Szeretnéd ajándékozni a(z) %s nevű terméket ennek a játékosnak: %s?", --second %s is the chosen player
 	["received"] = "Megszerezted a(z) %s terméket, mert %s neked ajándékozta!",
+	['gotit'] = "Megszerezted a(z) %s terméket, mert %s neked ajándékozta!",
+	['given'] = "%s megszerezte a(z) %s terméket!",
+
+	["failedjoin"] = "Nem sikerült csatlakozni a versenybe.",
+	["noobteleport"] = "Végezd el a kiképzést, hogy változtathass tornyot!",
 
 	["architect"] = "Architect",
 	["mana"] = "+10 Mana Tárhely",
@@ -1662,101 +1667,161 @@ module.spells.tokencosts = {
 }
 
 module.serverfeedback = {
-
-	--failed spell (local)
+	
+	--failed spell selection (after click)
+	--client errors
+	["lockedspell"] = "Ez a varázslat le van zárva!",
 	["nomana"] = "Nincs elég Manád!",
 	["notokens"] = "Nincs elég Zsetonod!",
-	["coolwait"] = "Most nem lehet eseményeket és rigeket varázsolni, kérlek várj ",
+	["notinbasic"] = "Nem használhatsz eseményeket a kezdő toronyban.",
+	["coolwait"] = "Most nem lehet eseményeket és rigeket varázsolni, kérlek várj.",
 	["nomirror"] = "Előbb válj egybe a szellemeddel!",
 	["noreflected"] = "Ezt a varázsigét nem lehet használni tükröződöttként.",
+	["stashfull"] = "Tele van a leltárad.",
+	["stashempty"] = "El kell lopnod egy lépcsőt mielőtt megvarázsolhatnád ezt a varázslatot.",
+	["regenused"] = "Ebben a mászásban már regeneráltál.",
+	["notdefault"] = "A Drónok már egy különleges módban vannak. Kérlek várj.",
+	["ultwait"] = "Egy másik különleges varázslat van folyamatban. Kérlek várj.",
+	["oneoverload"] = "Nem lehet egyszerre több Mana Túltöltésed aktív.",
+	["nounion"] = "Most nem használhatod a Szellem Uniót.",
+	
+	--spell switcher fails
+	["nomuggle"] = "Azt hitted, hogy Mugglenek van titkos különleges varázslatja, de valójában nincs.",
+	["nonone"] = "Azt hitted, hogy Nonenak van titkos különleges varázslatja, de valójában nincs.",
+	["nounlocks"] = "Szerezd meg az összes átlagos varázslatot, hogy hozzáférj a különleges varázslatokhoz!",
+	
+	--trigger switch fails
 	["noflyarch"] = "Nem repülhetsz megszállottként, hipnotizáltként, vagy tükröződöttként.",
 	["noflyarchperm"] = "Nem repülhetsz megszállottként, hipnotizáltként, vagy tükröződöttként.",
 	["noblackhole"] = "Nem használhatod a fekete lyukat megszállottként, hipnotizáltként, vagy tükröződöttként.",
 	["noblackholeperm"] = "Nem használhatod a fekete lyukat megszállottként, hipnotizáltként, vagy tükröződöttként.",
-	["regenused"] = "Ebben a mászásban már regeneráltál.",
 
-	--failed spell (server)
-	["unknown"] = "Ismeretlen hiba.", --this should not show for normal players, only exploiters
-	["lockedspell"] = "Ez a varázslat le van zárva!",
+	--server errors (unlikely to show)
 	["possessed"] = "Nem használhatsz varázslatokat miközben meg vagy szállva.",
-	["spelllock"] = "Most nem használhatsz varázslatokat.",
-	["nothere"] = "Ezt a varázslatot nem használhatod a kiképzésben.",
 	["onlyracers"] = "Csak versenyzők varázsolhatnak.",
-	["cancelfirst"] = "Előbb szüntesd meg a jelenlegi varázslatot...",
-	["stashfull"] = "Tele van a leltárad.",
-	["stashempty"] = "El kell lopnod egy lépcsőt mielőtt megvarázsolhatnád ezt a varázslatot.",
-	["ultwait"] = "Egy másik különleges varázslat van folyamatban. Kérlek várj.",
-	["notdefault"] = "A Drónoknak előbb vissza kell váltaniuk alap módba. Kérlek várj.",
-	["noreshuffle"] = "Előbb válaszd meg az átrendezésnek a módját!",
-	["oneoverload"] = "Nem lehet egyszerre több Mana Túltöltésed aktív.",
+	["spelllock"] = "Most nem használhatsz varázslatokat.", --spell lock is active during custom grid changes
+	["nothere"] = "Ezt a varázslatot nem használhatod a kiképzésben.",
+	["cancelfirst"] = "Előbb szüntesd meg a jelenlegi varázslatot...", --cant start tutorial with spell active
+	["unknown"] = "Ismeretlen hiba.", --this should not show for normal players, only exploiters
+	
+	--failed spell exectution (after jump) -- shared for all alignments
+	["normalrig"] = "Ez a varázslat csak normális vagy riges lépcsőkön működik.",
 	["cursed"] = "Ez a lépcső átkozott!",
 	["cursed2"] = "A szembem álló lépcső átkozott!",
 	["blocked"] = "Ez a kereszteződés átkozott.",
 	["locked"] = "Ez a lépcső le van zárva.",
 	["platformlocked"] = "Ez, vagy a célba vett felület le van zárva.",
-	["normalrig"] = "Ez a varázslat csak normális vagy riges lépcsőkön működik.",
 	["noway"] = "Van egy lépcső ebben az irányban. (lehet, hogy láthatatlan)",
 	["noway2"] = "Van egy keresztező lépcső ebben az irányban. (lehet, hogy láthatatlan)",
-	["noplatform"] = "Nincs felület ebben az irányban.",
-	["nopass"] = "Ezt a varázslatot csak a torony szélén lehet végrehajtani.",
-	["pass"] = "Már van itt egy kitérő.",
-	["link"] = "Már van itt egy kapocs.",
-	["noblink"] = "Csak útban álló lépcsőkön lehet átvillanni.",
-	["noblink2"] = "Csak olyan lépcsőkön lehet végrehajtani ezt a varázslatot, amelyeknek a teteje hozzá ér a felülethez.",
-	["noflip"] = "Csak normális, megfordított vagy riges lépcsőket lehet megfordítani.",
-	["nothingtocopy"] = "Nincs itt lépcső, amelyet te vagy a szellemed lemásolhatna.",
 	["wrongdirection"] = "Nem lehet ezt a varázslatot végrehajtani ebben az irányban.",
-	["notfound"] = "Nem található itt lépcső.",
-	["nocursedblink"] = "Nem lehet átkozott lépcsőkön átvillanni.",
 	["nostairs"] = "Nincs itt helyes irányban álló lépcső.",
 	["noground"] = "Ezt a varázslatot nem lehet végrehajtani a földszinten.",
 	["oddonly"] = "Ezt a varázslatot nem lehet végrehajtani ezen a szinten.",
 	["noabove"] = "Nincs közvetlenül feletted lépcső.",
-	["lock"] = "Most nem használhatsz varázslatokat.",
-	["cantgate"] = "Ez az irány le van zárva.",
+
+	--alignment specific failed spell exectution (after jump)
+	--patron fails
+	["link"] = "Már van itt egy kapocs.",
+	["toponly"] = "Ezt a varázslatot csak a legfelső szinten lehet megvarázsolni.",
+	["creator"] = "Csak akkor használhatsz kapcsokat bármilyen nem átkozott kereszteződésben, ha rendelkezel Creator ranggal.",
+	["protector"] = "Csak akkor építhetsz újra nem átkozott lépcsőket, ha rendelkezel Protector ranggal.",
+	
+	--joker fails
+	["noflip"] = "Csak normális, megfordított vagy riges lépcsőket lehet megfordítani.",
+	
+	--wicked fails
 	["wall"] = "Itt van egy fal vagy kapu.",
-	["nocurse"] = "Ez a varázslat csak normális, riges vagy átkozott lépcsőkön működik.",
-	["nogate"] = "Ezen a lépcsőn nincs egy kapu.",
+	["annihilator"] = "Csak akkor pusztíthatsz el átkozott lépcsőket, ha rendelkezel Annihilator ranggal.",
+	
+	--spectre fails
 	["noghost"] = "Ez a varázslat csak normális, riges, vagy szellemesített lépcsőkön működik.",
-	["wrongplace"] = "A másik lépcsőnek a játék területen belül kell lennie.",
-	["archrace"] = "Nem változhatsz át Architectté miközben versenyzel.",
-	["toolate"] = "Most éppen van egy verseny folyamatban. Várd meg, hogy a mostani verseny befejeződjön.",
-	["blockedplit"] = "A célba vett irányban lévő kereszteződés átkozott.",
-	["cursedtarget"] = "Átkozott Lépcső van ebben az irányban.",
-	["lockedother"] = "Még nem lehet végrehajtani ezt a varázslatot, a másik lépcső le van zárva.",
-	["failedgate"] = "Nem sikerült kapukat létrehozni.",
-	["notwist"] = "Ez a lépcső nem csavart.",
-	["wrongmove"] = "Nem lehet a lépcsőt a játék területen kívülre mozgatni.",
+	
+	--keeper fails
+	["normal"] = "Ez a lépcső normális.", --keeper restore fail
+	["norestore"] = "Nem lehet helyreállítani kitérőket és csigalépcsőket.",
+	["controller"] = "Rank up to Controller, to move any uncursed stairs.",
+	["admiral2"] = "Csak akkor állíthatsz helyre átkozott lépcsőket, ha rendelkezel Admiral ranggal.",
+	["admiral"] = "Csak akkor állíthatsz helyre átkozott kereszteződéseket, ha rendelkezel Admiral ranggal.",
 	["wrongspiralmove"] = "Nem lehet a csigalépcsőt a toronyba mozgatni.",
 	["blockedmove"] = "Nem lehet a lépcsőt mozgatni, mert ez a kereszteződés átkozott.",
 	["lockedmove"] = "Még nem lehet a lépcsőt mozgatni, mert az útban álló lépcső le van zárva.",
-	["normal"] = "Ez a lépcső normális.",
-	["lockedinter"] = "Ez a kereszteződés le van zárva.",
-	["toponly"] = "Ezt a varázslatot csak a legfelső szinten lehet megvarázsolni.",
-	["duplicatemirror"] = "Már van egy tükör ezen a szinten.",
-	["norestore"] = "Nem lehet helyreállítani kitérőket és csigalépcsőket.",
-
-	--higher rank required
-	["admiral2"] = "Csak akkor állíthatsz helyre átkozott lépcsőket, ha rendelkezel Admiral ranggal.",
-	["admiral"] = "Csak akkor állíthatsz helyre átkozott kereszteződéseket, ha rendelkezel Admiral ranggal.",
-	["infidel"] = "Csak akkor használhatod ezt a varázslatot átkozott kereszteződésekben, ha rendelkezel Infidel ranggal.",
-	["banished"] = "Csak akkor pusztíthatsz el útban álló Átkozott Lépcsőket, ha rendelkezel Banished ranggal.",
-	["annihilator"] = "Csak akkor pusztíthatsz el átkozott lépcsőket, ha rendelkezel Annihilator ranggal.",
+	["wrongmove"] = "Nem lehet a lépcsőt a játék területen kívülre mozgatni.",
+	
+	--thief fails
+	["robber"] = "Csak akkor használhatod ezt a varázsigét lépcsőkön, ha rendelkezel Robber ranggal.",
+	["hijacker"] = "Csak akkor lophatsz el bármilyen nem átkozott lépcsőt, ha rendelkezel Hijacker ranggal.",
+	["pass"] = "Már van itt egy kitérő.",
+	
+	--hacker fails
+	["noblink"] = "Csak útban álló lépcsőkön lehet átvillanni.",
+	["noblink2"] = "Csak olyan lépcsőkön lehet végrehajtani ezt a varázslatot, amelyeknek a teteje hozzá ér a felülethez.",
+	
+	--archon fails
 	["disciple"] = "Csak akkor pusztíthatsz el Felületen lévő Kapukat, ha rendelkezel Disciple ranggal.",
+	["prodigy"] = "Csak akkor írhatsz felül kapukat, ha rendelkezel Prodigy ranggal.",
+	["cantgate"] = "Ez az irány le van zárva.", --for archon gates
+	["failedgate"] = "Nem sikerült kapukat létrehozni.",
+	["nogate"] = "Ezen a lépcsőn nincs egy kapu.",
+	
+	--drifter fails
 	["nomad1"] = "Csak akkor forgathatsz meg bármilyen nem átkozott lépcsőt, ha rendelkezel Nomad ranggal.",
 	["nomad2"] = "Csak akkor sodarhatsz meg megsodort lépcsőket, ha rendelkezel Nomad ranggal.",
-	["prodigy"] = "Csak akkor írhatsz felül kapukat, ha rendelkezel Prodigy ranggal.",
 	["traveller"] = "Csak akkor emelhetsz fel lifteket, ha rendelkezel Traveller ranggal.",
-	["controller"] = "Csak akkor mozgathatsz meg bármilyen nem átkozott lépcsőt, ha rendelkezel Controller ranggal.",--*
-	["replica"] = "Csak akkor válhatsz szét a szellemeddel ezzel a varázslattal, ha rendelkezel Replica ranggal.",--*
-	["skeleton"] = "Csak akkor távolíthatsz el átkokat ezzel a varázslattal, ha rendelkezel Skeleton ranggal.",
-	["hijacker"] = "Csak akkor lophatsz el bármilyen nem átkozott lépcsőt, ha rendelkezel Hijacker ranggal.",
-	["transformer"] = "Csak akkor írhatsz felül megcsavart lépcsőket, ha rendelkezel Transformer ranggal.",
 	["strider"] = "Csak akkor emelhetsz meg mégegyszer lifteket, ha rendelkezel Strider ranggal.",
+	["noboost"] = "Nem lehet a liftet tovább emelni.",
+	["noupplatform"] = "Nem lehet a liftet emelni, nincs feletted felület.",
+	["nospin"] = "Nem forgathatsz meg kitérőket és csigalépcsőket.",
+	
+	--heretic fails
+	["infidel"] = "Csak akkor használhatod ezt a varázslatot átkozott kereszteződésekben, ha rendelkezel Infidel ranggal.",
+	["banished"] = "Csak akkor pusztíthatsz el útban álló Átkozott Lépcsőket, ha rendelkezel Banished ranggal.",
+	["nocurse"] = "Ez a varázslat csak normális, riges vagy átkozott lépcsőkön működik.",
+	["lockedinter"] = "Ez a kereszteződés le van zárva.", --failed flicker attempt (ie.2 heretics at the same time)
+	
+	--splicer fails
+	["transformer"] = "Csak akkor írhatsz felül megcsavart lépcsőket, ha rendelkezel Transformer ranggal.",
+	["notwist"] = "Ez a lépcső nem csavart.", --splicer restore fail
+	["failedtwist"] = "Nem sikerült a lépcsőket megcsavarni.",
+	
+	--reaver fails
+	["replica"] = "Csak akkor válhatsz szét a szellemeddel ezzel a varázslattal, ha rendelkezel Replica ranggal.",
+	["duplicatemirror"] = "Ezen a szinten már van egy tükör.",
+	
+	--necromancer fails
+	["skeleton"] = "Csak akkor távolíthatsz el átkokat ezzel a varázslattal, ha rendelkezel Skeleton ranggal.",
 	["lich"] = "Csak akkor pusztíthatsz el útban álló Átkozott Lépcsőket, ha rendelkezel Lich ranggal.",
-	["creator"] = "Csak akkor használhatsz kapcsokat bármilyen nem átkozott kereszteződésben, ha rendelkezel Creator ranggal.",
-	["protector"] = "Csak akkor építhetsz újra nem átkozott lépcsőket, ha rendelkezel Protector ranggal.",
-	["robber"] = "Csak akkor használhatod ezt a varázsigét lépcsőkön, ha rendelkezel Robber ranggal.",
+	["nothingtocopy"] = "Nincs itt lépcső, amelyet te vagy a szellemed lemásolhatna.",
+	
+	--gremlin fails
+	
+	--chameleon fails
+	
+	--architect fails
+	
+	--keeper and spectre shared
+	["noreshuffle"] = "Előbb válaszd meg az átrendezésnek a módját!",
+	--thief and reaver shared
+	["nopass"] = "Ezt a varázslatot csak a torony szélén lehet végrehajtani.",
+	--necromancer and reaver shared (bridges and small mirrors)
+	["noplatform"] = "Ebben az irányban nincs felület.",
+	--archon and splicer shared
+	["blockedplit"] = "A célba vett kereszteződés átkozott.",
+	["cursedtarget"] = "Átkozott Lépcső van ebben az irányban.",
+	["wrongplace"] = "A másik lépcsőnek a játék területen belül kell lennie.",
+
+	--spell executed successfuly
+	["boosted"] = "Lift megemelve!",
+	["overstarted"] = "Aktiváltad a Mana Túltöltést!",
+	["overended"] = "Mana Túltöltés befejezve",
+	["unlocked"] = "Varázslat feloldva!",
+
+	--morph fails 	
+	['noobchameleon'] = "Végezd el a kiképzést, hogy Chameleont használhass!",
+	["chamtutorial"] = "Nem használhatsz Chameleont a kiképzésben!",
+	["champossessed"] = "Nem használhatsz Chameleont miközben meg vagy szállva.",
+	["chamhypnotized"] = "Nem használhatsz Chameleont miközben hipnotizálva vagy.",
+	["chamreflected"] = "Nem használhatsz Chameleont miközben a tükörképedet irányítod.",
+	["bannedclass"] = "Ezt az osztályt (%s) nem lehet használni a kezdő toronyban.",
 
 	--rig activation
 	["keeperrig"] = "A lépcső mozog!",
@@ -1778,16 +1843,7 @@ module.serverfeedback = {
 	["reaverrig"] = "Meg lettél tükröződve!",
 	["gremlinrig"] = "Meg lettél hipnotizálva!",
 	["reveal"] = "Megtaláltál egy láthatatlan lépcsőt!",
-
-	--drifer lifts
-	["boosted"] = "Lift megemelve!",
-	["noboost"] = "Nem lehet a liftet emelni, nincs feletted felület.",
-	["noupplatform"] = "Nem lehet a liftet emelni, nincs feletted felület.",
-
-	--mana overload
-	["overstarted"] = "Aktiváltad a Mana Túltöltést!",
-	["overended"] = "Mana Túltöltés befejezve",
-
+	
 	--mana share
 	["2minshare"] = "Legalább 2 Mana szükséges a megosztáshoz.",
 	["noshare"] = "Nincs közeledben játékos...",
@@ -1795,58 +1851,60 @@ module.serverfeedback = {
 	["toomuch"] = "%s tele van Manával!",
 	["shared"] = "Megosztottál Manát %s nevű játékossal!",
 	["received"] = "%s megosztotta veled a Manáját!",
+	
+	--mana purchase
+	["maxmana"] = "Már tele vagy Manával!",
+	["nopurchase"] = "Nem lehet Manát venni a kiképzésben!",
+	["limitset"] = "Be van kapcsolva a Mana határoló - vásárlás megakadályozva.",  --for refill mana
+
+	--race
+	["race"] = "Ugorj ide, hogy elkezdj egy versenyt!",
+	["archrace"] = "Architectként nem lehet versenyezni.",
+	["toolate"] = "Most éppen van egy verseny folyamatban. Várd meg, hogy a mostani verseny befejeződjön.",
+	
+	--music jukebox
+	["music"] = "Zene sikeresen megváltoztatva.",
+	["nomusic"] = "Nem sikerült a zenét betölteni.",
 
 	--prompts
 	["morph"] = "Ugorj ide, hogy %s legyél!",
-	["race"] = "Ugorj ide, hogy elkezdj egy versenyt!",
-	["norace"] = "A versenyzés automatikus a végtelen módban.",
 
 	--misc
 	["secret"] = "Titok megtalálva!",
-	["unlocked"] = "Varázslat feloldva!",
+	["noteleport"] = "Teleportálás sikertelen!", 
 
-	--chameleon exceptions	
-	["chamtutorial"] = "Nem használhatsz Chameleont a kiképzésben!",
-	["champossessed"] = "Nem használhatsz Chameleont miközben meg vagy szállva.",
-	["chamhypnotized"] = "Nem használhatsz Chameleont miközben hipnotizálva vagy.",
-	["chamreflected"] = "Nem használhatsz Chameleont miközben a tükörképedet irányítod.",
-	["morphpossessed"] = "Nem változtathatsz osztályt miközben meg vagy szállva.",
-	["morphhypnotized"] = "Nem változtathatsz osztályt miközben hipnotizálva vagy.",
-	["morphreflected"] = "Nem változtathatsz osztályt miközben a tükörképedet irányítod.",
-	["bannedclass"] = "Ezt az osztályt (%s) nem lehet használni a kezdő toronyban.",
-
+	--codes
 	["nocode"] = "Légyszíves előbb írj be egy kódot.",
 	["invalid"] = "Ez a kód nem érvényes.",
 	["old"] = "Ez a kód nem aktív.",
 	["basic_arch"] = "Ezt a kódot nem használhatod a kezdő toronyban.",
 	["accepted"] = "Kód elfogadva.",
-
+	["used"] = "Ezt a kódot elhasználtad.",
+	
 	--free demos
 	["tryspectre"] = "Spectre feloldva 10 percig! Ne hagyd el a szervert.",
 	["endspectre"] = "Spectre demó 1 perc múlva véget ér!",
 	["trycham"] = "Chameleon feloldva 10 percig! Ne hagyd el a szervert.",
 	["new20pass"] = "Mana tárhely megnövelve!",
-	["newchampass"] = "Most változtathatsz osztályt mászás közben!",
 	["tryarch"] = "VR-nélküli Architect feloldva 10 percig! Ne hagyd el a szervert.",
-	["newarchpass"] = "Most lehetsz ARCHITECT!",
 	["endarch"] = "VR-nélküli Architect demó 1 perc múlva véget ér!",
-	["newspectrepass"] = "Most lehetsz SPECTRE!",
 	["endcham"] = "Chameleon demó 1 perc múlva véget ér!",
 	["trymana"] = "Nagyobb tárhely feloldva 10 percig! Ne hagyd el a szervert.",
 	["endmana"] = "Nagyobb tárhely demó 1 perc múlva véget ér!",
-
-	["used"] = "Ezt a kódot elhasználtad.",
+	
+	--postbox
 	["tooshort"] = "Az üzeneted túl rövid volt és nem lett elküldve.",
 	["sent"] = "Az üzeneted sikeresen el lett küldve, köszönjük.",
 
-	["noobteleport"] = "Végezd el a kiképzést, hogy változtathass tornyot!",
-	['noobchameleon'] = "Végezd el a kiképzést, hogy Chameleont használhass!",
-
-	--GIFTING
+	--game pass purchased
+	["new20pass"] = "Mana tárhely megnövelve!",
+	["newchampass"] = "Mostantól változtathatsz osztályt mászás közben!",
+	["newspectrepass"] = "Mostantól lehetsz ARCHITECT!",
+	["newspectrepass"] = "Mostantól lehetsz SPECTRE!",
+	
+	--game pass gifting
 	['notingame'] = "Nem sikerült ajándékozni, mert a játékos elhagyta a játékot!",
 	['alreadyowns'] = "A játékosnak már megvan ez a termék.",
-	['gotit'] = "Megszerezted a(z) %s terméket, mert %s neked ajándékozta!",
-	['given'] = "%s megszerezte a(z) %s terméket!",
 
 	--custom tower feedbacks
 	["notinrace"] = "Nem állíthatod át a torony módját egy verseny közben!",
@@ -1919,34 +1977,6 @@ module.serverbroadcast = {
 
 }
 
-module.localfeedback = {
-
-	["nomana"] = "Nincs elég Manád!",
-	["notokens"] = "Nincs elég Zsetonod!",
-	["unlocked"] = "Varázslat feloldva!",
-	["maxmana"] = "Már tele vagy Manával!",
-	["nopurchase"] = "Nem lehet Manát venni a kiképzésben!",
-	["notinbasic"] = "Nem használhatsz eseményeket a kezdő toronyban.",
-	--this is for chamelon clicking on the basic tower banned class
-	["limitset"] = "Be van kapcsolva a Mana határoló - vásárlás megakadályozva.", --for refill mana
-	["hasarchitect"] = "Már megvan az Architect osztály!",
-	["haschameleon"] = "Már megvan a Chameleon osztály!",
-	["hasspectre"] = "Már megvan a Spectre osztály!",
-	["hasmana"] = "Már megvan a Nagyobb Tárhely!",
-	["nomuggle"] = "Azt hitted, hogy Mugglenek van titkos különleges varázslatja, de valójában nincs.",
-	["nonone"] = "Azt hitted, hogy Nonenak van titkos különleges varázslatja, de valójában nincs.",
-	["nounlocks"] = "Szerezd meg az összes átlagos varázslatot, hogy hozzáférj a különleges varázslatokhoz!",
-	["onetoken"] = "Meg lettél jutalmazva egy %s Varázs Zsetonnal!",
-	["moretokens"] = "Meg lettél jutalmazva néhány %s Varázs Zsetonnal!",
-	["music"] = "Zene sikeresen megváltoztatva.",
-	["nomusic"] = "Nem sikerült a zenét betölteni.",
-	["noteleport"] = "Teleportálás sikertelen!", 
-	["norefresh"] = "Még nem tudsz újratölteni.",
-	["failedjoin"] = "Nem sikerült csatlakozni a versenybe.",
-	["nounion"] = "Most nem használhatod a Szellem Uniót.",
-
-}
-
 module.switchon = {
 
 	["JOKER1"] = "Nem fogsz felfedni láthatatlan lépcsőket.",
@@ -1958,7 +1988,6 @@ module.switchon = {
 	["ARCHON1"] = "Csak felfelé vezető kapuk hatnak rád.",
 	["DRIFTER1"] = "Nem fogsz aktiválni Drifter Rigeket.",
 	["SPLICER1"] = "Nem fogsz aktiválni Splicer Rigeket.",
-	--["GREMLIN1"] = "Közelben lévő Dugóhúzók lezárva.",
 	["NONE"] = "Különleges hatásokra való immunitás bekapcsolva.",
 
 }
@@ -1974,7 +2003,6 @@ module.switchoff = {
 	["ARCHON1"] = "A lefelé vezető kapukon kívül az összes kapu hat rád.",
 	["DRIFTER1"] = "Aktiválni fogsz Drifter Rigeket.",
 	["SPLICER1"] = "Aktiválni fogsz Splicer Rigeket.",
-	--["GREMLIN1"] = "Közelben lévő Dugóhúzók feloldva.",
 	["NONE"] = "Különleges hatásokra való immunitás kikapcsolva.",
 }
 
