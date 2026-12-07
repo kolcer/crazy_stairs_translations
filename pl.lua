@@ -1519,136 +1519,133 @@ module.tutorial = {
 
 module.where = {
 
-	["platform"] = "Must be executed on platform. Won't work on bottom nor even levels in pro towers.",
-	["arrow"] = "Must be executed on platform's arrows.",
-	["stairs"] = "Must be executed on stairs.",
-	["above"] = "Must be executed on below stairs, to affect the above stairs. Works on links too.",
-	["dynamic"] = "May affect both below and above stairs.",
-	["both"] = "Can be executed on either platform's arrows or stairs.",
-	["both2"] = "Can be executed on either platform or stairs.",
-	["both3"] = "Can be executed on platform's arrows or stairs on higher ranks.",
-	["anywhere"] = "Can be executed anywhere.",
-	["nowhere"] = "This spell does not require an execution.",
+	["platform"] = "Musi być wykonane na schodach. Nie zadziała na zerowym poziomie ani na parzystych pozimach Zaawansowanej Wieży.",
+	["arrow"] = "Musi być wykonane na strzałkach platformy.",
+	["stairs"] = "Musi być wykanane na schodach.",
+	["above"] = "Musi być wykonane na poniższych schodach, aby zadziałać na powyższe schody. Zadziała też na Mostach.",
+	["dynamic"] = "Może zadziałać na powyższe i poniższe schody.",
+	["both"] = "Można wykonać na strzałkach platformy albo schodach.",
+	["both2"] = "Można wykonać na platformach albo na schodach.",
+	["both3"] = "Można wykonać na strzałkach platformy albo na schodach, jeśli masz odpowiendnią rangę.",
+	["anywhere"] = "Można wykonać gdziekolwiek.",
+	["nowhere"] = "To zaklęcie nie wymaga wykonania.",
 
 }
 
 module.guide = {
 
-	--arrows
 	["arrow"] = {
-		["through"] = "Can be executed on an empty intersection or through non-blocking stairs",
-		["link"] = "Can be executed on an empty intersection or through non-blocking stairs. Rank up to Creator to cast Link in any direction.",
-		["superforced"] = "Can be executed on an empty intersection, or through crossing stairs. Rank up to Banished to demolish crossing cursed stairs.",
-		--new
-		["superforcednecro"] = "Can be executed on an empty intersection, or through crossing stairs. Rank up to Lich to demolish crossing cursed stairs.",
-		--end new
-		["flicker"] = "Can be executed on an empty intersection. Rank up to Infidel to execute on a cursed intersection.",
-		["any"] = "Can be executed on any un-cursed intersection.",
-		["wall"] = "Can be executed on any un-cursed intersection, without a Wall or Gate in the way.",
-		["forced"] = "Can be executed on an empty intersection, or through un-cursed crossing stairs.",
-		["halfsoft"] = "Can be executed on an empty intersection, or through un-cursed crossing stairs on higher ranks.",
-		["soft"] = "Can be executed on an empty intersection only.",
-		["soft2"] = "Can be executed on an empty intersection. Ranked up Thieves can cast this spell on normal or rigged stairs.",
-		["hack"] = "Can be executed on an intersection with any un-cursed crossing stairs only.",
-		["sidepass"] = "Can be executed on any un-cursed intersection without a Bypass yet.",
+		
+		["through"] = "Można wykonać na pustym przedziale albo przez nie-blokujące schody.",
+		["link"] = "Można wykonać na pustym przedziale albo przez nie-blokujące schody. Uzyskaj rangę CREATOR, aby użyć w dowolnym nieprzeklętym kierunku.",
+		["superforced"] = "Można wykonać na pustym przedziale, albo przez przeciwległe schody. Uzyskaj rangę BANISHED, aby móc wykonywać zaklęcie przez przeklęte przeciwległe schody.",
+		["superforcednecro"] = "Można wykonać na pustym przedziale, albo przez przeciwległe schody. Uzyskaj rangę LICH, aby móc wykonywać zaklęcie przez przeklęte przeciwległe schody.",
+		["flicker"] = "Można wykonać na pustych przedziałach. Uzyskaj rangę INFIDEL, aby móc wykonywać to zaklęcie na przeklętych przedziałach.",
+		["any"] = "Można wykonać na dowolnym nieprzeklętym przedziale.",
+		["wall"] = "Można wykonać na dowolnym nieprzeklętym przedziale, bez ściany ani wrót.",
+		["forced"] = "Można wykonać na pustym przedziale, albo przez przeciwległe nieprzeklęte schody.",
+		["soft"] = "Można wykonać tylko na pustych przedziałach.",
+		["soft2"] = "Można wykonać na pustych przedziałach. Uzyskaj rangę ROBBER, aby móc wykonywać to zaklęcie również na zwykłych schodach lub z schodach Ustawką.",
+		["hack"] = "Można wykonać tylko na przedziałach z przeciwległymi nieprzeklętymi schodami.",
+		["sidepass"] = "Można wykonać na dowolnym nieprzeklętym przedziale bez istniejącego już Obejścia.",
+		
 	},
 
 	["platform"]= {
 
-
-		--platform
-		["middle"] = "This spell has no special requirements.",
-		["diag"] = "Can be executed in both inner and outer diagonal directions.",
-		["outer"] = "Can be executed in perpendicular outer directions only.",
-		["centre"] = "This spell will demolish any small mirrors already on the current level, but not the big one.",
-		["inner"] = "Can be executed in inner diagonal directions only, without a link yet.",
-		["prevolve"] = "Can be executed in both clockwise and counterclockwise directions.",
-		["top"] = "Can be exectued on top platforms only.",
+		["middle"] = "To zaklęcie nie posiada dodatkowych wymagań.",
+		["diag"] = "To zaklęcie zadziała tylko na przekątnych kierunkach.",
+		["outer"] = "Można wykonać tylko na zewnętrznych platformach w kierunkach na zewnątrz wieży.",
+		["centre"] = "To zaklęcie zadziała na dowolnej normalnej platforme, pod warunkiem że nie ma na tym poziome jeszcze Wielkiego Lustra",
+		["inner"] = "To zaklęcie zadziała tylko na przekątnych kierunkach wewnątrz wieży",
+		["prevolve"] = "Można wykonać w kierunku ruchu wskazówek zegara albo w przeciwnym.",
+		["top"] = "Można wykonać tylko na sczycie wieży.",
 	},
 
 	["stairs"] ={
 
-		["cursed"] = "Can be exectued on normal, rigged or cursed stairs.",
-		["all"] = "Can be executed on any stairs. Rank up to Annihilator to destroy cursed stairs.",
-		["steal"] = "Can be executed on normal or rigged stairs. Rank up to Hijacker to steal any un-cursed stairs.",
-		["onedirection"] = "Can be executed on normal or rigged stairs. Rank up to Controller to move any un-cursed stairs.",
-		["straight"] = "Can be executed on normal or rigged stairs. Rank up to Controller to move any un-cursed stairs.",
-		["rotate"] = "Can be executed on normal or rigged stairs. Rank up to Controller to move any un-cursed stairs.",
-		["rebuild"] = "Can be executed on normal or rigged stairs. Rank up to Protector to rebuild any un-cursed stairs.",
-		["flip"]= "Can be executed on normal, flipped or rigged stairs.",
-		["gate"] = "Can be executed on normal or rigged stairs. Rank up to Prodigy to override gates.",
-		["gatestr"] = "Can be executed on normal or rigged stairs. Rank up to Prodigy to override gates",
-		["gaterot"] = "Can be executed on normal or rigged stairs. Rank up to Prodigy to override gates",
-		["twist"] = "Can be executed on normal or rigged stairs. Rank up to Transformer to override splices.",
-		["twiststr"] = "Can be executed on normal or rigged stairs. Rank up to Transformer to override splices.",
-		["twistrot"] = "Can be executed on normal or rigged stairs. Rank up to Transformer to override splices.",
-		["spin"] = "Can be executed on normal or rigged stairs. Rank up to Nomad to spin any un-cursed stairs.",
-		["drift"] = "Can be executed on normal or rigged stairs. Rank up to Nomad to drift already drifted stairs.",
-		["escalator"] = "Can be executed on normal or rigged stairs only.",
-		["oneway"] = "Can be executed on normal or rigged stairs only.",
-		["revolve"] = "Can be executed on normal or rigged stairs only.",
-		["normalrig"] = "Can be executed on normal or rigged stairs only.",
-		["corkscrew"] = "Can be executed on normal or rigged stairs only."
+		["cursed"] = "Można wykoanać na dowolnych schodach, również przeklętych.",
+		["all"] = "Można wykonać na dowolnych schodach. Uzyskaj rangę ANNIHILATOR, aby móc wykonać na przeklętych schodach.",
+		["steal"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę HIJACKER, aby móc kraść dowolne nieprzeklęte schody.",
+		["onedirection"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę CONTROLLER, aby móc przesuwać dowolne nieprzeklęte schody.",
+		["straight"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę CONTROLLER, aby móc przesuwać dowolne nieprzeklęte schody.",
+		["rotate"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę CONTROLLER, aby móc obracać dowolne nieprzeklęte schody.",
+		["rebuild"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę PROTECTOR, aby móc odbudować dowolne nieprzeklęte schody.",
+		["flip"]= "Można wykonać na normalych albo wywróconych schodach i schodach z Ustawką.",
+		["gate"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę PRODIGY, aby móc wykonać na już połączonych schodach.",
+		["gatestr"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę PRODIGY, aby móc wykonać na już połączonych schodach.",
+		["gaterot"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę PRODIGY, aby móc wykonać na już połączonych schodach.",
+		["twist"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę TRANSFORMER, aby móc wykonać na już splątanych schodach.",
+		["twiststr"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę TRANSFORMER, aby móc wykonać na już splątanych schodach.",
+		["twistrot"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę TRANSFORMER, aby móc wykonać na już splątanych schodach.",
+		["spin"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę NOMAD, aby móc obracać dowolne nieprzeklęte schody.",
+		["drift"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę NOMAD, aby móc dryfować już zdryfowane schody.",
+		["escalator"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką.",
+		["oneway"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką.",
+		["revolve"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką.",
+		["normalrig"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką.",
+		["corkscrew"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką."
 
 	},
 
 	["above"] = {
 
-		["cursed"] = "Can be exectued below normal, rigged or cursed stairs.",
-		["all"] = "Can be executed below any stairs. Rank up to Annihilator to destroy above cursed stairs.",
-		["steal"] = "Can be executed below normal or rigged stairs. Rank up to Hijacker to steal any above un-cursed stairs.",
-		["flip"]= "Can be executed below normal, flipped or rigged stairs.",
-		["onedirection"] = "Can be executed below normal or rigged stairs. Rank up to Controller to move any above un-cursed stairs.",
-		["slide"] = "This spell lets you bypass any un-cursed blocking stairs.",
-		["normalrig"] = "Can be executed below normal or rigged stairs only.",
+		["cursed"] = "Można wykonać pod normalnymi albo przeklętymi schodami i schodami z Ustawką.",
+		["all"] = "Można wykonać pod dowolnymi schodami. Uzyskaj rangę ANNIHILATOR, aby móc wykonać pod przeklętymi schodami.",
+		["steal"] = "Można wykonać pod normalnymi schodami i schodami z Ustawką. Uzyskaj rangę HIJACKER, aby móc kraść dowolne nieprzeklęte schody.",
+		["flip"]= "Można wykonać pod normalnymi albo wywróconymi schodami i schodami z Ustawką.",
+		["onedirection"] = "Można wykonać pod normalnymi schodami i schodami z Ustawką. Uzyskaj rangę CONTROLLER, aby móc przesuwać dowolne nieprzeklęte schody.",
+		["slide"] = "To zaklęcie pozwala Ci ominąć dowolne blokujące nieprzeklęte schody.",
+		["normalrig"] = "Można wykonać tylko pod normalnymi schodami i schodami z Ustawką",
 
 	},
 
 	["dynamic"] = {
-		--hack, twister, bender and flipper
-		['flip'] = "Can be executed on or below normal, flipped or rigged stairs. If above execution fails for any reason, below stairs will be affected instead.",
-		['normalrig'] = "Can be executed on or below any normal or rigged stairs. Spell will be applied to both above and below stairs.",
-		['slide'] = "Can be executed on normal or rigged stairs. If there are blocking un-cursed stairs above, they will be removed.",
+		
+		['flip'] = "Można wykonać pod normalnymi albo wywróconymi schodami i schodami z Ustawką. Jeśli zaklęcie nie zadziała na powyższe schody, zostanie ono automatycznie wykonane na poniższych.",
+		['normalrig'] = "Można wykonać na normalych schodach i schodach z Ustawką. Zaklęcie zadziała na poniższe i na powyższe schody.",
+		['slide'] = "Można wykonać tylko na normalych schodach i schodach z Ustawką. Jeśli powyżej znajdują się blokujące schody, zostaną one usunięte.",
 	},
 
 	["both"] = {
-		['restore'] = "Can be executed on any stairs or on platform's arrow with any adjacent stairs. Rank up to Admiral to restore cursed stairs.",
-		['deltwists'] = "Can be executed on twisted stairs only or on platform's arrow with adjacent twisted stairs. Rank up to Combiner to restore de-attached stairs from platform.",
-		['ghosted'] = "Can be executed on normal, rigged or ghosted stairs or on platfrom's arrow with adjacent normal, rigged or ghosted stairs.",
-
-		["flatten"] = "Can be executed on an intersection with normal or rigged opposite stairs. Can be executed on stairs too.",
-		--NEW
-		["archpatron"] = "Patron's Create Stairs (when used on arrows) or Shrink Stairs (when used on stairs)",
-		["archarchon"] = "Archon's Platform Gate (when used on arrows) or Gate Stairs (when used on stairs)",
-		["archthief"] = "Thief's Place Stairs (when used on arrows) or Steal Stairs (when used on stairs)",
-		["archnecro"] = "Necromancer's Create Dual Stairs (when used on arrows) or Undead Stairs (when used on stairs)",
-		["archhacker"] = "Hacker's Hack-In Stairs (when used on arrows) or Escalator (when used on stairs)",
-		["archkeeper"] = "Keeper's Restore Stairs (when used on arrows) or Move/Rotate Stairs (when used on stairs)",
-		["archsplicer"] = "Splicer's Split Opposite Stairs (when used on arrows) or Twist Stairs (when used on stairs)",
-		["archwicked"] = "Wicked's Wall without a Link (when used on arrows) or Destroy Stairs (when used on stairs)",
-		["archjoker"] = "Joker's Create Fake Stairs (when used on arrows) or Flip/Unflip Stairs (when used on stairs)",
-		["archspectre"] = "Spectre's Create Phantom Stairs (when used on arrows) or Ghost/UnGhost Stairs (when used on stairs)",
-		["archreaver"] = "Reaver's Create Mirrored Stairs (when used on arrows) or One-Way Stairs (when used on stairs)",
-		["archheretic"] = "Heretic's Curse Intersection without Flicker (when used on arrows) or Curse/unCurse Stairs (when used on stairs)",
+		
+		['restore'] = "Można wykonać na niezywyczajnych schodach albo na strzałkach platformy z dołączonymi niezyczajnymi schodami. Uzyskaj rangę ADMIRAL aby naprawiać przeklęte schody i klątwy.",
+		['deltwists'] = "Można wykonać na splątanych schodach albo na strzałkach platformy z dołączonymi splątanymi schodami. Uzyskaj rangę COMBINER aby rozplątać schody rozłączone z platformą",
+		['ghosted'] = "Można wykonać na schodach albo na strzałkach platformy z dołączonymi schodamy typu: Normalne, Duchowe albo schody z Ustawką.",
+		["flatten"] = "Można wykonać na przedziałach z przeciwległymi normalymi schodami albo schodami z Ustawką. To zaklęcie zadziała również na schodach.",
+		
+		["archpatron"] = "Zaklęcia PATRON Stwórz (gdy użyte na strzałkach platformy) albo Skurcz (gdy użyte na schodach)",
+		["archarchon"] = "Zaklęcia ARCHON Wrota Platformy (gdy użyte na strzałkach platformy) albo Wrota (gdy użyte na schodach)",
+		["archthief"] = "Zaklęcia THIEF Umiejscowij (gdy użyte na strzałkach platformy) albo Skradnij (gdy użyte na schodach)",
+		["archnecro"] = "Zaklęcia NECROMANCER Stórz Podwójne (gdy użyte na strzałkach platformy) albo Usuń Duszę (gdy użyte na schodach)",
+		["archhacker"] = "Zaklęcia HACKER Przywołanie Przeciwległych (gdy użyte na strzałkach platformy) albo Ruchome Schody (gdy użyte na schodach)",
+		["archkeeper"] = "Zaklęcia KEEPER Napraw (gdy użyte na strzałkach platformy) albo Przesuń (gdy użyte na schodach)",
+		["archsplicer"] = "Zaklęcia SPLICER Podziel (gdy użyte na strzałkach platformy) albo Połącz (gdy użyte na schodach)",
+		["archwicked"] = "Zaklęcia WICKED Ściana bez Mostu (gdy użyte na strzałkach platformy) albo Zniszcz (gdy użyte na schodach)",
+		["archjoker"] = "Zaklęcia JOKER Stórze Oszukane (gdy użyte na strzałkach platformy) albo Wywróć (gdy użyte na schodach)",
+		["archspectre"] = "Zaklęcia SPECTRE Stwórz Tymczasowe (gdy użyte na strzałkach platformy) albo Sublimacja (gdy użyte na schodach)",
+		["archreaver"] = "Zaklęcia REAVER Stwórz Zwierciadlane (gdy użyte na strzałkach platformy) albo Schody Jednokierunkowe (gdy użyte na schodach)",
+		["archheretic"] = "Zaklęcia HERETIC Klątwa Przedziału bez Mrocznego Skoku (gdy użyte na strzałkach platformy) albo Przeklnij Schody (gdy użyte na schodach)",
 
 	},
 
 	['both2'] = {
-		['delsplits'] = "Can be excuted on gated stairs only. Rank up to Disciple to use this spell to remove Platform's gates.",
+		
+		['delsplits'] = "Może być wykonane na Połączonych Schodach. Uzyskaj rangę DISCIPLE, aby móc wykonać to zaklęcie na platformach w celu usunięcia z nich Wrót.",
 
-		["archgremlin"] = "Gremlin's Revolve Platform (when used on platform) or Revolve Stairs (when used on stairs)",
-		["archdrifter"] = "Drifter's Elevator (when used on platform) or Random Drift Stairs (when used on stairs)",
+		["archgremlin"] = "Zaklęcia GREMLIN Zakręcona Platforma (gdy użyte na platfromie) albo Zakręcone Schody (gdy użyte na schodach)",
+		["archdrifter"] = "Zaklęcia DRIFTER Winda (gdy użyte na platfromie) albo Losowo Dryfuj Schody (gdy użyte na schodach)",
 	},
 	['both3'] = {
-		["soft2"] = "Can be executed on an empty intersection only. Rank up to cast this spell on Normal or Rigged stairs too."
+		["soft2"] = "Można wykonać na pustych przedziałach. Uzyskaj rangę ROBBER, aby móc wykonywać to zaklęcie również na zwykłych schodach lub z schodach Ustawką.",
 	},
 
 	['anywhere'] = {
-		['anywhere'] = "This spell can be executed anywhere.",
+		['anywhere'] = "To zaklęcie można wykonać w dowolnym miejscu",
 	},
 
 	["nowhere"] = {
-		['slide'] = "This spell does not require an execution.",
+		['slide'] = "To zaklęcie nie wymaga wykonania.",
 
 	},
 
