@@ -1248,12 +1248,12 @@ module.static = {
 	["bas_11"] = "Ukończ wspinaczkę odpowiednią liczbę razy, aby odblokować wszystkie podstawowe zaklęcia. Wygrywając wyścig, dostaniesz więcej żetonów. Jest również opcja zakupu żetonów. Jak już odblokujesz zaklęcia ostateczne, kliknij pierwszą ikonę z lewej albo wciśnij klawisz 'C'",
 	["bas_12"] = "Niektóre zaklęcia ostateczne są czasowe i nie wymagają wykonania. Poczytaj o zaklęciu w bazie danej klasy, aby dowiedzieć się więcej. Anulowanie czasowego zaklęcia nie zwróci Ci żetonów.",
 
-	["cla_1"] = "NORMALNA WIEŻA",
+	["cla_1"] = "ZWYKŁA WIEŻA",
 	["cla_2"] = "Więcej klas!",
 	["cla_3"] = "W Normalnej Wieży, w dodatku do klas z Wieży Podstawowej, możesz również zagrać jako Gremlin, Splicer, Archon, Reaver, Heretic albo nawet jako Muggle bez zaklęć.",
 	["cla_4"] = "Te klasy są znacznie trudniejsze do opanowania w porównaniu do klas z wieży podstawowej, a ponadto możesz się spodziewać więcej szalonych schodów w tej wieży.",
 	["cla_5"] = "Strzeż się Architektów!",
-	["cla_6"] = "W przeciwieństwie do Podstawowej Wieży, Normalna Wieża może zawierać Architektów z przepustką oraz Architektów w wirtualnej rzeczywistości.",
+	["cla_6"] = "W przeciwieństwie do Podstawowej Wieży, Zwykła Wieża może zawierać Architektów z przepustką oraz Architektów w wirtualnej rzeczywistości.",
 	["cla_7"] = "Architekt to specjalna klasa z możliwością lotu. Architekci mają nieskończoną ilość many i mogą być pomocni bądź utrapieniem dla innych graczy. Spotkasz ich w każdej, z wyjątkiem Podstawowej Wieży.",
 	["cla_8"] = "Spotkanie z Architektem może być błogosławieństwem lub przekleństwem, a udana próba ucieczki przed złośliwym graczem będzie wymagała dużych umiejętności i mistrzowskiego opanowania wybranej klasy.",
 	["cla_9"] = "Zdarzenia i Ustawki!",
@@ -1611,7 +1611,7 @@ module.guide = {
 		
 		['restore'] = "Można wykonać na niezywyczajnych schodach albo na strzałkach platformy z dołączonymi niezyczajnymi schodami. Uzyskaj rangę ADMIRAL aby naprawiać przeklęte schody i klątwy.",
 		['deltwists'] = "Można wykonać na splątanych schodach albo na strzałkach platformy z dołączonymi splątanymi schodami. Uzyskaj rangę COMBINER aby rozplątać schody rozłączone z platformą",
-		['ghosted'] = "Można wykonać na schodach albo na strzałkach platformy z dołączonymi schodamy typu: Normalne, Duchowe albo schody z Ustawką.",
+		['ghosted'] = "Można wykonać na schodach albo na strzałkach platformy z dołączonymi schodamy typu: normalne, duchowe albo schody z Ustawką.",
 		["flatten"] = "Można wykonać na przedziałach z przeciwległymi normalymi schodami albo schodami z Ustawką. To zaklęcie zadziała również na schodach.",
 		
 		["archpatron"] = "Zaklęcia PATRON Stwórz (gdy użyte na strzałkach platformy) albo Skurcz (gdy użyte na schodach)",
@@ -1659,149 +1659,149 @@ module.spells.manacosts = {
 	"2 Mana",
 	"3 Mana",
 	"4 Mana", 
-	"0 Mana + stairs",
-	"1 Mana + stairs",
-	"2 Mana + stairs",
-	"3 Mana + stairs", 
+	"0 Mana + schody",
+	"1 Mana + schody",
+	"2 Mana + schody",
+	"3 Mana + schody", 
 	"", 
 	"10 Mana" 
 }
 
 module.spells.tokencosts = {
 
-	"1 Token",
-	"2 Tokens",
-	"3 Tokens",
+	"1 Żeton",
+	"2 Żetony",
+	"3 Żetony",
 
-	["chameleonrigevent"] = "2 Multi Tokens",
-	["unlock"] = "(unlock for 3 tokens)",
+	["chameleonrigevent"] = "2 Multi Żetony",
+	["unlock"] = "(odblokuj za 3 Żetony)",
 }
 
 module.serverfeedback = {
 
 	--failed spell selection (after click)
 	--client errors
-	["lockedspell"] = "This spell is locked!",
-	["nomana"] = "Not enough Mana!",
-	["notokens"] = "Not enough Tokens!",
-	["notinbasic"] = "Events cannot be cast in the Basic Tower.",
-	["coolwait"] = "You can't cast rigs and events now, please wait.", --ultimate cooldown
-	["nomirror"] = "You need to be joined with ghost to walk on mirrors.",
-	["noreflected"] = "This spell cannot be used when you are Reflected.",
-	["stashfull"] = "Your stairs stash is full.",
-	["stashempty"] = "You have to steal stairs before casting this spell.",
-	["regenused"] = "Regen already used during this climb.",
-	["notdefault"] = "Drones need to be back in default mode first. Please wait.",
-	["ultwait"] = "Another ultimate spell is in progress. Please wait.",
-	["oneoverload"] = "You can't have multiple Mana Overloads active.",
-	["nounion"] = "You can't use Ghost Union right now.", --when possessed, reflected or hypnotised
+	["lockedspell"] = "To zaklęcie jest zablokowane!",
+	["nomana"] = "Za mało Mana!",
+	["notokens"] = "Za mało Żetonów!",
+	["notinbasic"] = "Zdarzenia i Ustawki nie mogą być rzucane w Podstawowej Wieży.",
+	["coolwait"] = "Nie możesz teraz rzucać zaklęć Wydarzeniowych i Ustawek.", --ultimate cooldown
+	["nomirror"] = "Musisz być połączony z Duchem aby chodzić po Lustrach.",
+	["noreflected"] = "To zaklęcie nie może być użyte, gdy jesteś Odbity(a).",
+	["stashfull"] = "Twój zasobnik na schody jest pełny.",
+	["stashempty"] = "Musisz ukraść schody, zanim rzucisz to zaklęcie.",
+	["regenused"] = "Zaklęcie Odzyskania Many zostało już użyte podczas tej wspinaczki.",
+	["notdefault"] = "Drony muszą być w trybie Domyślnym, aby móc rzucić to zaklęcie.",
+	["ultwait"] = "Inne zaklęcie zdarzeniowe jest właśnie wykonywane, proszę czekać.",
+	["oneoverload"] = "Nie możesz mieć wielu Przeładowań Many aktywnych jednocześnie.",
+	["nounion"] = "Nie możesz teraz użyć zaklęcia Unii z Duchem.", --when possessed, reflected or hypnotised
 
 	--spell switcher fails
-	["nomuggle"] = "You thought there were secret ultimate spells for Muggle but there weren't.",
-	["nonone"] = "You thought there were secret ultimate spells for None but there weren't.",
-	["nounlocks"] = "Unlock all basic spells to access ultimate spells!",
+	["nomuggle"] = "Myślałeś(aś) że są tajemne ostateczne zaklęcia klasy MUGGLE, ale niestety nie.",
+	["nonone"] = "Myślałeś(aś) że są tajemne ostateczne zaklęcia klasy NONE, ale niestety nie.",
+	["nounlocks"] = "Odblokuj wszystkie bazowe zaklęcia, aby mieć dostęp do ostatecznych zaklęć!",
 
 	--trigger switch fails
-	["noflyarch"] = "You cannot fly as Architect when Possessed, Hypnotized or Reflected.",
-	["noflyarchperm"] = "You cannot fly as Architect when Possessed, Hypnotized or Reflected.",
-	["noblackhole"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
-	["noblackholeperm"] = "You cannot use Black Hole perk when Possessed, Hypnotized or Reflected.",
+	["noflyarch"] = "Nie możesz latać jako Architect, kiedy jesteś Opętany(a), Zahipnotyzowany(a) albo Odbity(a).",
+	["noflyarchperm"] = "Nie możesz latać jako Architect, kiedy jesteś Opętany(a), Zahipnotyzowany(a) albo Odbity(a).",
+	["noblackhole"] = "Nie używać Czarnej Dziury, kiedy jesteś Opętany(a), Zahipnotyzowany(a) albo Odbity(a).",
+	["noblackholeperm"] = "Nie używać Czarnej Dziury, kiedy jesteś Opętany(a), Zahipnotyzowany(a) albo Odbity(a).",
 
 	--server errors (unlikely to show)
-	["possessed"] = "You can't use spells while possessed.",
-	["onlyracers"] = "Only racing players can cast spells.",
-	["spelllock"] = "You cannot cast spells now", --spell lock is active during custom grid changes
-	["nothere"] = "You can't use this spell in the tutorial.",
-	["cancelfirst"] = "You need to cancel current spell first...", --cant start tutorial with spell active
-	["unknown"] = "Unknown issue.", --this should not show for normal players, only exploiters
+	["possessed"] = "Nie możesz używać zaklęć, gdy jesteś opętany(a).",
+	["onlyracers"] = "Tylko gracze w wyścigu mogą rzucać zaklęcia.",
+	["spelllock"] = "Nie możesz teraz rzucać zaklęć.", --spell lock is active during custom grid changes
+	["nothere"] = "Nie możesz używać tego zaklęcia w samouczku.",
+	["cancelfirst"] = "Najpierw anuluj aktywne zaklęcie...", --cant start tutorial with spell active
+	["unknown"] = "Nierozpoznany błąd", --this should not show for normal players, only exploiters
 
 	--failed spell exectution (after jump) -- shared for all alignments
-	["normalrig"] = "This spell works only on normal or rigged stairs.",
-	["cursed"] = "These stairs are cursed!",
-	["cursed2"] = "Cursed stairs are in the way!",
-	["blocked"] = "This intersection is cursed.",
-	["locked"] = "These stairs are locked.",
-	["platformlocked"] = "Target platform is locked.",
-	["noway"] = "Stairs are in the way. (might be invisible)",
-	["noway2"] = "Crossing stairs are in the way. (might be invisible)",
-	["wrongdirection"] = "You cannot cast this spell in that direction.",
-	["nostairs"] = "There are no stairs here.", 
-	["noground"] = "This spell cannot be cast on the ground level.",
-	["oddonly"] = "This spell cannot be cast on this level.", --pro tower
-	["noabove"] = "No stairs found directly above.",
+	["normalrig"] = "To zaklęcie działa tylko na normalne schody i schody z Ustawką.",
+	["cursed"] = "Te schody są przeklęte.",
+	["cursed2"] = "Przeciwległe przeklęte schody są na drodze.",
+	["blocked"] = "Ten przedział jest przeklęty.",
+	["locked"] = "Te schody są zablokowane.",
+	["platformlocked"] = "Platforma docelowa jest zablokowana.",
+	["noway"] = "Schody są na drodze. (mogą być niewidzialne)",
+	["noway2"] = "Przeciwległe schody są na drodze. (mogą być niewidzialne)",
+	["wrongdirection"] = "Tego zaklęcia nie można użyć w tym kierunku.",
+	["nostairs"] = "Tu nie ma schodów.", 
+	["noground"] = "Tego zaklęcia nie można używać na zerowym poziomie.",
+	["oddonly"] = "Tego zaklęcia nie można używać na tym poziomie.", --pro tower
+	["noabove"] = "Nie ma schodów bezpośrednio nad Tobą.",
 
 	--alignment specific failed spell exectution (after jump)
 	--patron fails
-	["link"] = "Link is already here.",
-	["toponly"] = "The 'Call the Orb' spell can only be cast on the top level.",
-	["creator"] = "Rank up to Creator to cast links in any direction.",
-	["protector"] = "Rank up to Protector to rebuild any uncursed stairs.",
+	["link"] = "Most już tu jest.",
+	["toponly"] = "Zaklęcie 'Przywołaj Kulę Końcową' można tylko użyć na sczycie wieży.",
+	["creator"] = "Uzyskaj rangę CREATOR, aby móc tworzyć mosty w dowolnym kierunku.",
+	["protector"] = "Uzyskaj rangę PROTECTOR, aby móc odbudowywać dowolne nieprzeklęte schody.",
 
 	--joker fails
-	["noflip"] = "Only normal, flipped or rigged stairs can be flipped.",
+	["noflip"] = "Tylko normalne, wywrócone albo schody z Ustawką mogą być wywrócone.",
 
 	--wicked fails
-	["wall"] = "Wall is already here.",
-	["annihilator"] = "Rank up to Annihilator to destroy Cursed Stairs.",
+	["wall"] = "Ściana już tu jest.",
+	["annihilator"] = "Uzyskaj rangę ANNIHILATOR, aby móc niszczyć przeklęte schody.",
 
 	--spectre fails
-	["noghost"] = "This spell only works on normal, rigged and ghosted stairs.",
+	["noghost"] = "To zaklęcie działa tylko na normale, duchowe albo schody z Ustawką.",
 
 	--keeper fails
-	["normal"] = "These stairs are normal.", --keeper restore fail
-	["norestore"] = "Thief bypasses and spirals cannot be restored.",
-	["controller"] = "Rank up to Controller, to move any uncursed stairs.",
-	["admiral2"] = "Rank up to Admiral to uncurse Stairs.",
-	["admiral"] = "Rank up to Admiral to uncurse intersections.",
-	["wrongspiralmove"] = "Spiral stairs cannot be moved into the game area.",
-	["blockedmove"] = "Can't move stairs, target intersection is cursed.",
-	["lockedmove"] = "Cannot move stairs yet, blocking stairs are locked.",
-	["wrongmove"] = "Stairs cannot be moved out of game area.",
+	["normal"] = "Te schody są już normalne.", --keeper restore fail
+	["norestore"] = "Obejścia i Spirale THIEF nie mogą być naprawiane.",
+	["controller"] = "Uzyskaj rangę CONTROLLER, aby móc przesuwać dowolne nieprzeklęte schody.",
+	["admiral2"] = "Uzyskaj rangę ADMIRAL, aby móc przwracać przeklęte schody.",
+	["admiral"] = "Uzyskaj rangę ADMIRAL, aby móc usuwać klątwy.",
+	["wrongspiralmove"] = "Spiralne schody nie mogą być przesunięte w głąb mapy.",
+	["blockedmove"] = "Nie da się przesunąć schodów, w docelowym przedziale jest klątwa.",
+	["lockedmove"] = "Nie da się przesunąć schodów, w docelowym przedziale są zablokowane schody.",
+	["wrongmove"] = "Nie można przesuwać schodów poza teren rozgrywki.",
 
 	--thief fails
-	["robber"] = "Rank up to Robber to cast this spell on stairs.",
-	["hijacker"] = "Rank up to Hijacker to steal any uncursed stairs.",
-	["pass"] = "Pass is already here.",
+	["robber"] = "Uzyskaj rangę ROBBER, aby używać tego zaklęcia na schodach.",
+	["hijacker"] = "Uzyskaj rangę HIJACKER, aby móc kraść dowolne nieprzeklęte schody.",
+	["pass"] = "Obejście już tu jest.",
 
 	--hacker fails
-	["noblink"] = "You can only blink through blocking stairs.",
-	["noblink2"] = "You cannot blink on stairs disconnected from the above stairs.",
+	["noblink"] = "Możesz przenikać tylko przez blokujące schody.",
+	["noblink2"] = "Nie możesz przenikać, gdy poniższe schody nie sięgają platformy.",
 
 	--archon fails
-	["disciple"] = "Rank up to Disciple to destroy Platform Gates.",
-	["prodigy"] = "Rank up to Prodigy, to override Gates.",
-	["cantgate"] = "This direction is blocked.", --for archon gates
-	["failedgate"] = "Gate creation has failed.",
-	["nogate"] = "These stairs are not gated.",
+	["disciple"] = "Uzyskaj rangę DISCIPLE, aby móc usuwać Wrota platform.",
+	["prodigy"] = "Uzyskaj rangę PRODIGY, aby móc przekierowywać Wrota schodów.",
+	["cantgate"] = "Ten kierunek jest zablokowany.", --for archon gates
+	["failedgate"] = "Nie udało się otworzyć Wrót",
+	["nogate"] = "Te schody nie są połączone.",
 
 	--drifter fails
-	["nomad1"] = "Rank up to Nomad to spin any uncursed stairs.",
-	["nomad2"] = "Rank up to Nomad to drift already drifted stairs.",
-	["traveller"] = "Rank up to Traveller to boost Elevators.",
-	["strider"] = "Rank up to Strider to double boost Elevators.",
-	["noboost"] = "The Lift is already at maximum boost.",
-	["noupplatform"] = "Cannot boost, no more platforms above.",
-	["nospin"] = "You can't spin thief's spirals and bypasses",
+	["nomad1"] = "Uzyskaj rangę NOMAD, aby móc obracać dowolnymi nieprzeklętymi schodami.",
+	["nomad2"] = "Uzyskaj rangę NOMAD, aby móc dryfować już zdryfowane schody.",
+	["traveller"] = "Uzyskaj rangę TRAVELLER, aby móc dopalać windy.",
+	["strider"] = "Uzyskaj rangę STRIDER, aby móc podwójnie dopalać windy.",
+	["noboost"] = "Ta winda ma już maksymalne dopalenie.",
+	["noupplatform"] = "Nie można dopalić windy, brak powyższych platform.",
+	["nospin"] = "Nie możesz zakrącić Spiralnymi schodami ani Objeściami.",
 
 	--heretic fails
-	["infidel"] = "Rank up to Infidel to flicker on cursed intersection.",
-	["banished"] = "Rank up to Banished, to destroy crossing Cursed Stairs.",
-	["nocurse"] = "Only normal, cursed or rigged stairs can be cursed/uncursed.",
-	["lockedinter"] = "This intersection is locked.", --failed flicker attempt (ie.2 heretics at the same time)
+	["infidel"] = "Uzyskaj rangę INFIDEL, aby móc skakać przez przeklęte przedziały.",
+	["banished"] = "Uzyskaj rangę BANISHED, aby móc demolować przeciwległe przeklęte schody.",
+	["nocurse"] = "Tylko normale, przeklęte i schody z Ustawką mogą być przeklęte.",
+	["lockedinter"] = "Ten przedział jest zablokowany.", --failed flicker attempt (ie.2 heretics at the same time)
 
 	--splicer fails
-	["transformer"] = "Rank up to Transformer to splice already spliced stairs.",
-	["notwist"] = "Those stairs are not twisted.", --splicer restore fail
-	["failedtwist"] = "Splice creation has failed.",
+	["transformer"] = "Uzyskaj rangę TRANSFORMER, aby móc splątać już splątane schody.",
+	["notwist"] = "Te schody nie są splątane.", --splicer restore fail
+	["failedtwist"] = "Splątanie się nie powiodło.",
 
 	--reaver fails
-	["replica"] = "Rank up to Replica, to use this spell to unmerge.",--*
-	["duplicatemirror"] = "There is already a mirror on this level.",
+	["replica"] = "Uzyskaj rangę REPLICA, aby móc się rozłączać z Duchem.",--*
+	["duplicatemirror"] = "Na tym poziomie Lustro już jest.",
 
 	--necromancer fails
-	["skeleton"] = "Rank up to Skeleton to remove curses while using this spell.",
-	["lich"] = "Rank up to Lich to demolish crossing cursed stairs.",
-	["nothingtocopy"] = "No staircases are available to copy for you nor your ghost.",
+	["skeleton"] = "Uzyskaj rangę SKELETON, aby usuwać klątwy tym zaklęciem.",
+	["lich"] = "Uzyskaj rangę LICH, aby móc demolować przeciwległe przeklęte schody.",
+	["nothingtocopy"] = "Zaklęcie nie ma niczego do skopiowania na żadnej z platform.",
 
 	--gremlin fails
 
@@ -1810,156 +1810,156 @@ module.serverfeedback = {
 	--architect fails
 
 	--keeper and spectre shared
-	["noreshuffle"] = "Choose reshuffle mode first!",
+	["noreshuffle"] = "Najpierw wybierz tryb przetasowania!",
 	--thief and reaver shared
-	["nopass"] = "This spell can only be cast on the edge of the staircase.", 
+	["nopass"] = "To zaklęcie można używać tylko na obrzeżach wieży.", 
 	--necromancer and reaver shared (bridges and small mirrors)
-	["noplatform"] = "No platform found in that direction.",
+	["noplatform"] = "W tym kierunku nie ma platformy.",
 	--archon and splicer shared
-	["blockedplit"] = "Target intersection is cursed.",
-	["cursedtarget"] = "There are Cursed Stairs in the target intersection.",
-	["wrongplace"] = "Other stairs must be in the game area.", 
+	["blockedplit"] = "Docelowy przedział jest przeklęty.",
+	["cursedtarget"] = "W docelowym przedziale są przeklęte schody.",
+	["wrongplace"] = "Połączone schody muszą znajdować się wewnątrz wieży.", 
 
 	--spell executed successfuly
-	["boosted"] = "Drift boosted!",
-	["overstarted"] = "You have activated Mana Overload!",
-	["overended"] = "Mana Overload ended.",
-	["unlocked"] = "Spell unlocked!",
+	["boosted"] = "Winda dopalona!",
+	["overstarted"] = "Przeładowanie Mana aktywne!",
+	["overended"] = "Przeładowanie Mana skończone.",
+	["unlocked"] = "Zaklęcie odblokowane!",
 
 	--morph fails 	
-	["noobchameleon"] = "Complete the tutorial to be able to use Chameleon!",
-	["chamtutorial"] = "You can't use CHAMELEON in the tutorial!",
-	["champossessed"] = "You can't use chameleon while possessed.",
-	["chamhypnotised"] = "You can't use chameleon while hypnotised.",
-	["chamreflected"] = "You can't use chameleon while reflected.",
-	["bannedclass"] = "%s cannot be used in the Basic Tower.",
+	["noobchameleon"] = "Skończ samouczek, aby móc używać klasy CHAMELEON.",
+	["chamtutorial"] = "Klasy CHAMELEON nie można używać w samouczku.",
+	["champossessed"] = "Klasy CHAMELEON nie można używać będąc opentanym(ą).",
+	["chamhypnotised"] = "Klasy CHAMELEON nie można używać będąc zahipnotyzowanym(ą).",
+	["chamreflected"] = "Klasy CHAMELEON nie można używać będąc odbitym(ą).",
+	["bannedclass"] = "Klasa %s nie może być używana w Podstawowej Wieży.",
 
 	--rig activation
-	["keeperrig"] = "Stairs are moving!",
-	["hackerrig"] = "Stairs have glitched!",
-	["jokerrig"] = "Stairs have flipped!",
-	["wickedrig"] = "Stairs are collapsing!",
-	["spectrerig"] = "Stairs have ghosted!",
-	["notspectrerig"] = "Stairs have NOT ghosted!",
-	["patronrig"] = "You have received 1 Mana, courtesy of %s!",
-	["thiefrig"] = "%s has stolen 1 Mana!",
-	["mythiefrig"] = "You have stolen 1 mana from %s",
-	["notthiefrig"] = "%s is no longer a thief - no mana stolen.",
-	["leftthiefrig"] = "Thief has left the game -  no mana stolen.",
-	["hereticrig"] = "You have been possessed!",
-	["archonrig"] = "Phase teleport!",
-	["drifterrig"] = "Stairs are spinning!",
-	["splicerrig"] = "Stairs are twisting!",
-	["necrorig"] = "Stairs are fading!",
-	["reaverrig"] = "You have been reflected!",
-	["gremlinrig"] = "You have been hypnotised!",
-	["reveal"] = "You have revealed invisible stairs!",
+	["keeperrig"] = "Schody się przemieszczają!",
+	["hackerrig"] = "Usterka!",
+	["jokerrig"] = "Schody się wywracają!",
+	["wickedrig"] = "Schody się zapadają!",
+	["spectrerig"] = "Sublimacja!",
+	["notspectrerig"] = "Schody nie uległy sublimacji!",
+	["patronrig"] = "Otrzymano 1 Mana, dzięki uprzejmości %s!",
+	["thiefrig"] = "%s ukradł(a) 1 Mana!",
+	["mythiefrig"] = "Ukradziono 1 Mana od %s",
+	["notthiefrig"] = "%s nie jest już klasą THIEF - nie ukradziono Mana.",
+	["leftthiefrig"] = "THIEF opuścił grę - nie ukradziono Mana.",
+	["hereticrig"] = "Opętanie!",
+	["archonrig"] = "Teleport Fazowy!",
+	["drifterrig"] = "Schody zawirowały!",
+	["splicerrig"] = "Schody się splatają!",
+	["necrorig"] = "Schody zanikają!",
+	["reaverrig"] = "Odbicie!",
+	["gremlinrig"] = "Hipnoza!",
+	["reveal"] = "Odkryłeś(aś) niewidzialne schody!",
 
 	--mana share
-	["2minshare"] = "At least 2 mana required...",
-	["noshare"] = "No nearby players to receive mana...",
-	["noinf"] = "You cannot share infinite mana!",
-	["toomuch"] = "%s has maximum Mana!",
-	["shared"] = "Mana shared with %s!",
-	["received"] = "%s has shared some Mana with you!",
+	["2minshare"] = "Wymagane minimum 2 Mana...",
+	["noshare"] = "Brak graczy w pobliżu do otrzymania Mana...",
+	["noinf"] = "Nie możesz się dzielić nieskończoną Maną!",
+	["toomuch"] = "%s ma już maksimum Mana!",
+	["shared"] = "Przekazałeś(aś) Mana dla %s!",
+	["received"] = "%s przekazał(a) ci Mana!",
 
 	--mana purchase
-	["maxmana"] = "Your mana is already at maximum!",
-	["nopurchase"] = "You do not need to purchase mana in the tutorial!",
-	["limitset"] = "You have a mana limiter active - purchase prevented.", --for refill mana
+	["maxmana"] = "Twoja Mana jest już na maksymalnym poziomie!",
+	["nopurchase"] = "Nie potrzebujesz kupować Mana w samouczku!",
+	["limitset"] = "Masz aktywny ogranicznik Many, zakup powstrzymany.", --for refill mana
 
 	--race
-	["race"] = "Jump here to intiate a new race.",
-	["archrace"] = "Architects cannot race!",
-	["toolate"] = "A race is already in progress, try again later.",
+	["race"] = "Podskocz tutaj aby rozpocząć nowy wyścig.",
+	["archrace"] = "Architekci nie mogą brać udziału w wyścigu.",
+	["toolate"] = "Wyścig już rozpoczęty, spróbuj ponownie później.",
 
 	--music jukebox
-	["music"] = "Music changed successfully.",
-	["nomusic"] = "Music failed to load.",
+	["music"] = "Zmieniono muzykę!",
+	["nomusic"] = "Nie udało się wczytać muzyki.",
 
 	--prompts
-	["morph"] = "Jump here to become %s!",
+	["morph"] = "Podskocz tutaj aby stać się klasą %s!",
 
 	--misc
-	["secret"] = "Secret found!",
-	["noteleport"] = "Teleport failed!", 
+	["secret"] = "Odnaleziono sekret!",
+	["noteleport"] = "Teleport nieudany!", 
 
 	--codes
-	["nocode"] = "Please enter the code first.",
-	["invalid"] = "This code is invalid.",
-	["old"] = "This code is no longer active.",
-	["basic_arch"] = "You cannot claim free Architect demo in the Basic Tower.",
-	["accepted"] = "Code accepted.",
-	["used"] = "Code has been used already.",
+	["nocode"] = "Najpierw wpisz kod.",
+	["invalid"] = "Ten kod jest nieprawidłowy.",
+	["old"] = "Ten kod nie jest juź aktywny.",
+	["basic_arch"] = "Nie możesz użyć demo Architekta w podstawowej wieży.",
+	["accepted"] = "Kod przyjęty.",
+	["used"] = "Ten kod był już użyty w przeszłości.",
 
 	--free demos
-	["tryspectre"] = "Spectre unlocked for 10 minutes! Do not leave server.",
-	["endspectre"] = "Spectre demo will end in 1 minute!",
-	["trycham"] = "Chameleon unlocked for 10 minutes! Do not leave server.",
-	["endcham"] = "Chameleon demo will end in 1 minute!",
-	["trymana"] = "Bigger storage unlocked for 10 minutes! Do not leave server.",
-	["endmana"] = "Bigger storage demo will end in 1 minute!",
-	["tryarch"] = "Non-VR Architect unlocked for 10 minutes! Do not leave server.",
-	["endarch"] = "Non-VR Architect demo will end in 1 minute!",
+	["tryspectre"] = "SPECTRE odblokowany na 10 minut. Nie opuszczaj serwera.",
+	["endspectre"] = "SPECTRE demonstracja zakończy się za minutę!",
+	["trycham"] = "CHAMELEON odblokowany na 10 minut. Nie opuszczaj serwera.",
+	["endcham"] = "CHAMELEON demonstracja zakończy się za minutę!",
+	["trymana"] = "Większy Zasobnik Many odblokowany na 10 minut. Nie opuszczaj serwera.",
+	["endmana"] = "Większy Zasobnik Many demonstracja zakończy się za minutę!",
+	["tryarch"] = "Architekt bez Okularów VR odblokowany na 10 minut. Nie opuszczaj serwera.",
+	["endarch"] = "Architekt bez Okularów VR demonstracja zakończy się za minutę!",
 
 	--postbox
-	["tooshort"] = "Your message was too short and not sent.",
-	["sent"] = "Your message was sent successfully, thank you.",
+	["tooshort"] = "Twoja wiadomość była za krótka i nie została wysłana.",
+	["sent"] = "Twoja wiadomość została wysłana. Dziękujemy!",
 
 	--game pass purchased
-	["new20pass"] = "Mana limit increased!",
-	["newchampass"] = "You can now change alignment during climb!",
-	["newarchpass"] = "You can now become an ARCHITECT!",
-	["newspectrepass"] = "You can now become a SPECTRE!",
+	["new20pass"] = "Zwiększono limit Many!",
+	["newchampass"] = "Możesz teraz zmienać klasy podczas wspinaczki!",
+	["newarchpass"] = "Możesz teraz stać się ARCHITEKTEM!",
+	["newspectrepass"] = "Możesz teraz stać się SPECTRE!",
 
 	--game pass gifting
-	['notingame'] = "Player has left the game, you cannot give the game pass!",
-	['alreadyowns'] = "Player already owns this game pass.",
+	['notingame'] = "Gracz opuścił grę, nie możesz podarować przepustki.",
+	['alreadyowns'] = "Gracz posiada już tę przepustkę.",
 
 	--custom tower feedbacks
-	["notinrace"] = "You cannot switch to infinite mode during a race!",
-	["notinreg"] = "You cannot switch the infinite mode during a regeneration!",
-	["infinite"] = "Server is now in the infinite mode!",
-	["classic"] = "Server is now in the classic mode",
-	["casual"] = "Casual players can now cast spells!",
-	["nocasual"] = "Casual players can no longer cast spells",
-	["purge"] = "Purge will now cause a regeneration in classic mode!",
-	["nopurge"] = "Purge will no longer cause a regeneration in classic mode!",
-	["noevens"] = "Even levels are now restricted",
-	["evens"] = "Even levels are now fully enabled",
-	["orbmoves"] = "Endgame Orb will now move randomly on its own!",
-	["orbstopped"] = "Endgame Orb will no longer move on its own!",
-	["infreg"] = "Staircase will regenerate after infinite round!",
-	["noinfreg"] = "Staircase will not regenerate after infinite round!",
-	["drones"] = "Small Drones enabled!",
-	["nodrones"] = "Small Drones disabled!",
-	["dronefix"] = "Drones will restore stairs!",
-	["nodronefix"] = "Drones will not restore stairs!",
-	["droneunlock"] = "Drones will remove cursed intersections!",
-	["nodroneunlock"] = "Drones will not remove cursed intersections!",
-	["droneuncurse"] = "Drones will restore cursed stairs!",
-	["nodroneuncurse"] = "Drones will not restore cursed stairs",
-	["dronemove"] = "Drones will move stairs in the default mode!",
-	["nodronemove"] = "Drones will not move stairs in the default mode!",
-	["dronespin"] = "Drones will spin stairs in the default mode!",
-	["nodronespin"] = "Drones will not spin stairs in the default mode!",
-	["noinput"] = "Please input a value!",
-	["nonumber"] = "Please input a number!",
-	["notrace"] = "You cannot change tower levels during a race!",
-	["notultimate"] = "You cannot change tower levels during an ultimate spell!",
-	["notregen"] = "You cannot change tower levels during a regeneration!",
-	["wait"] = "Tower levels are being changed, please wait...",
-	["duration"] = "Race duration changed (it will not affect current race)",
-	["init"] = "Initial infinite interval time changed",
-	["reduction"] = "Infinite reduction time changed",
-	["mininf"] = "Minimum infinite interval time changed",
-	["cooldown"] = "Rig and event spell cooldown changed",
-	["speed"] = "Small drones speed changed",
-	["spin"] = "Small drones casting duration changed",
-	["max"] = "Maximum target staircases amount changed",
-	["min"] = "Minimum target staircases amount changed",
-	["curse"] = "Drone curse stairs chance changed",
-	["block"] = "Drone curse intersection chance changed",
+	["notinrace"] = "Nie możesz uruchomić trybu niekończącego się podczas wyścigu!",
+	["notinreg"] = "Nie możesz uruchomić trybu niekończącego się podczas regeneracji!",
+	["infinite"] = "Serwer jest teraz w trybie niekończącym się!",
+	["classic"] = "Serwer jest teraz w trybie klasycznym.",
+	["casual"] = "Zwykli gracze mogą teraz rzucać zaklęcia!",
+	["nocasual"] = "Zwykli gracze nie mogą teraz rzucać zaklęć.",
+	["purge"] = "Czystka spowoduje regeneracje w trybie klasycznym!",
+	["nopurge"] = "Czystka nie spowoduje regeneracji w trybie klasycznym!",
+	["noevens"] = "Parzyste poziomy są teraz ograniczone.",
+	["evens"] = "Parzyste poziomy są teraz nieograniczone.",
+	["orbmoves"] = "Kula Końcowa będzie się poruszać samoistnie!",
+	["orbstopped"] = "Kula Końcowa nie będzie się już poruszać samoistnie!",
+	["infreg"] = "Wieża się zregeneruje po skończonym wyścigu trybu niekończącego się!",
+	["noinfreg"] = "Wieża się nie zregeneruje po skończonym wyścigu trybu niekończącego się!",
+	["drones"] = "Małe drony aktywne!",
+	["nodrones"] = "Małę drony wyłączone!",
+	["dronefix"] = "Drony będą naprawiać schody!",
+	["nodronefix"] = "Drony nie będą naprawiać schodów!",
+	["droneunlock"] = "Drony będą usuwać klątwy!",
+	["nodroneunlock"] = "Drony nie będą usuwać klątw!",
+	["droneuncurse"] = "Drony będą naprawiać przeklęte schody!",
+	["nodroneuncurse"] = "Drony nie będą naprawiać przeklętych schodów!",
+	["dronemove"] = "Drony będą przesuwać schody w trybie domyślnym!",
+	["nodronemove"] = "Drony nie będą przesuwać schodów w trybie domyślnym!",
+	["dronespin"] = "Drony będą obracać schody w trybie domyślnym!",
+	["nodronespin"] = "Drony nie będą obracać schodów w trybie domyślnym!",
+	["noinput"] = "Wprowadź dane!",
+	["nonumber"] = "Wprowadź liczbę!",
+	["notrace"] = "Nie możesz zmienić wysokości wieży podczas wyścigu!",
+	["notultimate"] = "Nie możesz zmienić wysokości wieży podczas wydarzeń!",
+	["notregen"] = "Nie możesz zmienić wysokości wieży podczas regeneracji!",
+	["wait"] = "Zmiana wysokości wieży, proszę czekać...",
+	["duration"] = "Długość wyścigu zmieniona (nie dotyczy aktualnego wyścigu)",
+	["init"] = "Początkowe opóźnienie niekończącej się wieży zmienione.",
+	["reduction"] = "Czas redukcji zmieniony.",
+	["mininf"] = "Minimalny czas opóźnienia zmieniony.",
+	["cooldown"] = "Pauza na Rig i wydarzenia zmieniona.",
+	["speed"] = "Prędkość małych dronów zmieniona.",
+	["spin"] = "Długość rzucania zaklęć przez małe drony zmieniona.",
+	["max"] = "Maksymalna docelowa ilość schodów zmieniona.",
+	["min"] = "Minimalna docelowa ilość schodów zmieniona.",
+	["curse"] = "Szansa dronów na przeklęte schody zmieniona.",
+	["block"] = "Szansa dronów na klątwy zmieniona.",
 
 }
 
