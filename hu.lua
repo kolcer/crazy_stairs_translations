@@ -1884,7 +1884,6 @@ module.serverfeedback = {
 	["tryspectre"] = "Spectre feloldva 10 percig! Ne hagyd el a szervert.",
 	["endspectre"] = "Spectre demó 1 perc múlva véget ér!",
 	["trycham"] = "Chameleon feloldva 10 percig! Ne hagyd el a szervert.",
-	["new20pass"] = "Mana tárhely megnövelve!",
 	["tryarch"] = "VR-nélküli Architect feloldva 10 percig! Ne hagyd el a szervert.",
 	["endarch"] = "VR-nélküli Architect demó 1 perc múlva véget ér!",
 	["endcham"] = "Chameleon demó 1 perc múlva véget ér!",
@@ -1898,7 +1897,7 @@ module.serverfeedback = {
 	--game pass purchased
 	["new20pass"] = "Mana tárhely megnövelve!",
 	["newchampass"] = "Mostantól változtathatsz osztályt mászás közben!",
-	["newspectrepass"] = "Mostantól lehetsz ARCHITECT!",
+	["newsarchpass"] = "Mostantól lehetsz ARCHITECT!",
 	["newspectrepass"] = "Mostantól lehetsz SPECTRE!",
 	
 	--game pass gifting
