@@ -1559,15 +1559,12 @@ module.guide = {
 		["through"] = "Can be executed on an empty intersection or through non-blocking stairs",
 		["link"] = "Can be executed on an empty intersection or through non-blocking stairs. Rank up to Creator to cast Link in any direction.",
 		["superforced"] = "Can be executed on an empty intersection, or through crossing stairs. Rank up to Banished to demolish crossing cursed stairs.",
-		--new
 		["superforcednecro"] = "Can be executed on an empty intersection, or through crossing stairs. Rank up to Lich to demolish crossing cursed stairs.",
-		--end new
 		["flicker"] = "Can be executed on an empty intersection. Rank up to Infidel to execute on a cursed intersection.",
 		["any"] = "Can be executed on any un-cursed intersection.",
 		["wall"] = "Can be executed on any un-cursed intersection, without a Wall or Gate in the way.",
 		["forced"] = "Can be executed on an empty intersection, or through un-cursed crossing stairs.",
 		["soft"] = "Can be executed on an empty intersection only.",
-		["soft2"] = "Can be executed on an empty intersection. Rank up to Robber to cast this spell on normal or rigged stairs too.",
 		["hack"] = "Can be executed on an intersection with any un-cursed crossing stairs only.",
 		["sidepass"] = "Can be executed on any un-cursed intersection without a Bypass yet.",
 	},
@@ -1659,7 +1656,7 @@ module.guide = {
 		["archdrifter"] = "Drifter's Elevator (when used on platform) or Random Drift Stairs (when used on stairs)",
 	},
 	['both3'] = {
-		["soft2"] = "Can be executed on an empty intersection only. Rank up to cast this spell on Normal or Rigged stairs too."
+		["soft2"] = "Can be executed on an empty intersection. Rank up to Robber to cast this spell on normal or rigged stairs too.",
 	},
 
 	['anywhere'] = {
