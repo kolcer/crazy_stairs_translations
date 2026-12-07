@@ -1566,7 +1566,6 @@ module.guide = {
 		["any"] = "Can be executed on any un-cursed intersection.",
 		["wall"] = "Can be executed on any un-cursed intersection, without a Wall or Gate in the way.",
 		["forced"] = "Can be executed on an empty intersection, or through un-cursed crossing stairs.",
-		["halfsoft"] = "Can be executed on an empty intersection, or through un-cursed crossing stairs on higher ranks.",
 		["soft"] = "Can be executed on an empty intersection only.",
 		["soft2"] = "Can be executed on an empty intersection. Ranked up Thieves can cast this spell on normal or rigged stairs.",
 		["hack"] = "Can be executed on an intersection with any un-cursed crossing stairs only.",
