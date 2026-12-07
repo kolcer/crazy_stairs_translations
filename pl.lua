@@ -1226,7 +1226,7 @@ module.gui.gameover.credits = {
 	["climb"] = "muzyka wejścia",
 	["endgame"] = "muzyka końcowa",
 	["ghost"] = "Muzyka Unii z Duchem",
-	["disco"] = "Muzyka Schodów dyskotekowych",
+	["disco"] = "Muzyka schodów dyskotekowych",
 	["elevator"] = "Muzyka Wind", --drifter platforms
 	["crazies"] = "Muzyka Szalonych Schodów", --gremlin crazy stairs music
 	["finish"] = "Dziękujemy za grę!",
@@ -1242,7 +1242,7 @@ module.static = {
 	["bas_5"] = "Jak rzucać zaklęcia?",
 	["bas_6"] = "Każde zaklęcie wymaga odpowiedniej ilości Mana, aby je rzucić. Jeśli masz wystarczająco, kliknij na nie. Wokół Twoich rąk pojawią się świetliki, potwierdzające, że udało Ci się rzucić zaklęcie.",
 	["bas_7"] = "Po rzuceniu zaklęcia trzeba je jeszcze wykonać. Wszystkie zaklęcia są wykonywane poprzez skok. W zależności od rodzaju zaklęcia, trzeba podskoczyć na platformie bądź na schodach. Po rzuceniu zaklęcia pojawią się strzałki, które podpowiedzą Ci gdzie podskoczyć.",
-	["bas_8"] = "Po ukończeniu wspinaczki, dostaniesz 3 żetony. Dzięki nim będziesz mógł/mogła odblokować kolejne 1 zaklęcie. Nie można używać tokenów danej klasy do odblokowania zaklęcia innej klasy.",
+	["bas_8"] = "Po ukończeniu wspinaczki dostaniesz 3 żetony. Dzięki nim będziesz mógł/mogła odblokować kolejne 1 zaklęcie. Nie można używać tokenów danej klasy do odblokowania zaklęcia innej klasy.",
 	["bas_9"] = "Jak rzucać ostateczne zaklęcia?",
 	["bas_10"] = "Aby rzucać ostateczne zaklęcia, trzeba najpierw odblokować wszystkie podstawowe zaklęcia. Nie ma potrzeby odblokowywania ostatecznych zaklęć, ale wymagają one żetonów do rzucania, a nie Many.",
 	["bas_11"] = "Ukończ wspinaczkę odpowiednią liczbę razy, aby odblokować wszystkie podstawowe zaklęcia. Wygrywając wyścig, dostaniesz więcej żetonów. Jest również opcja zakupu żetonów. Jak już odblokujesz zaklęcia ostateczne, kliknij pierwszą ikonę z lewej albo wciśnij klawisz 'C'",
@@ -1258,8 +1258,8 @@ module.static = {
 	["cla_8"] = "Spotkanie z Architektem może być błogosławieństwem lub przekleństwem, a udana próba ucieczki przed złośliwym graczem będzie wymagała dużych umiejętności i mistrzowskiego opanowania wybranej klasy.",
 	["cla_9"] = "Zdarzenia i Ustawki!",
 	["cla_10"] = "W Normalnej Wieży gracze mogą rzucać zaklęcia zdarzeń i ustawek.",
-	["cla_11"] = "W przeciwieństwie do Podstawowej Wieży, wszystkie Twoje Ostateczne zaklęcia są odblokowane.",
-	["cla_12"] = "Możesz rzucać zaklęcia zdarzeń, które wpłyną na całą wieżę; bądź Ustawki, które zaczarują wszystkie schody efektem z wybranej klasy.",
+	["cla_11"] = "W przeciwieństwie do Podstawowej Wieży wszystkie Twoje Ostateczne zaklęcia są odblokowane.",
+	["cla_12"] = "Możesz rzucać zaklęcia zdarzeń, które wpłyną na całą wieżę, bądź Ustawki, które zaczarują wszystkie schody efektem z wybranej klasy.",
 
 	["pro_1"] = "WIEŻA PROFESJONALNA",
 	["pro_2"] = "Restrykcje poziomów parzystych",
@@ -1284,7 +1284,7 @@ module.static = {
 	["inf_8"] = "Pierwsza runda trwa 20 sekund. Każda kolejna runda będzie krótsza o pół sekundy, aż do momentu, kiedy poziomy będą tworzone szybciej niż da się na nie wspinać.",
 	["inf_9"] = "Kasownik",
 	["inf_10"] = "Kasownik to specjalne pole siłowe, które będzie się podnosić razem z wieżą i usuwać dolne poziomy. Jeśli Kasownik Cię dogoni, zostaniesz wyeliminowany/a. Jest podobny do unoszącej się Lawy w innych grach.",
-	["inf_11"] = "Podobnie do Upadłego Drona, Kasownik będzie przyspieszał. Jednakże jego prędkość będzie jednolita, i będzie usuwał poziomy równomiernie.",
+	["inf_11"] = "Podobnie do Upadłego Drona, Kasownik będzie przyspieszał. Jednakże jego prędkość będzie jednolita i będzie usuwał poziomy równomiernie.",
 	["inf_12"] = "Schody i platformy dotknięte przez Kasownik zostaną unicestwione. Staraj się unikać kasownika tak długo, jak to będzie możliwe, aby wygrać wyścig.",
 
 	["cus_1"] = "WIEŻA MODYFIKOWALNA",
@@ -1336,7 +1336,7 @@ module.static = {
 	["nether_1"] = "MGŁA SPECTRE",
 	["nether_2"] = "NASZE HASŁO:\nZNIKNIJ\nUKRYJ SIĘ\nI\nTELEPORTUJ",
 	["nether_3"] = "ZALETY:\nSzybkie zaklęcia\nPerfeckcyjny solowo\nWADY:\nKosztuje Robux\nNie polecany do drużyn",
-	["nether_4"] = "'Oczywiście że teleportacja jest bezpieczna'\ncytat założyciela (zaginiony w akcji)",
+	["nether_4"] = "'Oczywiście, że teleportacja jest bezpieczna'\ncytat założyciela (zaginiony w akcji)",
 
 	["study_1"] = "PRACOWNIA ARCHON",
 	["study_2"] = "NASZE HASŁO:\nOTWÓRZ\nPORTAL\n???\nZYSK",
@@ -1390,7 +1390,7 @@ module.static = {
 
 	["grave_1"] = "GRÓB NECROMANCER",
 	["grave_2"] = "NASZE HASŁO:\nPODĄŻAJ\nODNAWIAJ\nI\nKORZYSTAJ",
-	["grave_3"] = "ZALETY:\nDziała świetnie jeśli inni gracze podążają za Twoim Duchem.\nWADY:\nZużywa najwięcej Many\nTrudno się przyzwyczaić do obserwacji Ducha.",
+	["grave_3"] = "ZALETY:\nDziała świetnie, jeśli inni gracze podążają za Twoim Duchem.\nWADY:\nZużywa najwięcej Many\nTrudno się przyzwyczaić do obserwacji Ducha.",
 	["grave_4"] = "'My Cię nie nawiedzamy, my chcemy być przyjaciółmi!'\ncytat założyciela",
 
 	["studio_1"] = "STUDIO ARCHITECT",
@@ -1418,7 +1418,7 @@ module.static = {
 	["over_prefix"] = "PREDIMEK",
 	["over_passes"] = "ILOŚĆ GAMEPASS\nWYMAGANA",
 	["over_notgroup"] = "KOLOR OLIWKOWY - nie jest w grupie",
-	["over_group"] = "KOLOR BŁĘKITNY - jest w groupie",
+	["over_group"] = "KOLOR BŁĘKITNY - jest w grupie",
 	["over_mod"] = "MODERATOR - gracz jest moderatorem",
 	["over_admin"] = "ADMIN - gracz jest administratorem",
 	["over_owner"] = "PRANK ME - Twórca gry (sleazel)",
@@ -1483,13 +1483,13 @@ module.tutorial = {
 
 
 	["tut_big_1"] = "Witamy w Szalonych Schodach!",
-	["tut_big_2"] = "Najpierw naucz się zmieniać klasę. Podskocz na tym polu aby zamienć się w PATRON",
+	["tut_big_2"] = "Najpierw naucz się zmieniać klasę. Podskocz na tym polu, aby zamienić się w PATRON",
 	["tut_big_3"] = "PATRON może tworzyć schody, ale potrzebuje Mana aby móc to uczynić. Tu jest trochę Mana dla Ciebie!",
 	["tut_big_4"] = "Możesz tworzyć schody tym zaklęciem. Kliknij na odpowiedniej ikonie na spodzie Twojego ekranu.",
 	["tut_big_5"] = "Wszystkie zaklęcia należy wykonać za pomocą podskoku.",
 	["tut_big_6"] = "Czad, co nie? Teraz zmień się w JOKER. Joker może wywracać schody.",
 	["tut_big_7"] = "Zbierz tę Manę:",
-	["tut_big_8"] = "Użyj to zaklęcie aby wywrócić schody.",
+	["tut_big_8"] = "Użyj tego zaklęcia, aby wywrócić schody.",
 	["tut_big_9"] = "Niektóre zaklęcia trzeba wykonać na schodach.",
 	["tut_big_10"] = "Teraz zmień się w KEEPER. KEEPER może przesuwać schody.",
 	["tut_big_11"] = "Zbierz tę Manę:",
@@ -1497,17 +1497,17 @@ module.tutorial = {
 	["tut_big_13"] = "Podskocz na właściwej strzałce, aby przesunąć schody do przodu.",
 	["tut_big_14"] = "Teraz zmień się w WICKED. WICKED może usuwać schody.",
 	["tut_big_15"] = "Napotkasz wiele blokujących schodów w tej grze.",
-	["tut_big_16"] = "Użyj to zaklęcie aby usunąć schody.",
+	["tut_big_16"] = "Użyj tego zaklęcia, aby usunąć schody.",
 	["tut_big_17"] = "Możesz usunąć powyższe schody, podskakując na poniższych.",
 	["tut_big_18"] = "Teraz zmień się w HACKER. HACKER może się teleportować.",
 	["tut_big_19"] = "Zbierz tę Manę:",
-	["tut_big_20"] = "Użyj tego zaklęcia aby się teleportować między platformami.",
+	["tut_big_20"] = "Użyj tego zaklęcia, aby się teleportować między platformami.",
 	["tut_big_21"] = "Podskocz na strzałce w celu teleportacji.",
 	["tut_big_22"] = "Twój cel - Wejdź na sam szczyt i złap kulę końcową. Powodzenia!",
 
 	["tut_select"] = "Kliknij w to zaklęcie.",
 
-	["tut_small_init"] = "Podskocz aby rozpocząć!",
+	["tut_small_init"] = "Podskocz, aby rozpocząć!",
 	["tut_small_morph"] = "Podskocz na polu.",
 	["tut_small_collect"] = "Zbierz Mana",
 	["tut_small_arrow"] = "Podskocz na strzałce.",
@@ -1519,14 +1519,14 @@ module.tutorial = {
 
 module.where = {
 
-	["platform"] = "Musi być wykonane na schodach. Nie zadziała na zerowym poziomie ani na parzystych pozimach Zaawansowanej Wieży.",
+	["platform"] = "Musi być wykonane na schodach. Nie zadziała na zerowym poziomie ani na parzystych poziomach Zaawansowanej Wieży.",
 	["arrow"] = "Musi być wykonane na strzałkach platformy.",
-	["stairs"] = "Musi być wykanane na schodach.",
+	["stairs"] = "Musi być wykonane na schodach.",
 	["above"] = "Musi być wykonane na poniższych schodach, aby zadziałać na powyższe schody. Zadziała też na Mostach.",
 	["dynamic"] = "Może zadziałać na powyższe i poniższe schody.",
 	["both"] = "Można wykonać na strzałkach platformy albo schodach.",
 	["both2"] = "Można wykonać na platformach albo na schodach.",
-	["both3"] = "Można wykonać na strzałkach platformy albo na schodach, jeśli masz odpowiendnią rangę.",
+	["both3"] = "Można wykonać na strzałkach platformy albo na schodach, jeśli masz odpowiednią rangę.",
 	["anywhere"] = "Można wykonać gdziekolwiek.",
 	["nowhere"] = "To zaklęcie nie wymaga wykonania.",
 
@@ -1536,8 +1536,8 @@ module.guide = {
 
 	["arrow"] = {
 		
-		["through"] = "Można wykonać na pustym przedziale albo przez nie-blokujące schody.",
-		["link"] = "Można wykonać na pustym przedziale albo przez nie-blokujące schody. Uzyskaj rangę CREATOR, aby użyć w dowolnym nieprzeklętym kierunku.",
+		["through"] = "Można wykonać na pustym przedziale albo przez nieblokujące schody.",
+		["link"] = "Można wykonać na pustym przedziale albo przez nieblokujące schody. Uzyskaj rangę CREATOR, aby użyć w dowolnym nieprzeklętym kierunku.",
 		["superforced"] = "Można wykonać na pustym przedziale, albo przez przeciwległe schody. Uzyskaj rangę BANISHED, aby móc wykonywać zaklęcie przez przeklęte przeciwległe schody.",
 		["superforcednecro"] = "Można wykonać na pustym przedziale, albo przez przeciwległe schody. Uzyskaj rangę LICH, aby móc wykonywać zaklęcie przez przeklęte przeciwległe schody.",
 		["flicker"] = "Można wykonać na pustych przedziałach. Uzyskaj rangę INFIDEL, aby móc wykonywać to zaklęcie na przeklętych przedziałach.",
@@ -1556,35 +1556,35 @@ module.guide = {
 		["middle"] = "To zaklęcie nie posiada dodatkowych wymagań.",
 		["diag"] = "To zaklęcie zadziała tylko na przekątnych kierunkach.",
 		["outer"] = "Można wykonać tylko na zewnętrznych platformach w kierunkach na zewnątrz wieży.",
-		["centre"] = "To zaklęcie zadziała na dowolnej normalnej platforme, pod warunkiem że nie ma na tym poziome jeszcze Wielkiego Lustra",
+		["centre"] = "To zaklęcie zadziała na dowolnej normalnej platformie, pod warunkiem, że nie ma na tym poziomie jeszcze Wielkiego Lustra",
 		["inner"] = "To zaklęcie zadziała tylko na przekątnych kierunkach wewnątrz wieży",
-		["prevolve"] = "Można wykonać w kierunku ruchu wskazówek zegara albo w przeciwnym.",
-		["top"] = "Można wykonać tylko na sczycie wieży.",
+		["prevolve"] = "Można wykonać w kierunku ruchu wskazówek zegara albo w przeciwnym kierunku.",
+		["top"] = "Można wykonać tylko na szczycie wieży.",
 	},
 
 	["stairs"] ={
 
-		["cursed"] = "Można wykoanać na dowolnych schodach, również przeklętych.",
+		["cursed"] = "Można wykonać na dowolnych schodach, również przeklętych.",
 		["all"] = "Można wykonać na dowolnych schodach. Uzyskaj rangę ANNIHILATOR, aby móc wykonać na przeklętych schodach.",
-		["steal"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę HIJACKER, aby móc kraść dowolne nieprzeklęte schody.",
-		["onedirection"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę CONTROLLER, aby móc przesuwać dowolne nieprzeklęte schody.",
-		["straight"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę CONTROLLER, aby móc przesuwać dowolne nieprzeklęte schody.",
-		["rotate"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę CONTROLLER, aby móc obracać dowolne nieprzeklęte schody.",
-		["rebuild"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę PROTECTOR, aby móc odbudować dowolne nieprzeklęte schody.",
-		["flip"]= "Można wykonać na normalych albo wywróconych schodach i schodach z Ustawką.",
-		["gate"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę PRODIGY, aby móc wykonać na już połączonych schodach.",
-		["gatestr"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę PRODIGY, aby móc wykonać na już połączonych schodach.",
-		["gaterot"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę PRODIGY, aby móc wykonać na już połączonych schodach.",
-		["twist"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę TRANSFORMER, aby móc wykonać na już splątanych schodach.",
-		["twiststr"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę TRANSFORMER, aby móc wykonać na już splątanych schodach.",
-		["twistrot"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę TRANSFORMER, aby móc wykonać na już splątanych schodach.",
-		["spin"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę NOMAD, aby móc obracać dowolne nieprzeklęte schody.",
-		["drift"] = "Można wykonać na normalych schodach i schodach z Ustawką. Uzyskaj rangę NOMAD, aby móc dryfować już zdryfowane schody.",
-		["escalator"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką.",
-		["oneway"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką.",
-		["revolve"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką.",
-		["normalrig"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką.",
-		["corkscrew"] = "Można wykonać tylko na normalych schodach i schodach z Ustawką."
+		["steal"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę HIJACKER, aby móc kraść dowolne nieprzeklęte schody.",
+		["onedirection"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę CONTROLLER, aby móc przesuwać dowolne nieprzeklęte schody.",
+		["straight"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę CONTROLLER, aby móc przesuwać dowolne nieprzeklęte schody.",
+		["rotate"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę CONTROLLER, aby móc obracać dowolne nieprzeklęte schody.",
+		["rebuild"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę PROTECTOR, aby móc odbudować dowolne nieprzeklęte schody.",
+		["flip"]= "Można wykonać na normalnych albo wywróconych schodach i schodach z Ustawką.",
+		["gate"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę PRODIGY, aby móc wykonać na już połączonych schodach.",
+		["gatestr"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę PRODIGY, aby móc wykonać na już połączonych schodach.",
+		["gaterot"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę PRODIGY, aby móc wykonać na już połączonych schodach.",
+		["twist"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę TRANSFORMER, aby móc wykonać na już splątanych schodach.",
+		["twiststr"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę TRANSFORMER, aby móc wykonać na już splątanych schodach.",
+		["twistrot"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę TRANSFORMER, aby móc wykonać na już splątanych schodach.",
+		["spin"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę NOMAD, aby móc obracać dowolne nieprzeklęte schody.",
+		["drift"] = "Można wykonać na normalnych schodach i schodach z Ustawką. Uzyskaj rangę NOMAD, aby móc dryfować już zdryfowane schody.",
+		["escalator"] = "Można wykonać tylko na normalnych schodach i schodach z Ustawką.",
+		["oneway"] = "Można wykonać tylko na normalnych schodach i schodach z Ustawką.",
+		["revolve"] = "Można wykonać tylko na normalnych schodach i schodach z Ustawką.",
+		["normalrig"] = "Można wykonać tylko na normalnych schodach i schodach z Ustawką.",
+		["corkscrew"] = "Można wykonać tylko na normalnych schodach i schodach z Ustawką."
 
 	},
 
@@ -1603,16 +1603,16 @@ module.guide = {
 	["dynamic"] = {
 		
 		['flip'] = "Można wykonać pod normalnymi albo wywróconymi schodami i schodami z Ustawką. Jeśli zaklęcie nie zadziała na powyższe schody, zostanie ono automatycznie wykonane na poniższych.",
-		['normalrig'] = "Można wykonać na normalych schodach i schodach z Ustawką. Zaklęcie zadziała na poniższe i na powyższe schody.",
-		['slide'] = "Można wykonać tylko na normalych schodach i schodach z Ustawką. Jeśli powyżej znajdują się blokujące schody, zostaną one usunięte.",
+		['normalrig'] = "Można wykonać na normalnych schodach i schodach z Ustawką. Zaklęcie zadziała na poniższe i na powyższe schody.",
+		['slide'] = "Można wykonać tylko na normalnych schodach i schodach z Ustawką. Jeśli powyżej znajdują się blokujące schody, zostaną one usunięte.",
 	},
 
 	["both"] = {
 		
-		['restore'] = "Można wykonać na niezywyczajnych schodach albo na strzałkach platformy z dołączonymi niezyczajnymi schodami. Uzyskaj rangę ADMIRAL aby naprawiać przeklęte schody i klątwy.",
+		['restore'] = "Można wykonać na niezwyczajnych schodach albo na strzałkach platformy z dołączonymi niezwyczajnymi schodami. Uzyskaj rangę ADMIRAL aby naprawiać przeklęte schody i klątwy.",
 		['deltwists'] = "Można wykonać na splątanych schodach albo na strzałkach platformy z dołączonymi splątanymi schodami. Uzyskaj rangę COMBINER aby rozplątać schody rozłączone z platformą",
-		['ghosted'] = "Można wykonać na schodach albo na strzałkach platformy z dołączonymi schodamy typu: normalne, duchowe albo schody z Ustawką.",
-		["flatten"] = "Można wykonać na przedziałach z przeciwległymi normalymi schodami albo schodami z Ustawką. To zaklęcie zadziała również na schodach.",
+		['ghosted'] = "Można wykonać na schodach albo na strzałkach platformy z dołączonymi schodami typu: normalne, duchowe albo schody z Ustawką.",
+		["flatten"] = "Można wykonać na przedziałach z przeciwległymi normalnymi schodami albo schodami z Ustawką. To zaklęcie zadziała również na schodach.",
 		
 		["archpatron"] = "Zaklęcia PATRON Stwórz (gdy użyte na strzałkach platformy) albo Skurcz (gdy użyte na schodach)",
 		["archarchon"] = "Zaklęcia ARCHON Wrota Platformy (gdy użyte na strzałkach platformy) albo Wrota (gdy użyte na schodach)",
@@ -1686,19 +1686,19 @@ module.serverfeedback = {
 	["notokens"] = "Za mało Żetonów!",
 	["notinbasic"] = "Zdarzenia i Ustawki nie mogą być rzucane w Podstawowej Wieży.",
 	["coolwait"] = "Nie możesz teraz rzucać zaklęć Wydarzeniowych i Ustawek.", --ultimate cooldown
-	["nomirror"] = "Musisz być połączony z Duchem aby chodzić po Lustrach.",
+	["nomirror"] = "Musisz być połączony z Duchem, aby chodzić po Lustrach.",
 	["noreflected"] = "To zaklęcie nie może być użyte, gdy jesteś Odbity(a).",
 	["stashfull"] = "Twój zasobnik na schody jest pełny.",
 	["stashempty"] = "Musisz ukraść schody, zanim rzucisz to zaklęcie.",
 	["regenused"] = "Zaklęcie Odzyskania Many zostało już użyte podczas tej wspinaczki.",
-	["notdefault"] = "Drony muszą być w trybie Domyślnym, aby móc rzucić to zaklęcie.",
+	["notdefault"] = "Drony muszą być w trybie domyślnym, aby móc rzucić to zaklęcie.",
 	["ultwait"] = "Inne zaklęcie zdarzeniowe jest właśnie wykonywane, proszę czekać.",
 	["oneoverload"] = "Nie możesz mieć wielu Przeładowań Many aktywnych jednocześnie.",
 	["nounion"] = "Nie możesz teraz użyć zaklęcia Unii z Duchem.", --when possessed, reflected or hypnotised
 
 	--spell switcher fails
-	["nomuggle"] = "Myślałeś(aś) że są tajemne ostateczne zaklęcia klasy MUGGLE, ale niestety nie.",
-	["nonone"] = "Myślałeś(aś) że są tajemne ostateczne zaklęcia klasy NONE, ale niestety nie.",
+	["nomuggle"] = "Myślałeś(aś), że są tajemne ostateczne zaklęcia klasy MUGGLE, ale niestety nie.",
+	["nonone"] = "Myślałeś(aś), że są tajemne ostateczne zaklęcia klasy NONE, ale niestety nie.",
 	["nounlocks"] = "Odblokuj wszystkie bazowe zaklęcia, aby mieć dostęp do ostatecznych zaklęć!",
 
 	--trigger switch fails
@@ -1751,7 +1751,7 @@ module.serverfeedback = {
 	["normal"] = "Te schody są już normalne.", --keeper restore fail
 	["norestore"] = "Obejścia i Spirale THIEF nie mogą być naprawiane.",
 	["controller"] = "Uzyskaj rangę CONTROLLER, aby móc przesuwać dowolne nieprzeklęte schody.",
-	["admiral2"] = "Uzyskaj rangę ADMIRAL, aby móc przwracać przeklęte schody.",
+	["admiral2"] = "Uzyskaj rangę ADMIRAL, aby móc przywracać przeklęte schody.",
 	["admiral"] = "Uzyskaj rangę ADMIRAL, aby móc usuwać klątwy.",
 	["wrongspiralmove"] = "Spiralne schody nie mogą być przesunięte w głąb mapy.",
 	["blockedmove"] = "Nie da się przesunąć schodów, w docelowym przedziale jest klątwa.",
@@ -1781,12 +1781,12 @@ module.serverfeedback = {
 	["strider"] = "Uzyskaj rangę STRIDER, aby móc podwójnie dopalać windy.",
 	["noboost"] = "Ta winda ma już maksymalne dopalenie.",
 	["noupplatform"] = "Nie można dopalić windy, brak powyższych platform.",
-	["nospin"] = "Nie możesz zakrącić Spiralnymi schodami ani Objeściami.",
+	["nospin"] = "Nie możesz zakręcić spiralnymi schodami ani objeściami.",
 
 	--heretic fails
 	["infidel"] = "Uzyskaj rangę INFIDEL, aby móc skakać przez przeklęte przedziały.",
 	["banished"] = "Uzyskaj rangę BANISHED, aby móc demolować przeciwległe przeklęte schody.",
-	["nocurse"] = "Tylko normale, przeklęte i schody z Ustawką mogą być przeklęte.",
+	["nocurse"] = "Tylko normalne, przeklęte i schody z Ustawką mogą być przeklęte.",
 	["lockedinter"] = "Ten przedział jest zablokowany.", --failed flicker attempt (ie.2 heretics at the same time)
 
 	--splicer fails
@@ -1829,8 +1829,8 @@ module.serverfeedback = {
 	--morph fails 	
 	["noobchameleon"] = "Skończ samouczek, aby móc używać klasy CHAMELEON.",
 	["chamtutorial"] = "Klasy CHAMELEON nie można używać w samouczku.",
-	["champossessed"] = "Klasy CHAMELEON nie można używać będąc opentanym(ą).",
-	["chamhypnotised"] = "Klasy CHAMELEON nie można używać będąc zahipnotyzowanym(ą).",
+	["champossessed"] = "Klasy CHAMELEON nie można używać, będąc opentanym(ą).",
+	["chamhypnotised"] = "Klasy CHAMELEON nie można używać, będąc zahipnotyzowanym(ą).",
 	["chamreflected"] = "Klasy CHAMELEON nie można używać będąc odbitym(ą).",
 	["bannedclass"] = "Klasa %s nie może być używana w Podstawowej Wieży.",
 
@@ -1866,10 +1866,10 @@ module.serverfeedback = {
 	--mana purchase
 	["maxmana"] = "Twoja Mana jest już na maksymalnym poziomie!",
 	["nopurchase"] = "Nie potrzebujesz kupować Mana w samouczku!",
-	["limitset"] = "Masz aktywny ogranicznik Many, zakup powstrzymany.", --for refill mana
+	["limitset"] = "Masz aktywny ogranicznik Many. Zakup powstrzymany.", --for refill mana
 
 	--race
-	["race"] = "Podskocz tutaj aby rozpocząć nowy wyścig.",
+	["race"] = "Podskocz tutaj, aby rozpocząć nowy wyścig.",
 	["archrace"] = "Architekci nie mogą brać udziału w wyścigu.",
 	["toolate"] = "Wyścig już rozpoczęty, spróbuj ponownie później.",
 
@@ -1878,7 +1878,7 @@ module.serverfeedback = {
 	["nomusic"] = "Nie udało się wczytać muzyki.",
 
 	--prompts
-	["morph"] = "Podskocz tutaj aby stać się klasą %s!",
+	["morph"] = "Podskocz tutaj, aby stać się klasą %s!",
 
 	--misc
 	["secret"] = "Odnaleziono sekret!",
@@ -1887,7 +1887,7 @@ module.serverfeedback = {
 	--codes
 	["nocode"] = "Najpierw wpisz kod.",
 	["invalid"] = "Ten kod jest nieprawidłowy.",
-	["old"] = "Ten kod nie jest juź aktywny.",
+	["old"] = "Ten kod nie jest już aktywny.",
 	["basic_arch"] = "Nie możesz użyć demo Architekta w podstawowej wieży.",
 	["accepted"] = "Kod przyjęty.",
 	["used"] = "Ten kod był już użyty w przeszłości.",
@@ -1899,8 +1899,8 @@ module.serverfeedback = {
 	["endcham"] = "CHAMELEON demonstracja zakończy się za minutę!",
 	["trymana"] = "Większy Zasobnik Many odblokowany na 10 minut. Nie opuszczaj serwera.",
 	["endmana"] = "Większy Zasobnik Many demonstracja zakończy się za minutę!",
-	["tryarch"] = "Architekt bez Okularów VR odblokowany na 10 minut. Nie opuszczaj serwera.",
-	["endarch"] = "Architekt bez Okularów VR demonstracja zakończy się za minutę!",
+	["tryarch"] = "Architekt bez okularów VR odblokowany na 10 minut. Nie opuszczaj serwera.",
+	["endarch"] = "Architekt bez okularów VR demonstracja zakończy się za minutę!",
 
 	--postbox
 	["tooshort"] = "Twoja wiadomość była za krótka i nie została wysłana.",
@@ -1908,12 +1908,12 @@ module.serverfeedback = {
 
 	--game pass purchased
 	["new20pass"] = "Zwiększono limit Many!",
-	["newchampass"] = "Możesz teraz zmienać klasy podczas wspinaczki!",
+	["newchampass"] = "Możesz teraz zmieniać klasy podczas wspinaczki!",
 	["newarchpass"] = "Możesz teraz stać się ARCHITEKTEM!",
 	["newspectrepass"] = "Możesz teraz stać się SPECTRE!",
 
 	--game pass gifting
-	['notingame'] = "Gracz opuścił grę, nie możesz podarować przepustki.",
+	['notingame'] = "Gracz opuścił grę. Nie możesz podarować przepustki.",
 	['alreadyowns'] = "Gracz posiada już tę przepustkę.",
 
 	--custom tower feedbacks
@@ -1923,7 +1923,7 @@ module.serverfeedback = {
 	["classic"] = "Serwer jest teraz w trybie klasycznym.",
 	["casual"] = "Zwykli gracze mogą teraz rzucać zaklęcia!",
 	["nocasual"] = "Zwykli gracze nie mogą teraz rzucać zaklęć.",
-	["purge"] = "Czystka spowoduje regeneracje w trybie klasycznym!",
+	["purge"] = "Czystka spowoduje regenerację w trybie klasycznym!",
 	["nopurge"] = "Czystka nie spowoduje regeneracji w trybie klasycznym!",
 	["noevens"] = "Parzyste poziomy są teraz ograniczone.",
 	["evens"] = "Parzyste poziomy są teraz nieograniczone.",
@@ -1932,7 +1932,7 @@ module.serverfeedback = {
 	["infreg"] = "Wieża się zregeneruje po skończonym wyścigu trybu niekończącego się!",
 	["noinfreg"] = "Wieża się nie zregeneruje po skończonym wyścigu trybu niekończącego się!",
 	["drones"] = "Małe drony aktywne!",
-	["nodrones"] = "Małę drony wyłączone!",
+	["nodrones"] = "Małe drony wyłączone!",
 	["dronefix"] = "Drony będą naprawiać schody!",
 	["nodronefix"] = "Drony nie będą naprawiać schodów!",
 	["droneunlock"] = "Drony będą usuwać klątwy!",
@@ -1964,230 +1964,214 @@ module.serverfeedback = {
 }
 
 module.serverbroadcast = {
-	["pranked"] = "%s pranked %s!",
-	["found"] = "%s has found %s's invisible stairs!",
-	["disco"] = "%s is enjoying %s's disco music.",
-	["trap"] = "%s has fallen for %s's trap.",
-	["obby"] = "%s is attempting %s's obby.",
-	["default"] = "Drones are now back in the default mode.",
-	["reg"] = "Staircase is regenerating.",
-	["done"] = "Staircase regeneration complete.",
-	["union"] = "%s has merged with their ghost!",
-	["eliminated"] = "%s has been eliminated.",
-	["won"] = "%s has won the race!",
-	--["falsestart"] = "False Start", --removed
-	--["countdown"] = "Race in %d seconds!", --removed
-	--["noplayers"] = "No racing players, infinite mode will not start!", --removed
-	["nojoin"] = "Race is now closed - no new players can join.",
-	--["allfalse"] = "All players have False Started!", --removed
-	["safety"] = "Tower levels have changed, this race will not start.",
-	["leader"] = "%s has taken the lead!",
-	["toolate"] = "Nobody has reached the top in time!",
-	--["go"] = "GO!", --removed
-	["over"] = "Race over!",
-
-	--NEW
-	["newrace"] = "%s initiated a race - join them!",
-	["joined"] = "%s has joined the	race!",
-	["2min"] = "Nobody has challenged %s!",
-	["infstart"] = "Infinite race started!",
-
-	--END NEW
+	
+	["pranked"] = "%s zrobił(a) sobie żart z %s!",
+	["found"] = "%s znalazł(a) niewidzialne schody należące do %s!",
+	["disco"] = "%s tańczy w rytm muzyki zapodanej przez %s.",
+	["trap"] = "%s wpadł(a) w pułapkę %s",
+	["obby"] = "%s wypróbowuje obby stworzone przez %s.",
+	["default"] = "Drony są teraz w trybie domyślnym.",
+	["reg"] = "Wieża się regeneruje.",
+	["done"] = "Regeneracja zakończona.",
+	["union"] = "%s połączył(a) się z duchem!",
+	["eliminated"] = "%s został(a) wyeliminowany(a).",
+	["won"] = "%s wygrał(a) wyścig!",
+	["nojoin"] = "Wyścig domknięty, nowi gracze nie mogą już dołączyć.",
+	["safety"] = "Ktoś zmienił wysokość wieży; ten wyścig się nie rozpocznie.",
+	["leader"] = "%s objął/objeła prowadzenie!",
+	["toolate"] = "Nikt nie ukończył wyścigu w czasie!",
+	["over"] = "Wyścig skończony!",
+	["newrace"] = "%s rozpoczął(ęła) nowy wyścig. Dołącz no niego/niej!",
+	["joined"] = "%s dołączył(a) do wyścigu!",
+	["2min"] = "Nikt nie podjął wyzwania rzuconego przez %s!",
+	["infstart"] = "Wyścig Niekończącej się Wieży rozpoczęty!",
 
 }
 
 --NEW (redone)
 module.switchon = {
 
-	["JOKER1"] = "You will no longer reveal invisible stairs.",
-	["WICKED1"] = "You will no longer trigger below Wicked Rigs.",
-	["KEEPER1"] = "You will no longer trigger below Keeper Rigs.",
-	["SPECTRE1"] = "You will no longer trigger below Spectre Rigs.",
-	["HACKER1"] = "Escalators immunity on.",
-	["HACKER2"] = "Escalators and rig immunity on.",
-	["ARCHON1"] = "Only upward gates will teleport you.",
-	["DRIFTER1"] = "You will no longer trigger below Drifter Rigs.",
-	["SPLICER1"] = "You will no longer trigger below Splicer Rigs.",
-	--["REAVER1"] = "You will no longer trigger below Reaver Rigs.", --removed
-	--["GREMLIN1"] = "Nearby Corkscrews locked.", --removed
-	["NONE"] = "All special effects immunity on.",
+	["JOKER1"] = "Nie będziesz odkrywać niewidzialnych schodów.",
+	["WICKED1"] = "Nie będziesz aktywować Ustawek WICKED znajdujących się poniżej.",
+	["KEEPER1"] = "Nie będziesz aktywować Ustawek KEEPER znajdujących się poniżej.",
+	["SPECTRE1"] = "Nie będziesz aktywować Ustawek SPECTRE znajdujących się poniżej.",
+	["HACKER1"] = "Niewrażliwość na ruchome schody aktywna.",
+	["HACKER2"] = "Niewrażliwość na ruchome schody i Ustawki HACKER aktywna.",
+	["ARCHON1"] = "Tylko Wrota do góry będą Cię przenosić.",
+	["DRIFTER1"] = "Nie będziesz aktywować Ustawek DRIFTER znajdujących się poniżej.",
+	["SPLICER1"] = "Nie będziesz aktywować Ustawek SPLICER znajdujących się poniżej.",
+	["NONE"] = "Czarna dziura aktywna!",
 
 }
 
 module.switchoff = {
 
-	["JOKER1"] = "You will now reveal invisible stairs.",
-	["WICKED1"] = "You will now trigger below Wicked Rigs.",
-	["KEEPER1"] = "You will now trigger below Keeper Rigs.",
-	["SPECTRE1"] = "You will now trigger below Spectre Rigs.",
-	["HACKER1"] = "Escalator immunity off.",
-	["HACKER2"] = "Escalator and rig immunity off.",
-	["ARCHON1"] = "All except down gates will teleport you.",
-	["DRIFTER1"] = "You will now trigger below Drifter Rigs.",
-	["SPLICER1"] = "You will now trigger below Splicer Rigs.",
-	--["REAVER1"] = "You will now trigger below Reaver Rigs.", --removed
-	--["GREMLIN1"] = "Nearby Corkscrews unlocked.", --removed
-	["NONE"] = "All special effects immunity off.",
+	["JOKER1"] = "Będziesz odkrywać niewidzialne schody.",
+	["WICKED1"] = "Będziesz aktywować Ustawki WICKED znajdujące się poniżej.",
+	["KEEPER1"] = "Będziesz aktywować Ustawki KEEPER znajdujące się poniżej.",
+	["SPECTRE1"] = "Będziesz aktywować Ustawki SPECTRE znajdujące się poniżej.",
+	["HACKER1"] = "Niewrażliwość na ruchome schody wyłączona.",
+	["HACKER2"] = "Niewrażliwość na ruchome schody i Ustawki HACKER wyłączona.",
+	["ARCHON1"] = "Wszystkie Wrota (z wyjątkiem w dół) będą Cię przenosić.",
+	["DRIFTER1"] = "Będziesz aktywować Ustawki DRIFTER znajdujące się poniżej.",
+	["SPLICER1"] = "Będziesz aktywować Ustawki SPLICER znajdujące się poniżej.",
+	["NONE"] = "Czarna dziura wyłączona!",
+
 }
 --END NEW
 
-local timedSpell = "%s just cast the %s spell!"
+local timedSpell = "%s właśnie rzucił(a) zaklęcie %s!"
 
 module.timedspells = {}
 
 
 module.eventspells = {
 
-	["patronrigevent"] = "%s has just rigged all normal stairs with Mana Gift!",
-	["patronevent"] = "%s has just overloaded the tower with stairs!",
-	["patronaltevent"] = "%s has just shrunk all normal stairs!",
+	["patronrigevent"] = "%s właśnie zapodał(a) Ustawkę Podarunek na wszystkie normalne schody.",
+	["patronevent"] = "%s przeładował(a) wieżę normalnymi schodami!",
+	["patronaltevent"] = "%s skurczył(a) wszystkie normalne schody!",
 
-	["jokerrigevent"] = "%s has just rigged all normal stairs with the Flip spell!",
-	["jokerevent"] = "%s has just hidden all normal stairs!",
-	["jokeraltevent"] = "%s has just flipped all normal stairs!",
+	["jokerrigevent"] = "%s właśnie zapodał(a) Ustawkę Wywrócenie na wszystkie normalne schody.",
+	["jokerevent"] = "%s schował(a) wszystkie normalne schody!",
+	["jokeraltevent"] = "%s wywrócił(a) wszystkie normalne schody!",
 
-	["wickedrigevent"] = "%s has just rigged all normal stairs with Destroy spell!",
-	["wickedevent"] = "%s has just destroyed all normal stairs!",
-	["wickedaltevent"] = "%s has just destroyed ALL stairs!",
+	["wickedrigevent"] = "%s właśnie zapodał(a) Ustawkę Zniszczenie na wszystkie normalne schody.",
+	["wickedevent"] = "%s zniszczył(a) wszystkie normalne schody!",
+	["wickedaltevent"] = "%s zniszczył(a) WSZYSTKIE schody!",
 
-	["keeperrigevent"] = "%s has just rigged all normal stairs with the Random Move spell!",
-	["keeperevent"] = "%s has just shuffled all normal stairs!",
-	["keeperaltevent"] = "%s has just restored all stairs!",
+	["keeperrigevent"] = "%s właśnie zapodał(a) Ustawkę Przesunięcie na wszystkie normalne schody.",
+	["keeperevent"] = "%s przetasował(a) wszystkie normalne schody!",
+	["keeperaltevent"] = "%s naprawił(a) wszystkie schody!",
 
-	["spectrerigevent"] = "%s has just rigged all normal stairs with a 50%% chance of ghosting!",
-	["spectreevent"] = "%s has just phantom shuffled all normal stairs!",
-	["spectrealtevent"] = "%s has just ghosted all normal stairs!",
+	["spectrerigevent"] = "%s właśnie zapodał(a) Ustawkę Losowa Sublimacja na wszystkie normalne schody.",
+	["spectreevent"] = "%s przetasował(a) wszystkie normalne schody w trybie sublimacji!",
+	["spectrealtevent"] = "%s sublimował(a) wszystkie schody!",
 
-	["hackerrigevent"] = "%s has just rigged all normal stairs with the Glitch spell!",
-	["hackerevent"] = "%s has turned all normal stairs into Escalators!",
-	["hackeraltevent"] = "%s has turned all normal stairs into upwards Escalators!",
+	["hackerrigevent"] = "%s właśnie zapodał(a) Ustawkę Usterka na wszystkie normalne schody.",
+	["hackerevent"] = "%s zamienił(a) wszystkie normalne schody w ruchome schody w losowym kierunku!",
+	["hackeraltevent"] = "%s zamienił(a) wszystkie normalne schody w ruchome schody w górę!",
 
-	["thiefrigevent"] = "%s has rigged all normal stairs with Mana Steal!",
-	["thiefevent"] = "%s has flattened all normal stairs!",
-	["thiefaltevent"] = "%s has created bypasses on all levels!",
+	["thiefrigevent"] = "%s właśnie zapodał(a) Ustawkę Złodziejstwo na wszystkie normalne schody.",
+	["thiefevent"] = "%s rozpłaszczył(a) wszystkie normalne schody w Ruchome Schody!",
+	["thiefaltevent"] = "%s stworzył(a) obejścia wokół wieży na każdym poziomie!",
 
-	["archonrigevent"] = "%s has just rigged all normal stairs with Phase spell!",
-	["archonevent"] = "%s has just randomly gated all normal stairs!",
-	["archonaltevent"] = "%s has just vertically gated all normal stairs!",
+	["archonrigevent"] = "%s właśnie zapodał(a) Ustawkę Faza na wszystkie normalne schody.",
+	["archonevent"] = "%s utworzył(a) losowe poziome połączenia na wszystkich normalnych schodach!",
+	["archonaltevent"] = "%s utworzył(a) pionowe połączenia na wszystkich normalnych schodach!",
 
-	["drifterrigevent"] = "%s has just rigged all stairs with Spin spell!",
-	["drifterevent"] = "%s has just randomly drifted all normal stairs!",
-	["drifteraltevent"] = "%s has just lifted all normal stairs!",
+	["drifterrigevent"] = "%s właśnie zapodał(a) Ustawkę Obrót na wszystkie normalne schody.",
+	["drifterevent"] = "%s zdryfował(a) wszystkie normalne schody!",
+	["drifteraltevent"] = "%s podniósł(a) wszystkie normalne schody!",
 
-	["hereticrigevent"] = "%s has just rigged all normal stairs with Possess spell!",
-	["hereticevent"] = "%s has just schismatized all normal stairs!",
-	["hereticaltevent"] = "%s has just cursed all normal stairs!",
+	["hereticrigevent"] = "%s właśnie zapodał(a) Ustawkę Opętanie na wszystkie normalne schody.",
+	["hereticevent"] = "%s utworzył(a) schizmy na wszystkich normalnych schodach!",
+	["hereticaltevent"] = "%s przeklął(a) wszystkie normalne schody!",
 
-	["splicerrigevent"] = "%s has just rigged all normal stairs with Splice spell!",
-	["splicerevent"] = "%s has just spliced all normal stairs!",
-	["spliceraltevent"] = "%s has just split all normal stairs!",
+	["splicerrigevent"] = "%s właśnie zapodał(a) Ustawkę Zaplątanie na wszystkie normalne schody.",
+	["splicerevent"] = "%s splątał(a) wszystkie normalne schody!",
+	["spliceraltevent"] = "%s rozdzielił(a) wszystkie normalne schody!",
 
-	["necromancerrigevent"] = "%s has just rigged all normal stairs with Soulless spell!",
-	["necromancerevent"] = "%s has just overloaded the tower with Soulless stairs!",
-	["necromanceraltevent"] = "%s has just turned all normal stairs Soulless!",
+	["necromancerrigevent"] = "%s właśnie zapodał(a) Ustawkę Zanikanie na wszystkie normalne schody.",
+	["necromancerevent"] = "%s przeładował(a) wieżę bezdusznymi schodami!",
+	["necromanceraltevent"] = "%s zamienił(a) wszystkie normalne schody w bezduszne schody!",
 
-	["gremlinrigevent"] = "%s has just rigged all normal stairs with Hypnotise spell!",
-	["gremlinevent"] = "%s has just revolved all normal stairs!",
-	["gremlinaltevent"] = "%s has just overloaded the tower with Tram stairs!",
+	["gremlinrigevent"] = "%s właśnie zapodał(a) Ustawkę Hipnoza na wszystkie normalne schody.",
+	["gremlinevent"] = "%s zakręcił(a) wszystkimi normalnymi schodami!",
+	["gremlinaltevent"] = "%s przeładował(a) wieżę schodami tramwajowymi!",
 
-	["reaverrigevent"] = "%s has just rigged all normal stairs with Reflect spell!",
-	["reaverevent"] = "%s has just turned all normal stairs into random One-Ways!",
-	["reaveraltevent"] = "%s has turned all normal stairs into Glass Stairs!",
+	["reaverrigevent"] = "%s właśnie zapodał(a) Ustawkę Odbicie na wszystkie normalne schody.",
+	["reaverevent"] = "%s zamienił(a) wszystkie normalne schody w jednokierunkowe schody!",
+	["reaveraltevent"] = "%s zamienił(a) wszystkie normalne schody w lustrzane schody!",
 
-	["newmode"] = "%s has just switched drones into %s mode!",
+	["newmode"] = "%s zamienił(a) drony w tryb %s!",
 
-	["chameleonrigevent"] = "%s has just rigged all normal stairs with a Mystery spell!"
+	["chameleonrigevent"] = "%s właśnie zapodał(a) Losową Ustawkę na wszystkie normalne schody."
 }
 
 module.spells.extras = {
 
-	["Prompt"] = "Click a spell below, to learn how to use it",
-	["Title1"] = "Basic spells",
-	["Title2"] = "Unique ultimate spells",
-	["Title3"] = "Shared ultimate and basic spells",
-	["ManaCost"] = "Mana Cost: %s", 
-	["TokenCost"] = "Token Cost: %s", 
-	["Special"] = "Special requirements: %s",
-	["Execution"] = "Execution: %s",
-	["Description"] = "Description: %s",
-	["basic"] = "Basic",
-	["ultimate"] = "Ultimate",
-	["unlock"] = "0 (3 to unlock)",
-	["none"] = "No special requirements",
-
-	--NEW
-	["LeftHand"] = "Left Hand",
-	["RightHand"] = "Right Hand",
+	["Prompt"] = "Kliknij na zaklęcie poniżej, aby dowiedzieć się więcej",
+	["Title1"] = "Podstawowe zaklęcia",
+	["Title2"] = "Unikalne zaklęcia ostateczne",
+	["Title3"] = "Wspólne zaklęcia ostateczne i podstawowe",
+	["ManaCost"] = "Koszt Mana: %s", 
+	["TokenCost"] = "Koszt żetonów: %s", 
+	["Special"] = "Specjalne wymagania: %s",
+	["Execution"] = "Wykonanie: %s",
+	["Description"] = "Opis: %s",
+	["basic"] = "Podstawowe",
+	["ultimate"] = "Ostateczne",
+	["unlock"] = "0 (3 aby odblokować)",
+	["none"] = "Brak wymagań specjalnych",
+	
+	["LeftHand"] = "Lewa Dłoń",
+	["RightHand"] = "Prawa Dłoń",
 
 }
 
 module.gui.mana = {
-
-	["mana"] = "MANA", --main name
-	["ghost"] = "GHOST",
+	
+	["mana"] = "MANA",
+	["ghost"] = "DUCH",
 	["spirit"] = "SPIRIT", --only for spirit spectres
-	["welcome"] = "WELCOME",
-	["drones"] = "DRONES",
-	["orb"] = "ORB",
-	["refill"] = "REFILL", --for all 2nd rank bonuses
-	["overload"] = "OVERLOAD",
-	["steal"] = "STEAL",
-	["gift"] = "GIFT",
-	["share"] = "SHARE",
-	["prank"] = "PRANK",
-	["possession"] = "POSSESSION",
-	["ritual"] = "RITUAL",
-	["purge"] = "PURGE",
-	["blessing"] = "BLESSING",
-	--["hack"] = "HACK", --removed
-	["stash"] = "STASH",
-	["backdoor"] = "BACKDOOR",
-	["chamber"] = "CHAMBER",
-	["base"] = "BASE",
-	["circus"] = "CIRCUS",
-	["shelter"] = "SHELTER",
-	["haven"] = "HAVEN",
-	["study"] = "STUDY",
-	["nether"] = "NETHER",
-	["guild"] = "GUILD",
-	["nexus"] = "NEXUS",
-	["oasis"] = "OASIS",
-	["hub"] = "HUB",
-	["mirror"] = "MIRROR",
-	["grave"] = "GRAVE",
-	["shack"] = "SHACK",
-	["regen"] = "REGENERATE",
+	["welcome"] = "WITAMY",
+	["drones"] = "DRONY",
+	["orb"] = "KULA",
+	["refill"] = "WYPEŁNIENIE",
+	["overload"] = "PRZEŁADOWANIE",
+	["steal"] = "KRADZIEŻ",
+	["gift"] = "DAR",
+	["share"] = "PODARUNEK",
+	["prank"] = "ŻART",
+	["possession"] = "OPĘTANIE",
+	["ritual"] = "RYTUŁAŁ",
+	["purge"] = "CZYSTKA",
+	["blessing"] = "BŁOGOSŁAWIEŃSTWO",
+	["stash"] = "ZAPAS",
+	["backdoor"] = "FURTKA",
+	["chamber"] = "KOMNATA",
+	["base"] = "KOSZARY",
+	["circus"] = "CYRK",
+	["shelter"] = "SCHRON",
+	["haven"] = "PRZYSTAŃ",
+	["study"] = "PRACOWNIA",
+	["nether"] = "MGŁA",
+	["guild"] = "GILDIA",
+	["nexus"] = "BANICJA",
+	["oasis"] = "OAZA",
+	["hub"] = "CENTRUM",
+	["mirror"] = "LUSTRO",
+	["grave"] = "GRÓB",
+	["shack"] = "CHAŁUPA",
+	["regen"] = "ODZYSK",
 	["optimus"] = "OPTIMUS",
-	["tutorial"] = "TUTORIAL",--player mana is drained upon starting tutorial
+	["tutorial"] = "SAMOUCZEK",--player mana is drained upon starting tutorial
 
 }
 
 
 module.gui.gameover.extras = {
 
-	--["noobs"] = "Tutorials are for noobs!", --removed
-	["possessed"] = "Those annoying Heretics!",
-	["hypnotised"] = "Where am I?",
-	--NEW
-	["reflected"] = "Let me out!",
-	--END NEW
-	["new"] = "New rank acquired - %s",
-	["record"] = "NEW RECORD!",
+	["possessed"] = "Ach ci Heretycy!",
+	["hypnotised"] = "Gdzie ja jestem?",
+	["reflected"] = "Wypuść mnie!",
+	["new"] = "Nowa ranga zdobyta - %s",
+	["record"] = "NOWY REKORD!",
 }
 
 module.gui.gameover.raceplacements = {
-	"YOU HAVE WON THE RACE!",
-	"SECOND PLACE!",
-	"THIRD PLACE!",
-	"You have placed fourth.",
-	"You have placed fifth.",
-	"You have placed sixth.",
-	"You have placed seventh.",
-	"You have placed eighth.",
-	"You have placed ninth.",
-	"You have placed tenth.",
-	"You have placed eleventh.",
-	"You have placed twelfth.",
+	"WYGRAŁEŚ(AŚ) WYŚCIG!",
+	"DRUGIE MIEJSCE!",
+	"TRZECIE MIEJSCE!",
+	"Czwarte miejsce.",
+	"Piąte miejsce.",
+	"Szóste miejsce.",
+	"Siódme miejsce.",
+	"Ósme miejsce.",
+	"Dziewiąte miejsce.",
+	"Dziesiąte miejsce.",
+	"Jedenaste miejsce.",
+	"Dwunaste miejsce.",
 }
 
 -- PREPARATION --
