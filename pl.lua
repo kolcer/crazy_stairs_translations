@@ -488,7 +488,7 @@ local rig = "To jest zaklęcie Ustawki. Wszystkie normalne schody, jedne po drug
 local event = "To jest zaklęcie Zdarzeniowe. Wszystkie normalne schody zostaną zaklęte zaklęciem " -- do not remove space
 local fill = "To jest zaklęcie Wypełniające. Utworzy schody w każdym wolnym przedziale w losowym kierunku. " -- do not remove spaces
 local mode = "To jest zaklęcie Dronów. Zamieni tryb Dronów na %s. W tym trybie Drony będą zaklinać normalne schody zaklęciami %s lub %s. Specjalne schody będą naprawiane. Jeśli schodów będzie za mało lub za dużo, Drony zignorują tryb i będą tworzyć lub niszczyć schody."
-local timedExtra = " Podnieś rangę do %s, aby zwiększyć czas do 90 sekund. Użycie tego zaklęcia spowoduje również odzyskanie Many dla wszystkich graczy %s, którzy mają przynajmniej rangę %s." -- do not remove leading space
+local timedExtra = " Podnieś rangę do %s, aby zwiększyć czas do 90 sekund. Użycie tego zaklęcia spowoduje również odzyskanie Many dla wszystkich %s, którzy mają przynajmniej rangę %s." -- do not remove leading space
 
 module.spells.descriptions = {
 
