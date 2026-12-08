@@ -1759,7 +1759,8 @@ module.serverfeedback = {
 	--joker fails
 	["noflip"] = "Only normal, flipped or rigged stairs can be flipped.",
 	
-	--wicked fails
+	--wicked fails
+ ["wall"] = "There is already a wall/gate here.",
 	["annihilator"] = "Rank up to Annihilator to destroy Cursed Stairs.",
 	
 	--spectre fails
@@ -1837,8 +1838,6 @@ module.serverfeedback = {
 	["blockedplit"] = "Target intersection is cursed.",
 	["cursedtarget"] = "There are Cursed Stairs in the target intersection.",
 	["wrongplace"] = "Other stairs must be in the game area.",
---archon and wicked shared
-["wall"] = "Wall/gate is already here.",
 
 	--spell executed successfuly
 	["boosted"] = "Drift boosted!",
