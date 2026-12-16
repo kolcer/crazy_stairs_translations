@@ -397,7 +397,7 @@ module.spells.names = {
 	["twistrotate"] = "Forgatott Irányban Lévő Lépcsők Összekapcsolása",
 	["canceltwist"] = "Csavart Lépcső Helyreállítása",
 	["split2"] = "Lépcső Szétválasztása",
-	["splitalt"] = "Lépcső Előrefelé Szétválasztása",
+	["splitalt"] = "Feletted Lévő Lépcső Előrefelé Szétválasztása",
 
 	["twister"] = "Csavaró",
 	["splicerevent"] = "Összefonódás",
@@ -648,7 +648,7 @@ module.spells.descriptions = {
 	["twistup"] = "Ez a varázslat megcsavarja a lépcsőt felfelé, és összekötteti az ott lévő lépcsővel. Ha a választott irányban nincs lépcső, akkor létrejön egy. Ha rendelkezel TRANSFORMER ranggal, akkor használhatod ezt a varázslatot megcsavart lépcsőkön.",
 	["canceltwist"] = "Ez a varázslat helyreállít bármilyen csavart lépcsőt. Ha rendelkezel COMBINER ranggal, akkor ezt a varázslatot használhatod arra, hogy helyreállíts a felülethez nem kapcsolódó lépcsőket. Ha rendelkezel MIXER ranggal, akkor ez a varázslat ingyenes lesz. Ha rendelkezel OPTIMUS ranggal, akkor kapsz 1 Manát amikor helyreállítasz egy csavart lépcsőt.",
 	["split2"] = "Ez a varázslat széthasítja a lépcsőt kettő egymással ellentétesen álló lépcsőkké.",
-	["splitalt"] = "Ez a varázslat széthasítja a lépcsőt kettő előrefelé elválasztott lépcsőkké, így könnyen ki tudod kerülni az útban álló lépcsőt - még akkor is, ha a lépcső átkozott.",
+	["splitalt"] = "Ez a varázslat széthasítja a feletted lévő lépcsőt kettő előrefelé elválasztott lépcsőkké.",
 
 	["twister"] = timed .. "bárminnyiszer széthasíthatsz lépcsőket egy percig. A hasítás típusa automatikusan a leghasznosabb hasítástípus lesz." .. string.format(timedExtra,RankData.SPLICER[7].name,"Splicernek",RankData.SPLICER[3].name), 
 	["splicerrigevent"] = rig .. "Splicer Riget. Ha aktiválják, akkor a lépcső összeköttetődik egy véletlenszerű irányban lévő lépcsővel. Ha rendelkezel ASSEMBLER ranggal, akkor járhatsz Splicer rigeken anélkül, hogy aktiválnád.",
