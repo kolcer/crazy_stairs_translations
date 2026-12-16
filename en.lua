@@ -183,7 +183,6 @@ module.gui.questions = {
 	["gift"] = "Do you want to gift %s Game Pass to another player?",
 	["choose"] = "Choose a player to receive %s Game Pass", 
 	["confirm"] = "Do you want to gift %s Game Pass to %s?", --second %s is the chosen player
-	["received"] = "You have received %s Game Pass, courtesy of %s!",
 	['gotit'] = "You have received %s game pass, courtesy of %s",
 	['given'] = "%s has received %s game pass!",
 
