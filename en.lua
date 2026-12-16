@@ -416,7 +416,7 @@ module.spells.names = {
 	["twistrotate"] = "Splice Adjacent Stairs",
 	["canceltwist"] = "Restore Twisted Stairs",
 	["split2"] = "Split Stairs",
-	["splitalt"] = "Split Stairs Forward",
+	["splitalt"] = "Split Above Stairs",
 
 	["twister"] = "Twister",
 	["splicerevent"] = "Interweave",
@@ -672,7 +672,7 @@ module.spells.descriptions = {
 	["twistup"] = "This spell will twist stairs in the upward direction, connecting them to the above staircase. If there are no stairs above, they will be created. Rank up to TRANSFORMER to use this spell on already twisted stairs.",
 	["canceltwist"] = "This spell will restore any twisted stairs. Rank up to COMBINER to cast this spell from platform on disconnected twisted stairs. Rank up to MIXER to cast this spell for free. Rank up to OPTIMUS to gain 1 Mana every time You restore twisted stairs.",
 	["split2"] = "This spell splits stairs into two opposing staircases, allowing you to access all four platforms.",
-	["splitalt"] = "This spell splits stairs into two separated staircases, allowing you to bypass above stairs - even when they are cursed.",
+	["splitalt"] = "This spell splits above stairs into two separated staircases, allowing you to access them.",
 
 	["twister"] = timed .. "It allows you to cast as many Split Stairs Spells as you like for one minute. Split spell variety will be chosen automatically for Your benefit." .. string.format(timedExtra,RankData.SPLICER[7].name,"Splicers",RankData.SPLICER[3].name), 
 	["splicerrigevent"] = rig .. "the Splicer Rig. Stairs, once triggered, will splice in a random direction. Rank up to ASSEMBLER to have the option to avoid Splicer Rigs.",
